@@ -8,11 +8,11 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-08-20:
+As at 2026-12-08:
 
 - **768 deals** across **231 venues**
-- **1014 venues** tracked in total
-- **185 dated events** in the community calendar
+- **1086 venues** tracked in total
+- **270 dated events** in the community calendar
 
 ### Deals by day of the week
 
@@ -95,11 +95,11 @@ As at 2026-08-20:
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
 - [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 138 deals.
-- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 198 deals.
-- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 181 deals.
-- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 182 deals.
-- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 172 deals.
-- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 125 deals.
+- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 199 deals.
+- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 182 deals.
+- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 183 deals.
+- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 173 deals.
+- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 126 deals.
 - [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 130 deals.
 - [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 50 deals.
 - [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 46 deals.
