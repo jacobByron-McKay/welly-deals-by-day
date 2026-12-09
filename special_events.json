@@ -904,8 +904,9 @@
   "recurrence": "weekly",
   "source_url": "https://stjohnsbar.co.nz/events/quiz-night",
   "source_quote": "Join us every Thursday for an evening of fun, friendly competition at our weekly Quiz Night... Quiz Night every week on Thursday from 6:00pm until 9:00pm.",
-  "verified_date": "2026-07-25",
-  "confidence": "high"
+  "verified_date": "2026-12-07",
+  "confidence": "high",
+  "active_from": "2027-01-14"
  },
  {
   "venue": "The Old Bailey",

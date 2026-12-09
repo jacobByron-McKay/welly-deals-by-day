@@ -829,7 +829,7 @@
 
 <!-- Info banner -->
 <div class="text-xs text-center py-1.5 px-4" style="background:#e6f1f8;border-bottom:1px solid #bcddf0;color:#0f3d5c;">
-  765 deals across 230 venues &middot; Central Wellington, the eastern bays, Petone &amp; the Hutt Valley, Tawa, Porirua &amp; the Kāpiti Coast &middot; Updated December 2026
+  810 deals across 219 venues &middot; Central Wellington, the eastern bays, Petone &amp; the Hutt Valley, Tawa, Porirua &amp; the Kāpiti Coast &middot; Updated December 2026
 </div>
 
 <!-- Header -->
@@ -1172,6 +1172,14 @@
 
 <script>
 // ---------- DATA ----------
+// A deal or event with an `active_from` date (a seasonal break, or a deal that starts later)
+// stays hidden until that day.
+function isActiveNow(record) {
+  if (!record.active_from) return true;
+  const t = new Date();
+  const today = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
+  return record.active_from <= today;
+}
 let DEALS = [];
 let SPECIAL_EVENTS = [];
 let VENUES_MAP = {}; // venue name → venue record
@@ -1429,11 +1437,11 @@ function todayName() {
 async function loadData() {
   try {
     const r = await fetch("deals.json", { cache: "no-cache" });
-    if (r.ok) DEALS = await r.json();
+    if (r.ok) DEALS = (await r.json()).filter(isActiveNow);
   } catch (e) {}
   try {
     const r = await fetch("special_events.json", { cache: "no-cache" });
-    if (r.ok) SPECIAL_EVENTS = await r.json();
+    if (r.ok) SPECIAL_EVENTS = (await r.json()).filter(isActiveNow);
   } catch (e) {}
   try {
     const r = await fetch("venues.json", { cache: "no-cache" });
