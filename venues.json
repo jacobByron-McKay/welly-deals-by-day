@@ -6405,14 +6405,15 @@
   "category_hint": "cafe",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/zampelles/",
   "is_chain": false,
   "google_rating": 3.9,
   "google_maps_url": "https://www.google.com/maps/search/Zampelles+Cafe+Johnsonville",
-  "notes": "Scanned 2026-07-08: posts via Johnsonville Shopping Centre's own FB/IG. 'School Holiday Special' (KitKat Pancake Stack/Hotcake) is genuine and current but no price stated in any source found - fails value test, not recorded. No other deals found.",
+  "notes": "Scanned 2026-07-08: posts via Johnsonville Shopping Centre's own FB/IG. 'School Holiday Special' (KitKat Pancake Stack/Hotcake) is genuine and current but no price stated in any source found - fails value test, not recorded. No other deals found. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Reopened under a new owner; check Instagram for whether the Thursday and Friday roast nights continue and at what price. Facebook is the mall's page only, not the cafe's.",
   "lat": -41.222264,
   "lng": 174.804067,
-  "geo_approx": true
+  "geo_approx": true,
+  "phone": "04 477 9305"
  },
  {
   "venue": "Refresh Espresso",
@@ -7570,14 +7571,15 @@
   "address": "249 Riddiford St, Newtown, Wellington 6021",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/Rainbow-Fish-Supply-Newtown/185529521498922/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Rainbow+Fish+Supply+Newtown+Wellington",
-  "notes": "Scanned 2026-07-08: fish & chips institution, standard menu prices only - no day-specific deal found.",
+  "notes": "Scanned 2026-07-08: fish & chips institution, standard menu prices only - no day-specific deal found. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Facebook URL looks like an auto-generated place page (same id also at https://www.facebook.com/Rainbow-Fish-Supply-Newtown-185529521498922/); if it has no owner posts, treat as no_online_presence. No Instagram found.",
   "lat": -41.316126,
-  "lng": 174.780801
+  "lng": 174.780801,
+  "phone": "04 389 9544"
  },
  {
   "venue": "LEO'S Seafood",
@@ -7786,9 +7788,10 @@
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Fu+Xian+Takeaway+Island+Bay+Wellington",
-  "notes": "Scanned 2026-07-08: fish & chips/Chinese takeaway, standard family-pack pricing only, no day-specific deal found.",
+  "notes": "Scanned 2026-07-08: fish & chips/Chinese takeaway, standard family-pack pricing only, no day-specific deal found. Checked 2026-12-12: no website, Facebook or Instagram found. Restaurant Guru files it as 'Island Bay Fish And Chips'. No website, Facebook or Instagram found; verified nil.",
   "lat": -41.342406,
-  "lng": 174.77072
+  "lng": 174.77072,
+  "phone": "04 939 4347"
  },
  {
   "venue": "Kopi-Tiam Cafe",
@@ -7846,7 +7849,7 @@
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Island+Bay+Bakery+Wellington",
-  "notes": "Scanned 2026-07-08: bakery/pie shop. Only offer found was a niche 10% Te Araroa Trail-walker discount (not day-specific, occasion-based) - not recorded.",
+  "notes": "Scanned 2026-07-08: bakery/pie shop. Only offer found was a niche 10% Te Araroa Trail-walker discount (not day-specific, occasion-based) - not recorded. Checked 2026-12-12: no website, Facebook or Instagram found. Pie bakery with an Uber Eats store only (ordering page, not a deal source). No channels to read; phone or walk-in only.",
   "lat": -41.333985,
   "lng": 174.77362
  },
@@ -8847,9 +8850,10 @@
   "is_chain": false,
   "google_rating": 4,
   "google_maps_url": "https://www.google.com/maps/search/Brooklyn+Fish+Supply+Wellington",
-  "notes": "Scanned 2026-07-08: fish & chips/burger takeaway, no day-specific deal found.",
+  "notes": "Scanned 2026-07-08: fish & chips/burger takeaway, no day-specific deal found. Checked 2026-12-12: no website, Facebook or Instagram found. Ordering page only: https://appstation.co.nz/brooklyn-fish-supply-/menu (also Uber Eats and DoorDash). No website, Facebook or Instagram found; verified nil.",
   "lat": -41.305099,
-  "lng": 174.763813
+  "lng": 174.763813,
+  "phone": "04 385 6510"
  },
  {
   "venue": "Bogarts Pizzeria",
@@ -10203,14 +10207,15 @@
   "address": "3 Lydney Place North, Porirua City Centre, Porirua 5022",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Fresh-Fast-Food-Takeaway-Porirua-61592913137503/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Fresh+Fast+Food+Takeaway+Porirua",
-  "notes": "Scanned 2026-07-10: No dedicated FB/IG page found with deal content.",
+  "notes": "Scanned 2026-07-10: No dedicated FB/IG page found with deal content. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Active Facebook page; read recent posts for a weekday special or smorgasbord price deal. CNFood says it runs a daily Chinese self-serve takeaway (smorgasbord). No Instagram found.",
   "lat": -41.134774,
-  "lng": 174.841163
+  "lng": 174.841163,
+  "phone": "04 237 7618"
  },
  {
   "venue": "BurgerFuel Porirua",
@@ -11347,14 +11352,15 @@
   "address": "19 Whitehouse Road, Tītahi Bay, Wellington 5022",
   "category_hint": "bar-pub",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/themazza236/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/The+Mariner+Bar+19+Whitehouse+Rd+Titahi+Bay",
-  "notes": "Scanned 2026-07-10: Two Google reviews describe a Wednesday steak night and quiz night, but neither states a start time - excluded per day+time+value rule (no verifiable FB/IG page to confirm).",
+  "notes": "Scanned 2026-07-10: Two Google reviews describe a Wednesday steak night and quiz night, but neither states a start time - excluded per day+time+value rule (no verifiable FB/IG page to confirm). Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Local sports bar with TAB, pokies, pool and darts. FB holds the Burger Night (day and price unknown) and the Wednesday steak night and quiz mentioned in July; read FB for days, times and prices.",
   "lat": -41.108725,
-  "lng": 174.837754
+  "lng": 174.837754,
+  "phone": "04 236 8799"
  },
  {
   "venue": "Shed 38",
@@ -12097,14 +12103,15 @@
   "address": "200 Main Highway, Ōtaki 5512",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/419266064600025/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/place/Kapiti+Fisheries",
-  "notes": "Scanned 2026-07-10: historical $5 lunch-special review is 7 years old - too stale. No current deals found.",
+  "notes": "Scanned 2026-07-10: historical $5 lunch-special review is 7 years old - too stale. No current deals found. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Read the Facebook page for the $10 Lunch Special A to D (which days, which hours, what is in each); the Appstation page is an ordering page and cannot prove it. Facebook URL taken from the findglocal mirror's own link (B",
   "lat": -40.762547,
-  "lng": 175.155492
+  "lng": 175.155492,
+  "phone": "06 364 0998"
  },
  {
   "venue": "The Daily Coffee Co",
@@ -12837,39 +12844,44 @@
   "suburb": "Tawa",
   "address": "124 Main Road, Tawa, Wellington 5028",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.kinnarithairestaurant.com/",
+  "facebook": "https://www.facebook.com/p/Kinnari-Thai-Restaurant-61576325087955/",
+  "instagram": "https://www.instagram.com/kinnarithairestaurant/",
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/search/Kinnari+Thai+Tawa",
   "is_chain": false,
-  "notes": "Thai. No day-specific weekly deal found."
+  "notes": "Thai. No day-specific weekly deal found. Checked 2026-12-12: website read, no weekly deals or events listed. Fully licensed and BYO Thai restaurant. Low-medium priority FB/IG read in case it posts a lunch or weeknight special.",
+  "phone": "04 232 8555"
  },
  {
   "venue": "Indian Flavours",
   "suburb": "Tawa",
   "address": "216a Main Road, Tawa, Wellington 5028",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://indianflavours.co.nz/",
+  "facebook": "https://www.facebook.com/p/Indian-Flavours-61568912211156/",
   "instagram": null,
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/search/Indian+Flavours+Tawa",
   "is_chain": false,
-  "notes": "Indian. No weekly deal published."
+  "notes": "Indian. No weekly deal published. Checked 2026-12-12: website read, no weekly deals or events listed. Indian restaurant and takeaway, 34-like FB page and no hint of specials; nothing to chase unless a later sweep wants a low-priority FB read.",
+  "phone": "04 280 0804"
  },
  {
   "venue": "Madam Saigon",
   "suburb": "Tawa",
   "address": "207/209 Main Road, Tawa, Wellington 5028",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://madamsaigon.co.nz/",
+  "facebook": "https://www.facebook.com/MadamSaigonTawa/",
   "instagram": null,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Madam+Saigon+Tawa",
   "is_chain": false,
-  "notes": "Vietnamese. Not deal-scanned in depth this pass."
+  "notes": "Vietnamese. Not deal-scanned in depth this pass. Checked 2026-12-12: website read, deals recorded. Fully licensed Vietnamese restaurant, new owners since Jan 2025. Happy hour 5-6pm daily has no prices on the site and the home page mentions 'Lunch Specials' with no prices (menu is in a collapsed accordion the fetch cou",
+  "phone": "04 232 2322",
+  "lat": -41.1688634,
+  "lng": 174.8247819
  },
  {
   "venue": "Taste Of India - Tawa",
@@ -12890,12 +12902,13 @@
   "address": "24 Main Road, Tawa, Wellington 5028",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/BBQ-Chaska-100091421405878/",
+  "instagram": "https://www.instagram.com/bbqchaska_nz/",
   "google_rating": 5.0,
   "google_maps_url": "https://www.google.com/maps/search/BBQ+Chaska+Tawa",
   "is_chain": false,
-  "notes": "Indian barbecue. Small/new (19 reviews). Not deal-scanned in depth."
+  "notes": "Indian barbecue. Small/new (19 reviews). Not deal-scanned in depth. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Weekend food truck, takeaway. An IG post from about Nov 2025 thanks 'our Kaitaia whanau', so it may also travel; Tawa trading confirmed by Maps hours and a recent review. Low priority social read.",
+  "phone": "027 541 2750"
  },
  {
   "venue": "Urban Eatery",
@@ -12916,12 +12929,13 @@
   "address": "Main Road, Tawa, Wellington 5028",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/The%20Cafe%20Addict/133371013397431/",
   "instagram": null,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/The+Cafe+Addict+Tawa",
   "is_chain": false,
-  "notes": "Cafe. Not deal-scanned in depth this pass."
+  "notes": "Cafe. Not deal-scanned in depth this pass. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. The Facebook URL may be an unofficial place page rather than an owner-run page; confirm before reading it. Otherwise phone only. menuweb gives the street number as 204 Main Road (file says only 'Main Road').",
+  "phone": "04 232 2584"
  },
  {
   "venue": "Wired Pup Coffee",
@@ -12929,25 +12943,26 @@
   "address": "204e Main Road, Tawa, Wellington 5028",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/WiredPupCoffeeNz/",
+  "instagram": "https://www.instagram.com/wiredpupcoffee/",
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Wired+Pup+Coffee+Tawa",
   "is_chain": false,
-  "notes": "Coffee shop."
+  "notes": "Coffee shop. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Small coffee cart in Tawa Plaza; only offers seen are seasonal Taste of Tawa specials. Low priority for a social read."
  },
  {
   "venue": "Streetwise Coffee Tawa",
   "suburb": "Tawa",
   "address": "Main Road, Tawa, Wellington 5028",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.streetwisecoffee.co.nz/",
+  "facebook": "https://www.facebook.com/StreetwiseCoffeeTawa/",
   "instagram": null,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Streetwise+Coffee+Tawa",
   "is_chain": false,
-  "notes": "Coffee kiosk/shop."
+  "notes": "Coffee kiosk/shop. Checked 2026-12-12: website read, no weekly deals or events listed. Franchise coffee cart at 185 Main Road; the address on file says only 'Main Road'. Flagged as a chain for a keep or drop call; nothing to record either way.",
+  "phone": "027 739 3608"
  },
  {
   "venue": "The Pink Pineapple",
@@ -12960,7 +12975,8 @@
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/The+Pink+Pineapple+Tawa",
   "is_chain": false,
-  "notes": "Cafe."
+  "notes": "Cafe. Checked 2026-12-12: no website, Facebook or Instagram found. Bakery cafe with no channels of its own; phone only. Tawa Business Group's Facebook occasionally profiles it.",
+  "phone": "04 232 6146"
  },
  {
   "venue": "Nada Bakery",
@@ -12980,13 +12996,14 @@
   "suburb": "Tawa",
   "address": "Main Road, Tawa, Wellington 5028",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.tawavillagebakery.com/",
+  "facebook": "https://www.facebook.com/Tawa-village-bakery-111416258026142/",
   "instagram": null,
   "google_rating": 3.9,
   "google_maps_url": "https://www.google.com/maps/search/Village+Bakery+Tawa",
   "is_chain": false,
-  "notes": "Bakery."
+  "notes": "Bakery. Checked 2026-12-12: website read, no weekly deals or events listed. Website is partly stale, so check Facebook for any current specials, especially around the new ChickenC fried chicken offer. Street number 198 Main Road (file says only 'Main Road').",
+  "phone": "04 232 6888"
  },
  {
   "venue": "Daily Fix Cafe Ltd",
@@ -12994,12 +13011,13 @@
   "address": "Outlet City, Shop 120E/24 Main Road, Tawa, Wellington 5028",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Daily-Fix-Cafe-61559888608083/",
   "instagram": null,
   "google_rating": 3.0,
   "google_maps_url": "https://www.google.com/maps/search/Daily+Fix+Cafe+Tawa",
   "is_chain": false,
-  "notes": "Cafe in Outlet City. Very few reviews (4)."
+  "notes": "Cafe in Outlet City. Very few reviews (4). Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Small mall cafe that relocated to Outlet City; Facebook is its only channel. It joins local promos such as Taste of Tawa, so watch Facebook around those.",
+  "phone": "04 471 1262"
  },
  {
   "venue": "Island Favourites Limited",
@@ -13007,25 +13025,27 @@
   "address": "10 Collins Ave, Tawa, Wellington 5028",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Island-Favourites-61572698436691/",
   "instagram": null,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/Island+Favourites+Tawa",
   "is_chain": false,
-  "notes": "Island/takeaway food."
+  "notes": "Island/takeaway food. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Pacific Island bakery and takeaway (panikeke etc). Maps Facebook link: https://www.facebook.com/share/16NnPBx5gH/. Ordering via Uber Eats. No Instagram found.",
+  "phone": "04 232 6492"
  },
  {
   "venue": "Supreme Fast Food",
   "suburb": "Tawa",
   "address": "216B Main Road, Tawa, Wellington 5028",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://www.supremefastfood.co.nz/",
   "facebook": null,
   "instagram": null,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Supreme+Fast+Food+Tawa",
   "is_chain": false,
-  "notes": "Fast food takeaway."
+  "notes": "Fast food takeaway. Checked 2026-12-12: website read, no weekly deals or events listed. Chinese and Thai takeaway. Website is an ordering platform build, not a content site. Facebook hits ('Supreme Fast Food Centre.' place page, /supremefastfoods/, /supremefastf/) could not be tied to the Tawa shop, so none",
+  "phone": "04 232 9838"
  },
  {
   "venue": "Seafood Plus - Tawa",
@@ -13033,25 +13053,29 @@
   "address": "Main Road, Tawa, Wellington 5028",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Seafood-Plus-Tawa-317465975512867/",
   "instagram": null,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Seafood+Plus+Tawa",
   "is_chain": false,
-  "notes": "Fish and chips / seafood takeaway. Exact street number not captured."
+  "notes": "Fish and chips / seafood takeaway. Exact street number not captured. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Street number found: 193 Main Road, Tawa (batch address lacks it). If the Facebook page has no owner posts, treat as no_online_presence. No Instagram found.",
+  "phone": "04 232 3788"
  },
  {
   "venue": "English Dhaba",
   "suburb": "Tawa",
   "address": "6 Collins Ave, Tawa, Wellington 5028",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://englishdhaba.co.nz/",
+  "facebook": "https://www.facebook.com/EnglishDhaba/",
   "instagram": null,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/English+Dhaba+Tawa",
   "is_chain": false,
-  "notes": "Indian takeaway."
+  "notes": "Indian takeaway. Checked 2026-12-12: website read, deals recorded. Indian restaurant with takeaway and a licence (Bing: serves alcohol), at Linden end of Tawa. The free naan offer is limited time with no end date; recheck on the next pass. Site lists dinner only, while Bing lists 11am t",
+  "phone": "04 232 1010",
+  "lat": -41.1575585,
+  "lng": 174.8322168
  },
  {
   "venue": "Tawa Fish Supply",
@@ -13064,20 +13088,22 @@
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/Tawa+Fish+Supply",
   "is_chain": false,
-  "notes": "Fish and chips. Exact street number not captured."
+  "notes": "Fish and chips. Exact street number not captured. Checked 2026-12-12: no website, Facebook or Instagram found. Street number found: 179 Main Road, Tawa (trades as Tawa Fish Supply 1989; batch address lacks the number). No website, Facebook or Instagram found; verified nil.",
+  "phone": "04 232 8210"
  },
  {
   "venue": "Yum Yum House",
   "suburb": "Tawa",
   "address": "2 Oxford St, Tawa, Wellington 5028",
   "category_hint": "restaurant",
-  "website": null,
+  "website": "https://yumyumhouse.co.nz/",
   "facebook": null,
   "instagram": null,
   "google_rating": 3.9,
   "google_maps_url": "https://www.google.com/maps/search/Yum+Yum+House+Tawa",
   "is_chain": false,
-  "notes": "Chinese restaurant/takeaway."
+  "notes": "Chinese restaurant/takeaway. Checked 2026-12-12: website read, no weekly deals or events listed. Long-running Chinese restaurant and takeaway with no social channels found. 'Free delivery' on online orders (DuckDuckGo snippet of the menu page) is an ordering perk, not a day deal.",
+  "phone": "04 232 8188"
  },
  {
   "venue": "The Hardware Bar & Restaurant",
@@ -13139,12 +13165,13 @@
   "address": "Shop 16, 3 Niagara Street, Waitangirua Mall, Porirua 5024",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Samoas-Finest-100067424171019/",
   "instagram": null,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/place/Samoa%E2%80%99s+Finest/@-41.1296575,174.8791168,17z/data=!3m1!4b1!4m6!3m5!1s0x6d3f54f576181171:0xde7fc5a4024a5d96!8m2!3d-41.1296575!4d174.8791168!16s%2Fg%2F11fx86_5pp",
   "is_chain": false,
-  "notes": "Samoan take-away restaurant (chop suey, pork belly, taro, panikeke). 175 reviews. In-spirit small local business. google_maps_url needs backfill."
+  "notes": "Samoan take-away restaurant (chop suey, pork belly, taro, panikeke). 175 reviews. In-spirit small local business. google_maps_url needs backfill. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Second Facebook page also exists: https://www.facebook.com/Samoas-Finest-824564090913291/ (check which is active). No Instagram account found (only an Instagram location tag). Hours per Bing: Tue to Fri 7am to 6pm, Sat 6",
+  "phone": "04 235 7128"
  },
  {
   "venue": "Waitangirua Bakery",
@@ -13157,7 +13184,8 @@
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/place/Waitangirua+Bakery/@-41.1295946,174.8795611,17z/data=!3m1!4b1!4m6!3m5!1s0x6d3f55ce9bd75a31:0x4b652abf658deb53!8m2!3d-41.1295946!4d174.8795611!16s%2Fg%2F11h5129gfm",
   "is_chain": false,
-  "notes": "Bakery, 79 reviews. google_maps_url needs backfill."
+  "notes": "Bakery, 79 reviews. google_maps_url needs backfill. Checked 2026-12-12: no website, Facebook or Instagram found. Mall bakery known for cheap pies; no channels of its own, phone only. The google_maps_url on file is good.",
+  "phone": "04 235 8328"
  },
  {
   "venue": "Chicken Shack - Waitangirua",
@@ -13183,7 +13211,8 @@
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/place/Cannons+Creek+Chinese+Kitchen/@-41.1413901,174.8661758,17z/data=!3m1!4b1!4m6!3m5!1s0x6d3f54995c5aab1b:0xeb969d764a1641ad!8m2!3d-41.1413901!4d174.8661758!16s%2Fg%2F11fy4sbqns",
   "is_chain": false,
-  "notes": "Chinese takeaway, 88 reviews. Task-named venue. google_maps_url needs backfill."
+  "notes": "Chinese takeaway, 88 reviews. Task-named venue. google_maps_url needs backfill. Checked 2026-12-12: no website, Facebook or Instagram found. Stored Maps link is correct (12 Bedford Court). Hours disagree: Bing lists Noon to 10pm, closed Wednesday; Maps showed 'Closed, Opens 12 pm Wed' and 'Closed Saturdays' on a Saturday. Not a closure, but a phone check woul",
+  "phone": "04 237 7888"
  },
  {
   "venue": "Foaga & Tapusini's Kitchen Ltd",
@@ -13209,7 +13238,8 @@
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/place/Venus+Chinese+Takeaways/@-41.1378831,174.873211,17z/data=!3m1!4b1!4m6!3m5!1s0x6d3f5492172f9c63:0x220522959cdb2f7f!8m2!3d-41.1378831!4d174.873211!16s%2Fg%2F1pyct_tr8",
   "is_chain": false,
-  "notes": "Chinese takeaway / cafe (wings, fish and chips). 45 reviews. google_maps_url needs backfill."
+  "notes": "Chinese takeaway / cafe (wings, fish and chips). 45 reviews. google_maps_url needs backfill. Checked 2026-12-12: no website, Facebook or Instagram found. No website, Facebook or Instagram found; verified nil.",
+  "phone": "04 237 7364"
  },
  {
   "venue": "New Star Takeaway",
@@ -13272,24 +13302,30 @@
   "suburb": "Eastbourne",
   "address": "16 Rimu St, Eastbourne, Lower Hutt 5013",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://hivecafe.co.nz/",
+  "facebook": "https://www.facebook.com/hivecafe/",
   "instagram": null,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hive+Cafe+Eastbourne+Rimu+St",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: website read, no weekly deals or events listed. The website is only a contact card, so it settles nothing; Facebook is the place to look for specials. First Table once advertised evening dining here, so it may be licensed.",
+  "phone": "04 979 8972"
  },
  {
   "venue": "Tartines Cafe",
   "suburb": "Eastbourne",
   "address": "Village corner 1, 2 Rimu St, Eastbourne, Lower Hutt 5013",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.tartinesfrenchcafe.co.nz/",
+  "facebook": "https://www.facebook.com/Tartinesfrenchcafe/",
+  "instagram": "https://www.instagram.com/tartines_french_cafe/",
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Tartines+Cafe+Eastbourne",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: website read, deals recorded. Weekend set-price High Tea recorded for Sat and Sun. The home page mentions 'occasional dinner', which would be dated events posted on Facebook or Instagram, so a social read is still worth doing.",
+  "phone": "04 562 0071",
+  "lat": -41.290174,
+  "lng": 174.898252
  },
  {
   "venue": "ESSC EATS",
@@ -13313,19 +13349,23 @@
   "instagram": null,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cotti+and+Gaia+Days+Bay",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no website, Facebook or Instagram found. Small Days Bay cafe, formerly 'Cotti'. No channels found; worth one more look for a Facebook page under 'Cotti' or 'Cotti and Gaia' in the social pass, otherwise phone.",
+  "phone": "027 293 5489"
  },
  {
   "venue": "Eastbourne Bakery",
   "suburb": "Eastbourne",
   "address": "11 Rimu St, Eastbourne, Lower Hutt 5013",
   "category_hint": "bakery",
-  "website": null,
+  "website": "https://eastbournebakery.co.nz/",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/eastbournebakery/",
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Eastbourne+Bakery+Rimu+St",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: website read, no weekly deals or events listed. Artisan sourdough bakery with no offers on its site; low value for a social read.",
+  "phone": "04 562 8788"
  },
  {
   "venue": "Crust Eastbourne",
@@ -13333,11 +13373,13 @@
   "address": "48 Tuatoru St, Eastbourne, Lower Hutt 5013",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/essceats/",
+  "instagram": "https://www.instagram.com/crust_eastbourne/",
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Crust+Eastbourne+Tuatoru+St",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no own website, Facebook or Instagram still to be read. The Facebook URL is the operator's page (ESSC EATS), which posts Crust news; Crust has no page of its own in the results. Read Instagram for any specials.",
+  "phone": "027 650 0338"
  },
  {
   "venue": "Turmeric cafe",
@@ -13345,11 +13387,13 @@
   "address": "192c Stokes Valley Rd, Stokes Valley, Lower Hutt 5019",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/turmericcafe/",
+  "instagram": "https://www.instagram.com/turmericcafenz/",
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Turmeric+cafe+Stokes+Valley",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Website on Maps is dead, so Facebook and Instagram are the only channels. The SuperGold wording implies it runs other 'special deals'; check the pinned Facebook post and Instagram for them.",
+  "phone": "04 260 1132"
  },
  {
   "venue": "Town & Country Food (Stokes Valley)",
@@ -13361,7 +13405,9 @@
   "instagram": null,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Town+%26+Country+Food+Stokes+Valley+Rd",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no website, Facebook or Instagram found. Carvery and takeaway, no channels of its own. The Naenae branch's FB page (facebook.com/p/Town-Country-Food-Naenae-61574856516133/) may mention this branch; otherwise phone only.",
+  "phone": "04 563 8189"
  },
  {
   "venue": "Country Fried Chicken Stokes Valley",
@@ -13369,11 +13415,13 @@
   "address": "15 Oates St, Stokes Valley, Lower Hutt 5019",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/CFCSV/",
   "instagram": null,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Country+Fried+Chicken+Stokes+Valley",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Facebook may be one page under two URLs (/CFCSV/ and /Country-fried-chicken-Stokes-valley-242109246136375/); read it for a weekday combo or deal night. Small local shop, not a national chain. No Instagram found.",
+  "phone": "04 562 9093"
  },
  {
   "venue": "Naenae Hotel",
@@ -13400,7 +13448,9 @@
   "instagram": null,
   "google_rating": 4.0,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Olympic+Hotel+Naenae+Hollands+Cres",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no website, Facebook or Instagram found. Old-school public bar with pokies and no online channels. Phone is the only route to ask about weekly specials.",
+  "phone": "04 939 2992"
  },
  {
   "venue": "Town & Country Food",
@@ -13408,23 +13458,27 @@
   "address": "3 Everest Ave, Naenae, Lower Hutt 5011",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Town-Country-Food-Naenae-61574856516133/",
   "instagram": null,
   "google_rating": 4.0,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Town+%26+Country+Food+Everest+Ave+Naenae",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Roast, pies and breakfast takeaway with dine-in; ordering pages are Uber Eats and DoorDash only. Low priority FB read for any roast or breakfast special.",
+  "phone": "04 577 0620"
  },
  {
   "venue": "Trade School Kitchen",
   "suburb": "Naenae",
   "address": "17 Everest Ave, Naenae, Lower Hutt 5011",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://tradeschoolindustries.org/",
+  "facebook": "https://www.facebook.com/tradeschoolkitchen",
+  "instagram": "https://www.instagram.com/tradeschoolkitchen/",
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Trade+School+Kitchen+Naenae",
-  "is_chain": false
+  "is_chain": false,
+  "notes": "Checked 2026-12-12: website read, no weekly deals or events listed. Not-for-profit daytime cafe with no deals on its site; an Uber Eats store also exists. Low value for a social read.",
+  "phone": "022 341 0287"
  },
  {
   "venue": "Strathmore Local",
@@ -13617,14 +13671,15 @@
   "address": "10 First Street, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Dish-Cafe-100063815949965/",
+  "instagram": "https://www.instagram.com/dish.cafe/",
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Dish+Cafe+Masterton",
-  "notes": "Scanned 2026-07-24: no time to fully check FB/IG for deals - none recorded.",
+  "notes": "Scanned 2026-07-24: no time to fully check FB/IG for deals - none recorded. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. A reviewer mentions Friday Night Specials, but Maps now lists 3pm closing every day, so they may have stopped; check Facebook for a current Friday night offer and any seasonal buffet dates.",
   "lat": -40.944,
-  "lng": 175.669
+  "lng": 175.669,
+  "phone": "06 377 7531"
  },
  {
   "venue": "Madisons Cafe and Bar",
@@ -14156,15 +14211,16 @@
   "suburb": "Martinborough",
   "address": "23 Huangarua Road, Martinborough 5711",
   "category_hint": "winery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.coneywines.co.nz/",
+  "facebook": "https://www.facebook.com/coneywines",
+  "instagram": "https://www.instagram.com/coneywines/",
   "is_chain": false,
   "google_rating": 5.0,
   "google_maps_url": "https://www.google.com/maps/search/Coney+Wines+Cellar+Door+Martinborough",
-  "notes": "Scanned 2026-07-24: Google Maps lists this venue as 'Temporarily closed'. Flagging as a closure - not scanned further for deals. Only 2 Google reviews.",
+  "notes": "Scanned 2026-07-24: Google Maps lists this venue as 'Temporarily closed'. Flagging as a closure - not scanned further for deals. Only 2 Google reviews. Checked 2026-12-12: website read, no weekly deals or events listed. Cellar door now trades as 'Rabbit by Coney', fair-weather, drop-in, Fri-Mon 11am-4pm, food by 3 Little Words. Consider renaming the venue record and clearing any temporarily-closed flag. Phone shown on site as +64 290 45",
   "lat": -41.205,
-  "lng": 175.478
+  "lng": 175.478,
+  "phone": "0290 455 7961"
  },
  {
   "venue": "Nga Waka Vineyard",
@@ -14653,12 +14709,12 @@
   "address": "52 High Street North, Carterton 5713",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/AuntGingersKitchen/",
+  "instagram": "https://www.instagram.com/auntgingerskitchen/",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/place/Aunt+Gingers+Kitchen/@-41.0244129,175.5282765,17z",
-  "notes": "Scanned 2026-07-25: breakfast/coffee cafe. No day-specific deal found on FB/Carterton Notice Board posts (general shoutouts only, no price/discount). Nil deal.",
+  "notes": "Scanned 2026-07-25: breakfast/coffee cafe. No day-specific deal found on FB/Carterton Notice Board posts (general shoutouts only, no price/discount). Nil deal. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Small Carterton cafe (was Finom Kitchen, per the #finomnom tag and Restaurant Guru slug). Facebook and Instagram are the only channels to read for specials.",
   "lat": -41.0244129,
   "lng": 175.5282765
  },
@@ -14703,9 +14759,10 @@
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/place/Cafe+Ole/@-41.0245437,175.5281666,17z",
-  "notes": "Scanned 2026-07-25: opens very early (3am) for locals/truckers. No day-specific priced deal found. Nil deal.",
+  "notes": "Scanned 2026-07-25: opens very early (3am) for locals/truckers. No day-specific priced deal found. Nil deal. Checked 2026-12-12: no website, Facebook or Instagram found. Early-opening bakery cafe with no channels of its own; phone is the only route to ask about specials.",
   "lat": -41.0245437,
-  "lng": 175.5281666
+  "lng": 175.5281666,
+  "phone": "06 379 8715"
  },
  {
   "venue": "Almo Books and Cafe",
@@ -14789,14 +14846,15 @@
   "address": "139 High Street North, Carterton 5713",
   "category_hint": "bar-restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Hop-Vine-61561253552836/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/place/HOP+%26+VINE/@-41.0226552,175.5294183,17z",
-  "notes": "Scanned 2026-07-25: small wine bar/eatery. Offers a standing 'free hot drink with any food, for anyone who arrives with a book' perk (no day restriction, doesn't fit the day-based deal schema). No other priced deal found. Nil deal recorded.",
+  "notes": "Scanned 2026-07-25: small wine bar/eatery. Offers a standing 'free hot drink with any food, for anyone who arrives with a book' perk (no day restriction, doesn't fit the day-based deal schema). No other priced deal found. Nil deal recorded. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Small wine bar with seasonal menu; Facebook is the only channel. July note mentions a free hot drink with food for anyone who brings a book (no day). Read FB for any weekly offer.",
   "lat": -41.0226552,
-  "lng": 175.5294183
+  "lng": 175.5294183,
+  "phone": "021 241 1811"
  },
  {
   "venue": "Ev's Bar",
@@ -14924,12 +14982,12 @@
   "address": "46 Fitzherbert Street, Featherston 5710",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/Pioneer-Bakery-Featherston/1823641964520101/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/place/Pioneer+Bakery+and+Coffee+2+go+Featherston/@-41.1173792,175.3254193,17z",
-  "notes": "Scanned 2026-07-25: bakery. Only an old opening-special and a single one-off 'today's special' were found (not recurring). Nil deal recorded.",
+  "notes": "Scanned 2026-07-25: bakery. Only an old opening-special and a single one-off 'today's special' were found (not recurring). Nil deal recorded. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Bakery at 46 Fitzherbert Street; July scan saw only one-off specials on Facebook. Facebook is the only channel.",
   "lat": -41.1173792,
   "lng": 175.3254193
  },
@@ -15014,29 +15072,31 @@
   "address": "6 Oates St, Stokes Valley, Lower Hutt 5019",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/The-Bakehouse-Bakery-100057637990145/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Bakery/cafe, 171 reviews. Ph 04 563 9072.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Bakery/cafe, 171 reviews. Ph 04 563 9072. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Pie bakery with Facebook only; its google_maps_url on file is null and could be backfilled from a Maps search.",
   "lat": -41.1735412,
-  "lng": 174.9808948
+  "lng": 174.9808948,
+  "phone": "04 563 9072"
  },
  {
   "venue": "Kebab Point",
   "suburb": "Stokes Valley",
   "address": "3 Scott Ct, Stokes Valley, Lower Hutt 5019",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.kebabpoint.co.nz/",
+  "facebook": "https://www.facebook.com/profile.php?id=100085676928640",
+  "instagram": "https://www.instagram.com/kebabpointnz/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Kebab takeaway, 83 reviews. Highest-rated eatery in the suburb.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Kebab takeaway, 83 reviews. Highest-rated eatery in the suburb. Checked 2026-12-12: website read, no weekly deals or events listed. Bing also lists Facebook pages facebook.com/kebabpointstokesvalley/ and facebook.com/kebabpoint/ ('Kebab Point | Lower Hutt'); the URL recorded is the one on the venue's own contact page. Takeaway, so no social read need",
   "lat": -41.1741097,
-  "lng": 174.9815454
+  "lng": 174.9815454,
+  "phone": "04 260 1029"
  },
  {
   "venue": "Stokes Valley Fish Supply",
@@ -15044,14 +15104,15 @@
   "address": "198 Stokes Valley Rd, Stokes Valley, Lower Hutt 5019",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/stokes-valley-fish-supply-556154494782025/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Fish and chips, 174 reviews. Ph 04 563 7022.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Fish and chips, 174 reviews. Ph 04 563 7022. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. The group https://www.facebook.com/groups/1872080279547437/ looks like the shop's active channel; read it for a weekday special. Stored google_maps_url was null; Maps found it by name and address. No Instagram found.",
   "lat": -41.1742095,
-  "lng": 174.9817504
+  "lng": 174.9817504,
+  "phone": "04 563 7022"
  },
  {
   "venue": "Fung Wah Takeaways",
@@ -15064,24 +15125,26 @@
   "is_chain": false,
   "google_rating": 3.8,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. 69 reviews. Ph 04 563 9433.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. 69 reviews. Ph 04 563 9433. Checked 2026-12-12: no website, Facebook or Instagram found. Stored google_maps_url was null; Maps found it by name and address. A Stokes Valley community group post of 6 May 2025 asked whether it was open as 'their phone has a disconnected signal'; Maps still lists hours, so trea",
   "lat": -41.1737679,
-  "lng": 174.9818107
+  "lng": 174.9818107,
+  "phone": "04 563 9433"
  },
  {
   "venue": "The Island Food Catering Company",
   "suburb": "Stokes Valley",
   "address": "45 Stokes Valley Road, Stokes Valley, Lower Hutt 5019",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.theislandfoodcompany.co.nz/",
+  "facebook": "https://www.facebook.com/Ese1948",
+  "instagram": "https://www.instagram.com/theislandfoodcompany/",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Caterer plus shop; opened a new Island Food Cafe at no. 47 around May/June 2026 (no separate Maps listing). DEAL LEAD: their own FB/IG show hot-food pricing (Moussaka $7, Burger $6, Slice $3.50, Egg Sandwich). Ph 022 070 0296.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Caterer plus shop; opened a new Island Food Cafe at no. 47 around May/June 2026 (no separate Maps listing). DEAL LEAD: their own FB/IG show hot-food pricing (Moussaka $7, Burger $6, Slice $3.50, Egg Sandwich). Ph 022 070 0296. Checked 2026-12-12: website read, no weekly deals or events listed. Real walk-in takeaway plus the new Island Food Cafe next door (no. 47). Facebook hints at a recurring Saturday BBQ day; check Facebook for the day, time and price before recording it.",
   "lat": -41.1634916,
-  "lng": 174.9840351
+  "lng": 174.9840351,
+  "phone": "022 070 0296"
  },
  {
   "venue": "Ming Takeaways",
@@ -15089,45 +15152,48 @@
   "address": "351 Stokes Valley Rd, Stokes Valley, Lower Hutt 5019",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Mings-Takeaway-100054455516294/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. 126 reviews. Bottom end of Stokes Valley Rd.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. 126 reviews. Bottom end of Stokes Valley Rd. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Maps links the menu to a second Facebook account, https://www.facebook.com/ming.takeaway.7/ (menu photos); check both for a weekday special. No Instagram found.",
   "lat": -41.1836891,
-  "lng": 174.9827925
+  "lng": 174.9827925,
+  "phone": "04 563 5898"
  },
  {
   "venue": "Tummy Treat (Indian Cuisine)",
   "suburb": "Stokes Valley",
   "address": "41 Glen Road, Stokes Valley, Lower Hutt 5019",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://tummytreat.co.nz/",
+  "facebook": "https://www.facebook.com/Tummytreatnz/",
+  "instagram": "https://instagram.com/tummytreat_wellington",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Indian, dine-in also available, 147 reviews. Ph 04 210 1485. Glen Rd cluster, never previously scanned.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Indian, dine-in also available, 147 reviews. Ph 04 210 1485. Glen Rd cluster, never previously scanned. Checked 2026-12-12: website read, no weekly deals or events listed. Confirm the Monday to Wednesday curry combo ($22.99 single, $43.99 for two) on the venue's own Facebook, then add as 3 weekly deals (Mon, Tue, Wed, from 16:00). Hours conflict: menu PDF says Tue to Sun from 4:30pm, Mon c",
   "lat": -41.1714482,
-  "lng": 174.9864945
+  "lng": 174.9864945,
+  "phone": "04 210 1485"
  },
  {
   "venue": "Stokes Valley Football Club",
   "suburb": "Stokes Valley",
   "address": "319 George St, Stokes Valley, Lower Hutt 5019",
   "category_hint": "club",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.svfootball.org.nz/",
+  "facebook": "https://www.facebook.com/stokesvalleyfc/",
+  "instagram": "https://www.instagram.com/stokesvalleyfc/",
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Sports club with a bar, 44 reviews. Opens 5pm Wed.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Sports club with a bar, 44 reviews. Opens 5pm Wed. Checked 2026-12-12: website read, no weekly deals or events listed. Members' sports club rooms rather than a public bar; the July 'opens 5pm Wed' is likely a training-night bar. Low value for deals; consider whether it belongs in the venue list at all.",
   "lat": -41.1793807,
   "lng": 174.9801385,
-  "club_venue": true
+  "club_venue": true,
+  "phone": "04 977 5430"
  },
  {
   "venue": "Stokes Valley Rugby Football Club",
@@ -15135,15 +15201,16 @@
   "address": "235 George St, Stokes Valley, Lower Hutt 5019",
   "category_hint": "club",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Stokes-Valley-RFC-165374299849",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Rugby club, 31 reviews.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Rugby club, 31 reviews. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Rugby clubrooms at Delaney Park, 235 George Street; off-season in December. Low priority FB read for any clubroom bar night or end-of-year function; otherwise not a deals venue.",
   "lat": -41.176118,
   "lng": 174.9797946,
-  "club_venue": true
+  "club_venue": true,
+  "phone": "04 563 7949"
  },
  {
   "venue": "Stokes Valley Bowling Club",
@@ -15151,15 +15218,16 @@
   "address": "50-40 Horoeka St, Stokes Valley, Lower Hutt 5019",
   "category_hint": "club",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Stokesvalleybowlsclub/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Bowls club, 29 reviews. Ph 04 939 0239. Opens 3pm Mon.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Bowls club, 29 reviews. Ph 04 939 0239. Opens 3pm Mon. Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Bowls club with a bar, no website. Read FB for Business House bowls nights, barefoot bowls or bar specials over summer.",
   "lat": -41.1729927,
   "lng": 174.9900512,
-  "club_venue": true
+  "club_venue": true,
+  "phone": "04 939 0239"
  },
  {
   "venue": "Kōraunui Stokes Valley Neighbourhood Hub",
@@ -15187,9 +15255,10 @@
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": null,
-  "notes": "Chinese takeaway, 147 reviews. Added by Maps sweep 2026-08-02. Name disambiguated with the suburb because an unrelated \"John's Kitchen\" already exists in Upper Hutt - bare duplicate venue names silently collide in the frontend's VENUES_MAP.",
+  "notes": "Chinese takeaway, 147 reviews. Added by Maps sweep 2026-08-02. Name disambiguated with the suburb because an unrelated \"John's Kitchen\" already exists in Upper Hutt - bare duplicate venue names silently collide in the frontend's VENUES_MAP. Checked 2026-12-12: no website, Facebook or Instagram found. Ordering page: Uber Eats 'John's Kitchen Chinese + Takeaway'. Possible Facebook page put in leads, branch unconfirmed. No confirmed website, Facebook or Instagram; verified nil.",
   "lat": -41.163522,
-  "lng": 174.9840747
+  "lng": 174.9840747,
+  "phone": "04 939 1118"
  },
  {
   "venue": "Teddy's Tacos",
@@ -15595,16 +15664,17 @@
   "suburb": "Masterton",
   "address": "Le Gra Vineyard, Masterton",
   "category_hint": "winery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://legra.co.nz/",
+  "facebook": "https://www.facebook.com/legrawinery",
+  "instagram": "https://www.instagram.com/legra.winery",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Coordinates approximate (suburb or street level), please verify.",
+  "notes": "Coordinates approximate (suburb or street level), please verify. Checked 2026-12-12: website read, no weekly deals or events listed. The Holiday Hoedown record on file has no start time; own page gives 11:30am to 6pm. Read FB/IG for 2027 Folk in the Vines and school-holiday cinema dates.",
   "lat": -40.965,
   "lng": 175.63,
-  "status": "open"
+  "status": "open",
+  "phone": "027 448 6433"
  },
  {
   "venue": "Mother Goose",
@@ -15627,16 +15697,17 @@
   "suburb": "Masterton",
   "address": "Club Wairarapa, Masterton",
   "category_hint": "club",
-  "website": null,
-  "facebook": null,
+  "website": "http://clubwairarapa.com/",
+  "facebook": "https://www.facebook.com/p/Club-Wairarapa-100057239358224/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Coordinates approximate (suburb or street level), please verify.",
+  "notes": "Coordinates approximate (suburb or street level), please verify. Checked 2026-12-12: website read, deals recorded. 20 Essex Street, Masterton. Club hours Tue from 3pm, Wed-Fri from 12pm, Sat from 11am, Sun 2-6pm, closed Mon. Members' $1000 Joker draw and raffles Wed and Fri (not recorded as deals). FB for the Thursday roast price and",
   "lat": -40.9525,
   "lng": 175.6575,
-  "status": "open"
+  "status": "open",
+  "phone": "06 370 0012"
  },
  {
   "venue": "Tauherenikau Racecourse",
@@ -15691,16 +15762,17 @@
   "suburb": "Martinborough",
   "address": "Luna Estate, Martinborough",
   "category_hint": "winery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.lunaestate.co.nz/",
+  "facebook": "https://www.facebook.com/profile.php?id=61554496962689",
+  "instagram": "https://www.instagram.com/eclipse.martinborough/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-12: website read, deals recorded. Cellar door and Eclipse restaurant are at 133 Puruatanga Road, Martinborough (batch address is generic). The record on file, 'Friday Night Markets at Luna Estate' (days ['Friday'], from wairarapanz.com), implies every Fr",
   "lat": -41.21754,
   "lng": 175.48403,
-  "status": "open"
+  "status": "open",
+  "phone": "06 306 9360"
  },
  {
   "venue": "Cobblestones Heritage Village",
@@ -16027,13 +16099,13 @@
   "suburb": "Te Aro (South of Ghuznee St)",
   "address": "154 Vivian Street, Te Aro, Wellington",
   "category_hint": "bar",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.valhallatavern.com/",
+  "facebook": "https://www.facebook.com/ValhallaMusicVenue/",
+  "instagram": "https://www.instagram.com/valhalla.nz/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-12: website read, deals recorded. Live music bar. Igorrr, Kylesa Auckland, Converge (Meow Nui) and Bloodbath Auckland on its list are at other venues and were skipped. Donal Gunning (22 Jan) and IntheirImage (27 Feb), on file from Eventfinda, are not on",
   "lat": -41.2948002,
   "lng": 174.7753363,
   "status": "open"
@@ -16076,12 +16148,12 @@
   "address": "21 Blair Street, Te Aro, Wellington 6011",
   "category_hint": "bar",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/100063657096198/",
+  "instagram": "https://www.instagram.com/lynottsirishpub/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-12: no own website, Facebook or Instagram still to be read. Facebook URL is the page id taken from a FB video post URL (facebook.com/100063657096198/videos/...). Read IG/FB for the Thursday 6:30pm quiz (check it still runs) and any 2-for-1 burger night.",
   "lat": -41.2934239,
   "lng": 174.7833208,
   "status": "open"
@@ -16091,16 +16163,17 @@
   "suburb": "CBD (Cuba Street Area)",
   "address": "232 Cuba Street, Te Aro, Wellington",
   "category_hint": "bar",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://superfina.co.nz/",
+  "facebook": "https://www.facebook.com/profile.php?id=61588429423658",
+  "instagram": "https://www.instagram.com/superfina_welly/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-12: website read, deals recorded. New Latin margarita and mezcal bar (WCC alcohol notice Jan 2026), open 7 days brunch till late. Taco Tuesday has no hours on the page.",
   "lat": -41.2959458,
   "lng": 174.7740316,
-  "status": "open"
+  "status": "open",
+  "phone": "04 213 9985"
  },
  {
   "venue": "Island Bay Festival site (Avon Street to Shorland Park)",
@@ -16363,29 +16436,30 @@
   "suburb": "CBD (Cuba Street Area)",
   "address": "Cuba Street, Te Aro, Wellington",
   "category_hint": "bar",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.elbarrio.nz/",
+  "facebook": "https://www.facebook.com/elbarriowellington",
+  "instagram": "https://www.instagram.com/elbarriowellington/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Coordinates approximate (suburb or street level), please verify.",
+  "notes": "Coordinates approximate (suburb or street level), please verify. Checked 2026-12-12: website read, deals recorded. Real address is Level 2, 35 Dixon Street, Te Aro (batch address 'Cuba Street' is approximate). Hours Tue 5pm-1am, Wed-Thu 5pm-2am, Fri-Sat 5pm-4am. FB needed for Wednesday karaoke drink deal prices and Fri/Sat cocktail h",
   "lat": -41.2925,
   "lng": 174.7745,
-  "status": "open"
+  "status": "open",
+  "phone": "04 333 0261"
  },
  {
   "venue": "Vogelmorn Bowling Club",
   "suburb": "Brooklyn",
   "address": "Vogelmorn Road, Brooklyn, Wellington",
   "category_hint": "club",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.vogelmorn.nz/",
+  "facebook": "https://www.facebook.com/vogelmornnz/",
+  "instagram": "https://www.instagram.com/vogelmorn/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Coordinates approximate (suburb or street level), please verify.",
+  "notes": "Coordinates approximate (suburb or street level), please verify. Checked 2026-12-12: website read, deals recorded. Real address is 93 Mornington Road, Brooklyn (batch says Vogelmorn Road). Bar is 'Vogelmorn Upstairs'. Read IG @vbc.eats and FB for the weekly specials and any Thursday football or quiz night.",
   "lat": -41.306,
   "lng": 174.76,
   "status": "open"
