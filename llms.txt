@@ -8,29 +8,29 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-12:
+As at 2026-12-15:
 
-- **855 deals** across **235 venues**
-- **1084 venues** tracked in total
-- **276 dated events** in the community calendar
+- **872 deals** across **237 venues**
+- **1077 venues** tracked in total
+- **305 dated events** in the community calendar
 
 ### Deals by day of the week
 
 - **Monday**: 84 deals
-- **Tuesday**: 151 deals
-- **Wednesday**: 143 deals
-- **Thursday**: 137 deals
-- **Friday**: 124 deals
-- **Saturday**: 76 deals
-- **Sunday**: 77 deals
+- **Tuesday**: 153 deals
+- **Wednesday**: 146 deals
+- **Thursday**: 140 deals
+- **Friday**: 127 deals
+- **Saturday**: 79 deals
+- **Sunday**: 80 deals
 - **Every day** (runs all week): 63 deals
 
 ### Deals by category
 
-- **Food deals**: 550
+- **Food deals**: 562
 - **Entertainment, live music and gigs**: 96
 - **Drink deals**: 90
-- **Happy hours**: 75
+- **Happy hours**: 80
 - **General discounts**: 41
 - **Quiz nights and activities**: 3
 
@@ -43,9 +43,9 @@ As at 2026-12-12:
 - **Waterfront**: 49 deals
 - **Petone**: 40 deals
 - **Johnsonville**: 38 deals
+- **Newtown**: 36 deals
 - **Thorndon**: 33 deals
-- **Upper Hutt**: 28 deals
-- **Newtown**: 24 deals
+- **Upper Hutt**: 33 deals
 - **Hataitai**: 19 deals
 - **Lower Hutt**: 17 deals
 - **Island Bay**: 17 deals
@@ -95,13 +95,13 @@ As at 2026-12-12:
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
 - [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 146 deals.
-- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 213 deals.
-- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 204 deals.
-- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 198 deals.
-- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 185 deals.
-- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 139 deals.
-- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 139 deals.
-- [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 75 deals.
+- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 215 deals.
+- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 207 deals.
+- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 201 deals.
+- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 188 deals.
+- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 142 deals.
+- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 142 deals.
+- [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 80 deals.
 - [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 51 deals.
 - [All days and categories](https://welly-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://welly-deals-by-day.co.nz/sitemap-hubs.xml)
@@ -116,6 +116,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Dirty Little Secret, Courtenay Place Area - 14 deals](https://welly-deals-by-day.co.nz/venue/dirty-little-secret.html)
 - [The Realm Hataitai, Hataitai - 14 deals](https://welly-deals-by-day.co.nz/venue/the-realm-hataitai.html)
 - [MISU, CBD (Cuba Street Area) - 12 deals](https://welly-deals-by-day.co.nz/venue/misu.html)
+- [The Beijing Restaurant, Newtown - 12 deals](https://welly-deals-by-day.co.nz/venue/the-beijing-restaurant.html)
 - [The Junction, Courtenay Place Area - 12 deals](https://welly-deals-by-day.co.nz/venue/the-junction.html)
 - [Glou Glou, Courtenay Place Area - 11 deals](https://welly-deals-by-day.co.nz/venue/glou-glou.html)
 - [Hippo Bar & Restaurant, Waterfront - 11 deals](https://welly-deals-by-day.co.nz/venue/hippo-bar-and-restaurant.html)
@@ -164,6 +165,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Inn Keeper of Johnsonville, Johnsonville - 6 deals](https://welly-deals-by-day.co.nz/venue/the-inn-keeper-of-johnsonville.html)
 - [Best Ugly Bagels (Swan Lane), CBD (Cuba Street Area) - 5 deals](https://welly-deals-by-day.co.nz/venue/best-ugly-bagels-swan-lane.html)
 - [Brew'd Boulcott, Lower Hutt - 5 deals](https://welly-deals-by-day.co.nz/venue/brew-d-boulcott.html)
+- [Brewtown Upper Hutt, Upper Hutt - 5 deals](https://welly-deals-by-day.co.nz/venue/brewtown-upper-hutt.html)
 - [Burger Wisconsin, Island Bay - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin.html)
 - [Burger Wisconsin Mana, Paremata - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin-mana.html)
 - [Burger Wisconsin Northland, Northland - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin-northland.html)

@@ -79,15 +79,16 @@
   "suburb": "CBD (Cuba Street Area)",
   "address": "146 Cuba St, Te Aro, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://kaffeeeis.co.nz",
+  "facebook": "https://www.facebook.com/Kaffee-Eis-179692282072572/",
+  "instagram": "https://www.instagram.com/kaffee_eis/",
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Kaffee+Eis+Cuba+Street+Wellington",
-  "notes": "1,210 Google reviews, open until 11pm. Scanned 2026-06-18: No website found. FB page exists in search (6.3K followers, ice cream/gelato) but handle not directly accessible. Instagram @kaffeeeis exists but 0 posts; @kaffeeeis_wellington not found. Gelato/coffee shop at $ price — no deals expected or found.",
+  "notes": "1,210 Google reviews, open until 11pm. Scanned 2026-06-18: No website found. FB page exists in search (6.3K followers, ice cream/gelato) but handle not directly accessible. Instagram @kaffeeeis exists but 0 posts; @kaffeeeis_wellington not found. Gelato/coffee shop at $ price — no deals expected or found. Checked 2026-12-15: website read, no weekly deals or events listed. Small local gelato group (5 stores, 100% locally owned), fine to list. Site has no menu or specials page; facebook and instagram links come from the site footer. Same site as Kaffee Eis Courtenay Place. Uber Eats listing",
   "lat": -41.293681,
-  "lng": 174.775321
+  "lng": 174.775321,
+  "phone": "+64 4 803 3620"
  },
  {
   "venue": "Floriditas",
@@ -446,7 +447,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": "https://www.google.com/maps/search/Underground+Bar+139+Cuba+Street+Wellington",
-  "notes": "Scanned 2026-06-18: no Facebook, Instagram, or website found. FB search returned no Wellington results. Very new/low-profile — no online deals presence. No deals recorded.",
+  "notes": "Scanned 2026-06-18: no Facebook, Instagram, or website found. FB search returned no Wellington results. Very new/low-profile — no online deals presence. No deals recorded. Checked 2026-12-15: no website, Facebook or Instagram found. Probably gone or never had a presence. Not marked closed because Maps only says 'may be closed' and a basement bar could sit under the shop. Not worth a social read.",
   "lat": -41.293221,
   "lng": 174.775922
  },
@@ -761,12 +762,12 @@
   "address": "117 Cuba St, Te Aro, Wellington",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/Angry-Ramen-Lower-Hutt-105461827919875/",
+  "instagram": "https://www.instagram.com/angryramen/",
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/search/Angry+Ramen+Cuba+Street+Wellington",
-  "notes": "Only 3 Google reviews - very new. Scanned 2026-06-18: No website found. FB search found no Cuba St page (separate Angry Ramen at 44 The Terrace is unrelated). Instagram @angryramenwellington does not exist. No social media presence found — too new. No deals recorded.",
+  "notes": "Only 3 Google reviews - very new. Scanned 2026-06-18: No website found. FB search found no Cuba St page (separate Angry Ramen at 44 The Terrace is unrelated). Instagram @angryramenwellington does not exist. No social media presence found — too new. No deals recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Open and trading. Facebook and Instagram are brand-wide accounts also covering the Lower Hutt and The Terrace branches, so read for Cuba St specific offers only. Third-party menu at angry-ramen.wheree.com is not the venu",
   "lat": -41.2927,
   "lng": 174.776231
  },
@@ -805,15 +806,16 @@
   "suburb": "CBD (Lambton Quay)",
   "address": "Old Bank Arcade, 233-237 Lambton Quay, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.smiththegrocer.co.nz",
+  "facebook": "https://www.facebook.com/smiththegrocer/",
+  "instagram": "https://www.instagram.com/smiththegrocer/",
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Smith+the+Grocer+Cafe+Lambton+Quay+Wellington",
-  "notes": "1,060 Google reviews, $20-30. Scanned 2026-06-27: Specialty grocer-cafe; no website/social media identified for deals; daytime grocery/cafe concept with no recurring qualifying deals.",
+  "notes": "1,060 Google reviews, $20-30. Scanned 2026-06-27: Specialty grocer-cafe; no website/social media identified for deals; daytime grocery/cafe concept with no recurring qualifying deals. Checked 2026-12-15: website read, no weekly deals or events listed. Cafe with an own website (July note said none). Facebook and instagram links from the site footer. In-store specials board is not published online, so a Facebook read could show the pie of the day price. Gift voucher, ga",
   "lat": -41.285861,
-  "lng": 174.776242
+  "lng": 174.776242,
+  "phone": "04 473 8591"
  },
  {
   "venue": "cafe CLOUD",
@@ -821,29 +823,31 @@
   "address": "86 Lambton Quay, Wellington",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/cafecloudnz/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/cafe+CLOUD+Lambton+Quay+Wellington",
-  "notes": "143 Google reviews, $1-10. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found.",
+  "notes": "143 Google reviews, $1-10. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Some directory sites list the same address as 'Coffee 86' (restaurantguru, cybo), possibly a rename or a second name; worth confirming on the Facebook page. Maps hours are Mon-Fri only.",
   "lat": -41.279556,
-  "lng": 174.776287
+  "lng": 174.776287,
+  "phone": "+64 4 473 8686"
  },
  {
   "venue": "Kakariki Coffee",
   "suburb": "CBD (Lambton Quay)",
   "address": "10 Customhouse Quay, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://kakarikicoffee.nz",
+  "facebook": "https://www.facebook.com/p/Kakariki-Coffee-100085452117231/",
+  "instagram": "https://www.instagram.com/kakarikicoffee/",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Kakariki+Coffee+Customhouse+Quay+Wellington",
-  "notes": "73 Google reviews, $20-30. Scanned 2026-06-27: Coffee-focused daytime cafe; no website or social identified with recurring deals; no qualifying deals.",
+  "notes": "73 Google reviews, $20-30. Scanned 2026-06-27: Coffee-focused daytime cafe; no website or social identified with recurring deals; no qualifying deals. Checked 2026-12-15: website read, no weekly deals or events listed. Own website exists (July note said none). Facebook and instagram links come from the site footer. Seasonal Christmas drinks on the menu are not deals.",
   "lat": -41.282212,
-  "lng": 174.778395
+  "lng": 174.778395,
+  "phone": "+64 22 013 4354"
  },
  {
   "venue": "Sierra Cafe",
@@ -881,14 +885,15 @@
   "address": "226 Lambton Quay (1st floor, Whitcoulls), Wellington",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/theannexecafe/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/The+Annexe+Cafe+Lambton+Quay+Wellington",
-  "notes": "167 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found.",
+  "notes": "167 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. First-floor cafe inside the Whitcoulls bookshop. Facebook snippet mentions a weekly brunch special, so the Facebook read is worth doing for a price and day. Maps 'Add website' means none on Google.",
   "lat": -41.283159,
-  "lng": 174.775222
+  "lng": 174.775222,
+  "phone": "+64 4 499 8900"
  },
  {
   "venue": "Pravda Cafe & Grill",
@@ -916,22 +921,23 @@
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Concorde+Cafe+Lambton+Quay+Wellington",
-  "notes": "115 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found.",
+  "notes": "115 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Also traded as Concorde Cafe Patisserie in directories; known for cheap filled rolls, pies and cheese scones. Maps website link is a dead end, so treat as no online presence. Phone or visit is the only way to learn of an",
   "lat": -41.279703,
-  "lng": 174.776138
+  "lng": 174.776138,
+  "phone": "+64 4 499 0696"
  },
  {
   "venue": "Gemini Cafe & Eatery",
   "suburb": "CBD (Lambton Quay)",
   "address": "20 Brandon St, Wellington",
   "category_hint": "cafe",
-  "website": null,
+  "website": "https://www.geminicafe.co.nz",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/gemini_cafe",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Gemini+Cafe+%26+Eatery+Brandon+Street+Wellington",
-  "notes": "495 Google reviews, $20-30. Scanned 2026-06-27: Noted for \"aesthetic drinks\" and \"funky environment\" in reviews; no deal mentions in search results; no qualifying deals found.",
+  "notes": "495 Google reviews, $20-30. Scanned 2026-06-27: Noted for \"aesthetic drinks\" and \"funky environment\" in reviews; no deal mentions in search results; no qualifying deals found. Checked 2026-12-15: website read, no weekly deals or events listed. Own website exists (July note said none). Three branches (20 Brandon St, 50 Manners St, 55 The Terrace), a small local group so fine to list. No Facebook URL shown on the site or in search results, only the instagram lin",
   "lat": -41.283297,
   "lng": 174.776708
  },
@@ -955,15 +961,16 @@
   "suburb": "CBD (Lambton Quay)",
   "address": "26 Panama St, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.collectivecoffee.co.nz",
+  "facebook": "https://www.facebook.com/collectivecoffeeNZ",
+  "instagram": "https://www.instagram.com/collective_coffee_nz/",
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Collective+Coffee+Shop+%26+Co+Panama+Street+Wellington",
-  "notes": "61 Google reviews, $1-20. Scanned 2026-06-27: Coffee shop; no website or social media identified with recurring deals; no qualifying deals.",
+  "notes": "61 Google reviews, $1-20. Scanned 2026-06-27: Coffee shop; no website or social media identified with recurring deals; no qualifying deals. Checked 2026-12-15: website read, no weekly deals or events listed. Own website exists (July note said none). Facebook and instagram links from the site. Phone is from a third-party directory (chamberofcommerce.co.nz), not the site. Venue sits inside the WCC Te Awe library on Brandon/Pan",
   "lat": -41.283788,
-  "lng": 174.776084
+  "lng": 174.776084,
+  "phone": "+64 22 183 7123"
  },
  {
   "venue": "La Cloche Terrace | Wellington French Cafe & Catering",
@@ -985,13 +992,14 @@
   "suburb": "CBD (Lambton Quay)",
   "address": "Lambton Quay area, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://cafemamba.co.nz",
+  "facebook": "https://www.facebook.com/plimmersteps/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Cafe+Mamba+Wellington",
-  "notes": "106 Google reviews, $10-20. Exact address not captured during Phase 1 - confirm during Step 1 scan. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found."
+  "notes": "106 Google reviews, $10-20. Exact address not captured during Phase 1 - confirm during Step 1 scan. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found. Checked 2026-12-15: website read, no weekly deals or events listed. Address correction: the batch row says 'Lambton Quay area', the real address is 5 Plimmer Steps, Wellington CBD (top of the Plimmer Steps, off Lambton Quay). Facebook page is /plimmersteps/ (named Cafe Mamba). No Instagr",
+  "phone": "022 370 0680 / 04 472 2952"
  },
  {
   "venue": "little grump",
@@ -1029,14 +1037,15 @@
   "address": "28 Grey St, Wellington",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Cafe-Koffee-Station-61563467482259/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Cafe+Koffee+Station+Grey+Street+Wellington",
-  "notes": "114 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found.",
+  "notes": "114 Google reviews, $10-20. Scanned 2026-06-27: No website or social media identified in scan; daytime cafe in Lambton Quay; no qualifying deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. No own website. Facebook page found via search; no Instagram found. Hashtags in a snippet (#cafekoffeestation) suggest an Instagram may exist but no URL surfaced.",
   "lat": -41.284275,
-  "lng": 174.775896
+  "lng": 174.775896,
+  "phone": "+64 4 280 0965"
  },
  {
   "venue": "The Old Bailey",
@@ -1359,15 +1368,16 @@
   "suburb": "Courtenay Place Area",
   "address": "29 Courtenay Pl, Wellington",
   "category_hint": "ice cream / cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://kaffeeeis.co.nz",
+  "facebook": "https://www.facebook.com/Kaffee-Eis-179692282072572/",
+  "instagram": "https://www.instagram.com/kaffee_eis/",
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Kaffee+Eis+Courtenay+Place+Wellington",
-  "notes": "690 Google reviews, $ price range, ice cream & coffee. Scanned 2026-06-26: Website — none found. FB — searched \"kaffee eis wellington\" and \"kaffee eis courtenay\"; no matching page found (only unrelated international pages). IG — handles @kaffeeeis_wellington and @kaffeeiswellington both page-not-available. No online presence found; no qualifying deals or events.",
+  "notes": "690 Google reviews, $ price range, ice cream & coffee. Scanned 2026-06-26: Website — none found. FB — searched \"kaffee eis wellington\" and \"kaffee eis courtenay\"; no matching page found (only unrelated international pages). IG — handles @kaffeeeis_wellington and @kaffeeiswellington both page-not-available. No online presence found; no qualifying deals or events. Checked 2026-12-15: website read, no weekly deals or events listed. Small local gelato group, fine to list. Shared brand site with Kaffee Eis Cuba Street; facebook and instagram links from the site footer (one brand page for all stores).",
   "lat": -41.293899,
-  "lng": 174.782075
+  "lng": 174.782075,
+  "phone": "+64 4 384 8040"
  },
  {
   "venue": "Hummingbird Restaurant & Lounge",
@@ -1450,12 +1460,12 @@
   "address": "37 Jessie St / 102-104 Tory St, Wellington",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/people/Mystic-Kitchen/100046589324463/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Mystic+Kitchen+Tory+Street+Wellington",
-  "notes": "311 Google reviews, $10-20. Scanned 2026-06-26: Website — none found. FB — searched mystic kitchen wellington; no Wellington page found. IG — handles @mystickitchenwellington and @mystic_kitchen_wlg both page-not-available. No online presence found; no qualifying deals or events."
+  "notes": "311 Google reviews, $10-20. Scanned 2026-06-26: Website — none found. FB — searched mystic kitchen wellington; no Wellington page found. IG — handles @mystickitchenwellington and @mystic_kitchen_wlg both page-not-available. No online presence found; no qualifying deals or events. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Previously called Gipsy Kitchen (an older Facebook page /Gipsy-Kitchen-166251323428395/ is linked from Neat Places and the restaurantguru URL still says Gypsy Kitchen). Snippet mentions 'our Jessie st Te Aro store', so t"
  },
  {
   "venue": "The Library",
@@ -1765,15 +1775,16 @@
   "suburb": "CBD (Lambton Quay)",
   "address": "InterContinental Wellington, 2 Grey St, Wellington",
   "category_hint": "dinner theater",
-  "website": null,
-  "facebook": null,
+  "website": "https://lepetitchef.com/wellington/",
+  "facebook": "https://www.facebook.com/InterContinental.Wellington/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Petit+Chef+Wellington",
-  "notes": "271 Google reviews, $100+, projection-mapped dinner theater experience. On Grey St (InterContinental Wellington) - within Zone 2 (CBD Lambton Quay) footprint, found during Zone 4 (Waterfront) sweep. Scanned 2026-06-26: Le Petit Chef is a world-famous theatrical/cinematic dining experience (miniature projected chef concept) hosted at InterContinental Wellington; ticketed per-event pricing; no recurring weekly public deals.",
+  "notes": "271 Google reviews, $100+, projection-mapped dinner theater experience. On Grey St (InterContinental Wellington) - within Zone 2 (CBD Lambton Quay) footprint, found during Zone 4 (Waterfront) sweep. Scanned 2026-06-26: Le Petit Chef is a world-famous theatrical/cinematic dining experience (miniature projected chef concept) hosted at InterContinental Wellington; ticketed per-event pricing; no recurring weekly public deals. Checked 2026-12-15: reported closed, see evidence. Closed per Maps and Bing. A Bing snippet of an InterContinental Instagram post 'He's back - and he's bringing friends' is undated and may be the earlier Le Petit Chef and Friends launch. It was a ticketed show with no re",
   "lat": -41.28453,
-  "lng": 174.7768
+  "lng": 174.7768,
+  "status": "closed"
  },
  {
   "venue": "Extra Extra Cafe",
@@ -1840,15 +1851,16 @@
   "suburb": "Thorndon",
   "address": "342a Tinakori Rd, Thorndon, Wellington",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://goodswellington.com",
+  "facebook": "https://www.facebook.com/goodswellington1/",
+  "instagram": "https://www.instagram.com/goodswellington/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/GOODS+Manufactory+and+Cafe+Tinakori+Road+Wellington",
-  "notes": "310 Google reviews, $10-20. Scanned 2026-06-26: Website (goodsmanufactory.co.nz) — DNS error, domain not found. FB — no results for goods manufactory. IG (@goods_manufactory, @goodsmanufactory) — both handles not found. No qualifying deals or events.",
+  "notes": "310 Google reviews, $10-20. Scanned 2026-06-26: Website (goodsmanufactory.co.nz) — DNS error, domain not found. FB — no results for goods manufactory. IG (@goods_manufactory, @goodsmanufactory) — both handles not found. No qualifying deals or events. Checked 2026-12-15: website read, no weekly deals or events listed. Website exists (July note said the domain failed). It is a one-page site run by the Good Grief Baking group (3 locations: Goods, Good Grief Baking, Little Grump), a small local group so fine to list. Phone from directory",
   "lat": -41.278714,
-  "lng": 174.768831
+  "lng": 174.768831,
+  "phone": "04 473 4151"
  },
  {
   "venue": "T Q Cafe",
@@ -1861,9 +1873,10 @@
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/T+Q+Cafe+Thorndon+Quay+Wellington",
-  "notes": "307 Google reviews, $10-20. Scanned 2026-06-26: Website — none found. FB — no results for TQ Cafe Thorndon Quay. IG (@tqcafe) — handle not found. No qualifying deals or events.",
+  "notes": "307 Google reviews, $10-20. Scanned 2026-06-26: Website — none found. FB — no results for TQ Cafe Thorndon Quay. IG (@tqcafe) — handle not found. No qualifying deals or events. Checked 2026-12-15: no website, Facebook or Instagram found. Also traded as Thorndon Quay Cafe. Large standard breakfast and lunch menu on DoorDash and Maps. Only a visit or phone call could reveal a lunch special.",
   "lat": -41.277165,
-  "lng": 174.780736
+  "lng": 174.780736,
+  "phone": "+64 4 499 7876"
  },
  {
   "venue": "Cafe 93",
@@ -3174,14 +3187,15 @@
   "address": "197 Jackson St, Petone, Lower Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/people/Morteza-Kebab-Bakery/61576618118216/",
+  "instagram": "https://www.instagram.com/mortezakebab.bakery/",
   "is_chain": false,
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/search/Morteza+Kebab+and+Bakery+Petone",
-  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found.",
+  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Two-shop local business (Newtown at 183 Riddiford St and this Petone shop opened late 2025). A second Uber Eats listing for 'Morteza Bakery & Kebab' is the Newtown shop. Facebook page is thin (12 likes), Instagram is the",
   "lat": -41.225275,
-  "lng": 174.878866
+  "lng": 174.878866,
+  "phone": "022 373 2914"
  },
  {
   "venue": "The Simply Grill Kitchen",
@@ -3594,13 +3608,13 @@
   "suburb": "Petone",
   "address": "52 Fitzherbert St, Petone, Lower Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://goodfortunecoffee.co.nz",
+  "facebook": "https://www.facebook.com/goodfortunecoffeeco",
+  "instagram": "https://www.instagram.com/goodfortunecoffeeco/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/House+of+Good+Fortune+Petone",
-  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found.",
+  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found. Checked 2026-12-15: website read, no weekly deals or events listed. Own website exists (July note said none). Facebook and instagram links from the site footer, which are the roastery's brand pages. Cafe is Monday to Friday only. Phone numbers on the site are the roastery sales contacts,",
   "lat": -41.222696,
   "lng": 174.876189
  },
@@ -3812,9 +3826,10 @@
   "is_chain": false,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/Fish+Boys+Petone",
-  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found.",
+  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Bing hours: 11:30 am to 8 pm Tue to Sun, Monday 4 pm to 8 pm, phone 04 589 4024; Bing rates it 4.8 (310 reviews). DoorDash and Uber Eats listings exist but were not opened (app pages, no own-site deals).",
   "lat": -41.225356,
-  "lng": 174.878734
+  "lng": 174.878734,
+  "phone": "04 589 4024"
  },
  {
   "venue": "Golden Horse Takeaway",
@@ -3827,9 +3842,10 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Golden+Horse+Takeaway+Petone",
-  "notes": "Scanned 2026-07-06: No website, no Facebook page found. No deals or events found.",
+  "notes": "Scanned 2026-07-06: No website, no Facebook page found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Bing hours: 11 am to 8 pm daily except Monday 4:30 pm to 8 pm; phone 04 568 7998. Old-school Chinese takeaway and fish and chip shop per CNFood (third party).",
   "lat": -41.223896,
-  "lng": 174.886588
+  "lng": 174.886588,
+  "phone": "04 568 7998"
  },
  {
   "venue": "Light House Cinema Petone",
@@ -3917,9 +3933,10 @@
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Cookies+Cafe+Petone",
-  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found.",
+  "notes": "Scanned 2026-07-06: No website, no Facebook page found, no Instagram found. No social presence. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Open and trading but with no online presence found. Only a visit or call (04 977 0823) could reveal any special.",
   "lat": -41.220874,
-  "lng": 174.876167
+  "lng": 174.876167,
+  "phone": "+64 4 977 0823"
  },
  {
   "venue": "Petone Coffee Shop and Takeaways",
@@ -4001,15 +4018,16 @@
   "suburb": "Lower Hutt",
   "address": "134 High St, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://romanskitchen.co.nz",
+  "facebook": "https://www.facebook.com/100095523758779/",
+  "instagram": "https://www.instagram.com/r0mans_kitchen/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no own website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no own website, no FB/IG found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Small two-branch local business. Own site's footer and hours are for the Cuba St branch (245 Cuba St, 02102753584), Bing panel gives the Lower Hutt branch 04 210 1134 and open 11:30 am to 10 pm (to 11 pm Thu to Sat). Fac",
   "lat": -41.211436,
-  "lng": 174.899646
+  "lng": 174.899646,
+  "phone": "04 210 1134"
  },
  {
   "venue": "Bellbird Eatery",
@@ -4032,14 +4050,15 @@
   "address": "9A Margaret St, Lower Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100054321978852",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (693 followers) no deal posts. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (693 followers) no deal posts. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Open and trading (546 reviews, 4.6). No deal on file; Facebook read is all that is left.",
   "lat": -41.209267,
-  "lng": 174.904026
+  "lng": 174.904026,
+  "phone": "+64 4 566 8383"
  },
  {
   "venue": "Indiana Street Food",
@@ -4047,12 +4066,12 @@
   "address": "1 Rutherford St, Lower Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/profile.php/?id=61560286574016",
+  "instagram": "https://www.instagram.com/indiana_street_food/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB; IG (32 followers) inactive. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB; IG (32 followers) inactive. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. ADDRESS DOUBT: batch says 1 Rutherford St, DoorDash says 1A Moohan St, Maps says 63 Cambridge Ter, and an Instagram reel describes it as a stall at the Riverbank farmers market (Rutherford St, Saturdays 6 am to 2 pm). 1",
   "lat": -41.204511,
   "lng": 174.910959
  },
@@ -4061,13 +4080,13 @@
   "suburb": "Lower Hutt",
   "address": "Centre City Plaza, 51 Queens Dr, Lower Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.banoopersian.co.nz/",
+  "facebook": "https://www.facebook.com/p/Banoo-Persian-restaurant-and-takeaway-61573058515654/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (412 followers) unrelated content. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (412 followers) unrelated content. No deals. Checked 2026-12-15: check could not be finished. Site unread, so no nil is claimed. Maps says temporarily closed (615 reviews, 4.8), a Uber Eats listing exists. Worth a manual look at the site and a Facebook read once it reopens.",
   "lat": -41.210302,
   "lng": 174.902853,
   "geo_approx": true
@@ -4092,15 +4111,17 @@
   "suburb": "Lower Hutt",
   "address": "66 Bloomfield Terrace, Lower Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://thegreatchilli.co.nz/",
+  "facebook": "https://www.facebook.com/p/The-Great-Chilli-Restaurant-Lower-Hutt-61557163855201/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (400 followers) video content no deal caption. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (400 followers) video content no deal caption. No deals. Checked 2026-12-15: reported closed, see evidence. Rebranded: Punjabi Rasoi Lower Hutt now trades at this address, 11.30am-11.30pm Mon-Sun, fully licensed. Punjabi Rasoi is a small local group (Lower Hutt, Upper Hutt, Newlands) and is a candidate for a new venue record.",
   "lat": -41.212677,
-  "lng": 174.907303
+  "lng": 174.907303,
+  "phone": "04 974 9030",
+  "status": "closed"
  },
  {
   "venue": "Central Thai Restaurant",
@@ -4108,14 +4129,15 @@
   "address": "241 High St, Lower Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Central-Thai-Restaurant-100063491116443/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (495 followers) food photos only. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (495 followers) food photos only. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Open and trading. Two Facebook URLs show in results (numeric id and the /p/ page); the /p/ one is recorded. Facebook is the only thing left to read.",
   "lat": -41.208386,
-  "lng": 174.904301
+  "lng": 174.904301,
+  "phone": "04 566 2138"
  },
  {
   "venue": "Pandan Asian Cuisine",
@@ -4153,14 +4175,15 @@
   "address": "180 High St, Lower Hutt",
   "category_hint": "bar-restaurant",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Stockyard-BAR-Restaurant-61586753092321/",
+  "instagram": "https://www.instagram.com/stories/stockyardlowerhutt/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Likely a 2026 rename of the Cutlers / Wind & Whistle premises at 180 High St. Unclear whether it still trades in December, check Facebook first. The June lunch special and Wed and Fri pool comp are leads only, undated te",
   "lat": -41.20952,
-  "lng": 174.902915
+  "lng": 174.902915,
+  "phone": "04 568 4344 (Bing card for 180 High Street, listed under Cutters Bar)"
  },
  {
   "venue": "Roadhouse Bar and Grill",
@@ -4169,13 +4192,14 @@
   "category_hint": "bar-restaurant",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/the_workshop_lowerhutt/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Renamed from Roadhouse Bar and Grill to The Workshop Lower Hutt, same address and phone. Trading. Instagram is the only channel to read. A Bing snippet of an Instagram post about 'free feed' and 'Meal Deal' reads like a",
   "lat": -41.210889,
-  "lng": 174.901336
+  "lng": 174.901336,
+  "phone": "04 566 6043"
  },
  {
   "venue": "Simply Banh Mi",
@@ -4218,54 +4242,58 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no website, Facebook or Instagram found. No own channels exist, so there is nothing further to read online. Family Meal Deal and Combo items on the third-party menu are standard menu combos, not deals.",
   "lat": -41.189352,
-  "lng": 174.943424
+  "lng": 174.943424,
+  "phone": "04 567 7806"
  },
  {
   "venue": "Anusha Indian Takeaway",
   "suburb": "Lower Hutt",
   "address": "829 High St, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "http://www.anusha.co.nz/",
+  "facebook": "https://www.facebook.com/p/Anusha-Indian-Takeaway-100063620841738/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (82 followers) empty profile. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (82 followers) empty profile. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. 'Special' on the site is a menu tab name, not an offer. Facebook page last visible in Bing snippet is 28 Feb 2022. Instagram result @anushadandekar is a celebrity account, not the shop. The PDF prices ($23 lamb biryani)",
   "lat": -41.198877,
-  "lng": 174.934611
+  "lng": 174.934611,
+  "phone": "04 567 9190"
  },
  {
   "venue": "Saffron Kitchen",
   "suburb": "Lower Hutt",
   "address": "378 High St, Lower Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://saffronkitchen.co.nz/",
+  "facebook": "https://www.facebook.com/saffronkitchen.shop/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (tiny, ~40 followers) no content. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (tiny, ~40 followers) no content. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading takeaway. Facebook page saffronkitchen.shop shows in Bing; the earlier July note of 'tiny, ~40 followers' may refer to it. No Instagram found.",
   "lat": -41.209945,
-  "lng": 174.901853
+  "lng": 174.901853,
+  "phone": "04 333 2708"
  },
  {
   "venue": "Panda Paw Eatery",
   "suburb": "Lower Hutt",
   "address": "5 Margaret St, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://pandapaweatery.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: check could not be finished. A reader on a NZ connection should open pandapaweatery.co.nz to finish this row. No own Facebook or Instagram found in two Bing searches (@pandaeatery2021 and a Pandan Asian Cuisine page matched by name only and are diff",
   "lat": -41.209243,
-  "lng": 174.903697
+  "lng": 174.903697,
+  "phone": "04 568 8655"
  },
  {
   "venue": "Gobble n Nibble Eatery",
@@ -4278,24 +4306,27 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no website, Facebook or Instagram found. Trades at 296 High St, the same address as Tarbush Kebab Shop (permanently closed per Maps), so it is probably the successor business; opened around May 2026. Hours per Bing: Tue to Sat and Mon 11 am to 12:20 am, Sunday",
   "lat": -41.207692,
-  "lng": 174.906386
+  "lng": 174.906386,
+  "phone": "022 018 5118"
  },
  {
   "venue": "Tarbush Kebab Shop",
   "suburb": "Lower Hutt",
   "address": "296 High St, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://tarbush.co.nz",
+  "facebook": "https://www.facebook.com/tarbushcunz/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: reported closed, see evidence. Another batch venue, Gobble n Nibble Eatery, is at the same address 296 High St, which may be the successor business (see that row). Last Bing snippet of the shop's Facebook page is 5 Sept 2025 (biryani promotion), so cl",
   "lat": -41.207692,
-  "lng": 174.906386
+  "lng": 174.906386,
+  "phone": "020 4043 0138",
+  "status": "closed"
  },
  {
   "venue": "La Kebab",
@@ -4318,14 +4349,15 @@
   "address": "Queens Dr, Lower Hutt (Queensgate)",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/spicetradersqueensgate/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no dedicated FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no dedicated FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. A second Facebook page, facebook.com/cpspicetraders/, also showed in Bing and may be the same business. Facebook read is all that is left.",
   "lat": -41.209239,
-  "lng": 174.904921
+  "lng": 174.904921,
+  "phone": "04 213 9536"
  },
  {
   "venue": "Kokodak Chicken - Lower Hutt",
@@ -4349,12 +4381,12 @@
   "address": "Queensgate Shopping Centre, Lower Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/Frenchkisswelly/",
+  "instagram": "https://www.instagram.com/frenchkisswelly/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Small three-outlet NZ group, not a massive chain. Phone shown by Bing (06 33 73 23 29) looks like a French-format number, not recorded. Maps shows 'Queensgate shopping center' with no unit number; Bing says 15 Queensgate",
   "lat": -41.209899,
   "lng": 174.906396
  },
@@ -4379,14 +4411,15 @@
   "address": "464 High St, Lower Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/sushimonster723/",
+  "instagram": "https://www.instagram.com/sushimonsterll/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (596 followers) kitchen maintenance closure notice. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (596 followers) kitchen maintenance closure notice. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Two Instagram accounts matched by name: @sushimonsterll (431 posts, recorded) and @__sushi_monster__ (no detail); confirm which is the shop on the social read. Maps suburb is Hutt Central (batch says Lower Hutt, same add",
   "lat": -41.205317,
-  "lng": 174.911659
+  "lng": 174.911659,
+  "phone": "04 567 8894"
  },
  {
   "venue": "KJ Maki Sushi",
@@ -4395,13 +4428,14 @@
   "category_hint": "takeaway",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/maki.kj/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Instagram match is unconfirmed (snippet has no bio). Other results (Kjs Kitchen Facebook profile.php?id=61556328272848, @kj_maki personal-looking, 'One Sushi Lower Hutt' Facebook page from 2021) were not matched to this",
   "lat": -41.211436,
-  "lng": 174.899646
+  "lng": 174.899646,
+  "phone": "04 213 9313"
  },
  {
   "venue": "One Sushi Lower Hutt",
@@ -4453,30 +4487,32 @@
   "suburb": "Lower Hutt",
   "address": "731 High St, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "http://www.pepespizza.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Special Offers section on its own site could not be read, so a human glance at the live page is worthwhile; the section probably shows the same three combos as the ordering page. Bing panel shows the site is own domain,",
   "lat": -41.202969,
-  "lng": 174.928533
+  "lng": 174.928533,
+  "phone": "04 939 1810"
  },
  {
   "venue": "Pizza Land Lower Hutt",
   "suburb": "Lower Hutt",
   "address": "2/3 Trafalgar Square, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://pizzaland.co.nz/",
+  "facebook": "https://www.facebook.com/pizzalandwaterloo/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Own-site hours differ from Bing and the ordering page (own site: Mon 3 pm to 9 pm, Tue open from 11 am on one page but 'Tuesday Closed' on another; ordering page: Tue from 3 pm). Lunch Special says available daily 11 am",
   "lat": -41.214564,
-  "lng": 174.922116
+  "lng": 174.922116,
+  "phone": "04 213 9793"
  },
  {
   "venue": "Pizzlato Lower Hutt",
@@ -4498,13 +4534,13 @@
   "suburb": "Lower Hutt",
   "address": "Avalon Pavillion, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://nomnompizza.co.nz",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/nomnompizzanz/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals."
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Avalon Park Pavilion machine is an unattended vending machine, so there is no walk-in shop or opening hours; keep or drop as a venue at the editor's discretion. Bing snippet of the Hutt Valley NZ Facebook page (14 Apr 20"
  },
  {
   "venue": "Brew'd Boulcott",
@@ -4572,15 +4608,16 @@
   "suburb": "Lower Hutt",
   "address": "9-11 Randwick Rd, Lower Hutt",
   "category_hint": "bar",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.huttparkhotel.co.nz/",
+  "facebook": "https://www.facebook.com/100057156982287/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (640 followers) memorial/tribute post only. No deals.",
+  "notes": "Scanned 2026-07-07: FB (640 followers) memorial/tribute post only. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading sports bar, new owner since Aug 2025. A pub that is likely to post offers on Facebook, so the Facebook read matters. No Instagram found.",
   "lat": -41.222543,
-  "lng": 174.906789
+  "lng": 174.906789,
+  "phone": "04 920 0246"
  },
  {
   "venue": "Twenty Eight",
@@ -4603,14 +4640,15 @@
   "address": "49 Pretoria St, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Sweet-Vanilla-Kitchen-100048607466062/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (8.3K followers) cupcake post no deals. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (8.3K followers) cupcake post no deals. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Address is in Hutt Central, Lower Hutt. Gluten-free, vegan and keto cafe with made-to-order cakes. Facebook is its main channel; a read could reveal weekly specials.",
   "lat": -41.207455,
-  "lng": 174.915168
+  "lng": 174.915168,
+  "phone": "+64 4 566 6147"
  },
  {
   "venue": "BreeZen Cafe",
@@ -4618,12 +4656,12 @@
   "address": "151 High St, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/breezencafe/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (493 followers) chocolate collab post no deals. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (493 followers) chocolate collab post no deals. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Japanese dessert cafe (matcha, acai, mochi) inside the Recovery Hub at 151 High St, Hutt Central. No Instagram URL surfaced (a generic Instagram search page exists but is not the cafe's profile). Facebook is the main cha",
   "lat": -41.209729,
   "lng": 174.901912
  },
@@ -4649,11 +4687,12 @@
   "category_hint": "cafe",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/babylon_dessert_cafe/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals."
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Middle Eastern style dessert cafe (baklava ice cream, milk cakes) in Queensgate, Lower Hutt. Uber Eats platform promos are in leads, not deals. Instagram read is the way to find any weekly special.",
+  "phone": "021 077 3248"
  },
  {
   "venue": "Miss Fortune's",
@@ -4692,12 +4731,12 @@
   "address": "Avalon Park, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Onyx-Coffee-Cart-61568843201101/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: mobile coffee cart, 235 followers, no fixed premises. No deals.",
+  "notes": "Scanned 2026-07-07: mobile coffee cart, 235 followers, no fixed premises. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Mobile coffee cart with a fixed spot in the Avalon Park car park, not a walk-in venue with premises; included as a coffee cart. Company is Onyx Coffee Limited. A Facebook read could show a loyalty or bundle deal.",
   "lat": -41.190295,
   "lng": 174.937724
  },
@@ -4766,30 +4805,32 @@
   "suburb": "Lower Hutt",
   "address": "213 Waiwhetu Rd, Lower Hutt",
   "category_hint": "bakery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.tasteofeurope.net.nz/",
+  "facebook": "https://www.facebook.com/profile.php/?id=100068102387224",
+  "instagram": "https://www.instagram.com/taste_of_europe/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (638 followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (638 followers) no deals found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Suburb is Fairfield (Waiwhetu Rd), Lower Hutt. Facebook URL is the Bing result for Taste of Europe Bakery Ltd (147 likes); Instagram taste_of_europe is described by Bing as a bakery cafe but its city is not stated, so co",
   "lat": -41.211669,
-  "lng": 174.932411
+  "lng": 174.932411,
+  "phone": "04 577 0811"
  },
  {
   "venue": "Little Bread Loaf",
   "suburb": "Lower Hutt",
   "address": "31A Railway Ave, Alicetown, Lower Hutt",
   "category_hint": "bakery",
-  "website": null,
-  "facebook": null,
+  "website": "https://littlebreadloaf.co.nz/",
+  "facebook": "https://www.facebook.com/littlebreadloaf/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (3.9K followers), weekend markets, no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (3.9K followers), weekend markets, no deals found. No deals. Checked 2026-12-15: reported closed, see evidence. The Alicetown (31A Railway Ave) shop is permanently closed per Google Maps and Bing. The business may still trade from a Miramar bakery near Weta (opened June 2023 per Bing snippet) and pop-ups, which is outside this ven",
   "lat": -41.212975,
-  "lng": 174.89709
+  "lng": 174.89709,
+  "status": "closed"
  },
  {
   "venue": "The Bakehouse Bakery",
@@ -4797,14 +4838,15 @@
   "address": "6 Oates St, Stokes Valley, Lower Hutt",
   "category_hint": "bakery",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/The-Bakehouse-Bakery-100057637990145/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (1.7K followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (1.7K followers) no deals found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Suburb on the batch row is Lower Hutt but the address 6 Oates St is Stokes Valley. A second Facebook page facebook.com/StokesValleyBakeryThaiFood appeared in the same results and may be a related page. Instagram not foun",
   "lat": -41.173558,
-  "lng": 174.980926
+  "lng": 174.980926,
+  "phone": "04 563 9072"
  },
  {
   "venue": "Nonys Gelato and Espresso Bar",
@@ -4812,14 +4854,15 @@
   "address": "521 High St, Lower Hutt",
   "category_hint": "dessert",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/nonysgelatoandespressobar/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (622 followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (622 followers) no deals found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Listed as Nony's, 521 High St, Lower Hutt, open Tue-Sun 10/11 am to 9 pm, Mon 3 pm to 9 pm per Bing. Facebook is the only usable channel, Instagram not found. Maps also lists Nony's Waffles (+64 27 211 2976, opens 4 pm)",
   "lat": -41.204881,
-  "lng": 174.91219
+  "lng": 174.91219,
+  "phone": "04 566 6697"
  },
  {
   "venue": "OverComer Homebaked Desserts",
@@ -4827,14 +4870,15 @@
   "address": "44C Cambridge Terrace, Waterloo, Lower Hutt",
   "category_hint": "dessert",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/overComerHomebakedDesserts",
+  "instagram": "https://www.instagram.com/overcomer_homebaked_desserts/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (852 followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (852 followers) no deals found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trades as Overcomer Homebaked Desserts/Cipher Cafe, weekday mornings only. Home bakery style with online ordering. Facebook and Instagram found on Google Maps.",
   "lat": -41.214531,
-  "lng": 174.920965
+  "lng": 174.920965,
+  "phone": "022 026 6099"
  },
  {
   "venue": "The Cheesecake Shop Lower Hutt",
@@ -4856,15 +4900,16 @@
   "suburb": "Lower Hutt",
   "address": "60 Woburn Rd, Lower Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.espressorescue.co.nz/",
+  "facebook": "https://www.facebook.com/EspressoRescueltd/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (1.1K followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (1.1K followers) no deals found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Batch address 60 Woburn Rd is wrong: Google Maps and Bing give 48 Woburn Rd, Woburn, Lower Hutt. Website Find us page still lists old market spots (Petone, Hutt Riverbank, Harbourside) so it may be out of date. Facebook",
   "lat": -41.213948,
-  "lng": 174.900621
+  "lng": 174.900621,
+  "phone": "0210 281 5541"
  },
  {
   "venue": "Shine Cafe",
@@ -4872,14 +4917,15 @@
   "address": "2 Waterloo Rd, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "http://www.facebook.com/shinecafelh",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (88 followers, tiny) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (88 followers, tiny) no deals found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook only. There are two Shine Cafe Facebook pages in results, check which is current. Instagram not found.",
   "lat": -41.208579,
-  "lng": 174.904762
+  "lng": 174.904762,
+  "phone": "04 939 2483"
  },
  {
   "venue": "Normablue Cafe",
@@ -4887,14 +4933,15 @@
   "address": "2 Trafalgar Square, Waterloo, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Normablue-Caf%C3%A8-100047007383653/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (473 followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (473 followers) no deals found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Listed as Normablue Cafe & Catering, 2 Trafalgar Square, Waterloo. Facebook is the only real channel, Instagram not found. Edan site is not the venue's own.",
   "lat": -41.214715,
-  "lng": 174.921677
+  "lng": 174.921677,
+  "phone": "04 560 3532"
  },
  {
   "venue": "B Leaf",
@@ -4902,14 +4949,15 @@
   "address": "408 Hutt Rd, Lower Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/BLeafNZ/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Cafe in Alicetown, linked to Meals on Wheels per a Cylex listing title (B'Leaf by Meals on Wheels). Facebook only, Instagram not found. Batch July note said no FB/IG; Bing now shows BLeafNZ.",
   "lat": -41.216964,
-  "lng": 174.883316
+  "lng": 174.883316,
+  "phone": "022 522 0400"
  },
  {
   "venue": "Ocean Blue Seafoods",
@@ -4917,29 +4965,31 @@
   "address": "812 High St, Lower Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/pages/Ocean%20Blue%20Seafoods/1453145618163278/",
+  "instagram": "https://www.instagram.com/oceanblueseafoods/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook and Instagram matches are by name only (the Bing snippets do not name Lower Hutt), so confirm they are this shop on the social read; a second Facebook result (/oceanblue.seafood/) looks like a personal or differ",
   "lat": -41.198533,
-  "lng": 174.936241
+  "lng": 174.936241,
+  "phone": "04 939 3838"
  },
  {
   "venue": "Moby Dick Fish And Chip Takeaway",
   "suburb": "Lower Hutt",
   "address": "51 Witako St, Epuni, Lower Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.mobydicks.co.nz",
+  "facebook": "https://www.facebook.com/MobyDicksFishAndChips/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (463 followers) no deals found. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (463 followers) no deals found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trades as 'Moby Dicks'. Facebook page has 2K Bing-panel reviews; no Instagram found. Site has no other pages (only privacy and terms).",
   "lat": -41.208547,
-  "lng": 174.922774
+  "lng": 174.922774,
+  "phone": "04 569 9102"
  },
  {
   "venue": "Waiwhetu Seafood Fish & Chips",
@@ -4952,9 +5002,10 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no website, Facebook or Instagram found. Maps suburb is Fairfield (batch says Lower Hutt, same address 225 Waiwhetu Rd). Reviews mention 'family meals' as a standard menu item only. A menuweb.menu PDF at a 'days-bay' path appeared in results but is a different",
   "lat": -41.218326,
-  "lng": 174.921639
+  "lng": 174.921639,
+  "phone": "04 567 4394"
  },
  {
   "venue": "Golden Catch",
@@ -4963,13 +5014,14 @@
   "category_hint": "takeaway",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/thegoldencatch_/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Instagram handle is likely this shop (Bing returned it for the name plus Rata St) but the snippet does not name the suburb, so confirm when the social read is done. Maps suburb is Naenae. Restaurant Guru lists 'Rata St T",
   "lat": -41.199875,
-  "lng": 174.959213
+  "lng": 174.959213,
+  "phone": "04 567 1490"
  },
  {
   "venue": "Calypso Fish & Chips",
@@ -4982,9 +5034,10 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB/IG found. No deals. Checked 2026-12-15: no website, Facebook or Instagram found. Maps puts the suburb as Waiwhetu (batch says Lower Hutt, same address 5 Waiwhetu Rd). calypsotakeaways.co.nz is a Kerikeri chip shop, not this venue. A Hutt Valley Facebook group post turned up in the second Bing search",
   "lat": -41.217965,
-  "lng": 174.921959
+  "lng": 174.921959,
+  "phone": "04 566 2331"
  },
  {
   "venue": "Event Cinemas Queensgate",
@@ -5068,12 +5121,12 @@
   "address": "Pop-up stall, Lower Hutt River bank market",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/kaisersrestaurants/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: pop-up market stall, no fixed premises, no day-specific deals. No deals."
+  "notes": "Scanned 2026-07-07: pop-up market stall, no fixed premises, no day-specific deals. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Pop-up market stall with no address, hours or website. Facebook page (name 'kaisersrestaurants') needs a read for current trading days and any stall dates. Restaurant Guru has a listing (third party, dated 7 Jan 2026 sni"
  },
  {
   "venue": "Buzz Cafe & Restaurant",
@@ -5141,14 +5194,15 @@
   "address": "59 Merton St, Upper Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Nalukettu-61556018003249/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website, no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no website, no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, a two-cuisine restaurant (Indian and Italian). The Grand Buffet post is the first thing to read on Facebook, it may carry a day, time and price.",
   "lat": -41.128534,
-  "lng": 175.036812
+  "lng": 175.036812,
+  "phone": "022 175 2654"
  },
  {
   "venue": "Quinns Post",
@@ -5186,14 +5240,15 @@
   "address": "1a Whakatiki St, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/people/Sugar-And-Spice-Cafe/100086566279627/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (18 followers, tiny). No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (18 followers, tiny). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook only confirmed. Bing also showed Instagram sugar_and_spice_.cafe and a linktree sugarandspicecafeny, but those could not be tied to the Upper Hutt cafe from the results (the linktree name suggests another locati",
   "lat": -41.125686,
-  "lng": 175.053915
+  "lng": 175.053915,
+  "phone": "04 528 3996"
  },
  {
   "venue": "Art of Food",
@@ -5276,13 +5331,13 @@
   "suburb": "Upper Hutt",
   "address": "25 Blenheim St, Upper Hutt",
   "category_hint": "entertainment",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.brewtown.co.nz/",
+  "facebook": "https://www.facebook.com/BrewTownUpperHutt/",
+  "instagram": "https://www.instagram.com/brewtownupperhutt",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: entertainment precinct/complex housing Tuatara, Panhead, food stalls, Chipmunks Playland, Saturday farmers market — no standalone deals (component venues scanned separately).",
+  "notes": "Scanned 2026-07-07: entertainment precinct/complex housing Tuatara, Panhead, food stalls, Chipmunks Playland, Saturday farmers market — no standalone deals (component venues scanned separately). Checked 2026-12-15: website read, deals recorded. Complex of independent venues, deals are listed per venue on one page and are recorded under Brewtown Upper Hutt. Brew Year's Eve and Summer Meltdown are already in special_events.json; Christmas Carols and Te Wehi are n",
   "lat": -41.1294,
   "lng": 175.067292
  },
@@ -5336,15 +5391,16 @@
   "suburb": "Upper Hutt",
   "address": "386 Fergusson Dr, Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://figtreecafe.co.nz/",
+  "facebook": "https://facebook.com/figtreecafe",
+  "instagram": "https://instagram.com/_fig_tree_cafe",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (2.5K followers), cafe pattern, no deals. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (2.5K followers), cafe pattern, no deals. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Busy cafe in a restored chapel, 386 Fergusson Dr, Heretaunga. Facebook and Instagram links taken from the site. In-store daily specials change daily and are not published, so not a recordable deal.",
   "lat": -41.139133,
-  "lng": 175.02818
+  "lng": 175.02818,
+  "phone": "04 939 1068"
  },
  {
   "venue": "Clover Coffee",
@@ -5352,14 +5408,15 @@
   "address": "16 Princes St, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Clover-Coffee-100090742265501/",
+  "instagram": "https://www.instagram.com/clovercoffee_nz/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (190 followers, tiny). No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (190 followers, tiny). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook and Instagram only. Bing lists the venue as Clover Coffee Shop.",
   "lat": -41.124804,
-  "lng": 175.070011
+  "lng": 175.070011,
+  "phone": "022 508 4544"
  },
  {
   "venue": "Cafe Blume",
@@ -5367,14 +5424,15 @@
   "address": "14 Main St, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/cafeblume/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (610 followers), cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (610 followers), cafe pattern. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Listed website domain is dead. Facebook is the only channel; Bing shows its last snippet dated 20 Dec 2024. Instagram not found.",
   "lat": -41.124967,
-  "lng": 175.066587
+  "lng": 175.066587,
+  "phone": "04 528 2677"
  },
  {
   "venue": "Cake & Kitchen",
@@ -5382,44 +5440,47 @@
   "address": "887 Fergusson Dr, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/cakeandkitchenupperhutt/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB, cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB, cafe pattern. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook only. Instagram not found. Trading as of this week.",
   "lat": -41.125411,
-  "lng": 175.070311
+  "lng": 175.070311,
+  "phone": "04 528 2654"
  },
  {
   "venue": "A Cake Creation",
   "suburb": "Upper Hutt",
   "address": "Upper Hutt",
   "category_hint": "dessert",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://acakecreation.co.nz/",
+  "facebook": "https://www.facebook.com/acakecreation/",
+  "instagram": "https://www.instagram.com/a_cake_creation",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (3.3K followers), registered home-kitchen cake/cupcake shop, online order only. No deals.",
+  "notes": "Scanned 2026-07-07: FB (3.3K followers), registered home-kitchen cake/cupcake shop, online order only. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Batch address was just Upper Hutt; Bing and site give the cake kitchen at 208 Plateau Rd, Te Marua (suburb is Te Marua, Upper Hutt). Online and pick-up cake kitchen, visits by appointment, so poor fit for a walk-in deals",
   "lat": -41.124067,
-  "lng": 175.069959
+  "lng": 175.069959,
+  "phone": "027 891 8590"
  },
  {
   "venue": "Gratitude Grinds NZ",
   "suburb": "Upper Hutt",
   "address": "77 Whakatiki St, Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
+  "website": "https://gratitudegrinds.co.nz/",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/gratitudegrindsnz",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (632 followers), cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (632 followers), cafe pattern. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Small wellness cafe. Menu prices live behind the blocked localserves ordering page. Facebook (from own site footer) and Instagram gratitudegrindsnz exist, no sign of specials in Bing snippets.",
   "lat": -41.119588,
-  "lng": 175.048411
+  "lng": 175.048411,
+  "phone": "022 122 5502"
  },
  {
   "venue": "Cafe Rome",
@@ -5427,14 +5488,15 @@
   "address": "98 Main St, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/upperhuttcafe/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB (496 followers), cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB (496 followers), cafe pattern. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Own site dead, Facebook page is the only channel. Instagram not found. Small cafe, check Facebook for any posted specials.",
   "lat": -41.124653,
-  "lng": 175.069753
+  "lng": 175.069753,
+  "phone": "04 528 0901"
  },
  {
   "venue": "Cafe Equinox",
@@ -5442,14 +5504,15 @@
   "address": "458 Fergusson Dr, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/cafeequinoxnz/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no website; FB, cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: no website; FB, cafe pattern. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Cafe inside a car showroom supersite on Fergusson Dr (Trentham). Facebook only, Instagram not found.",
   "lat": -41.135905,
-  "lng": 175.035173
+  "lng": 175.035173,
+  "phone": "04 528 5124"
  },
  {
   "venue": "The Hub Social Coffee Shop, Op Shop & Gifts",
@@ -5457,29 +5520,31 @@
   "address": "496 Fergusson Dr, Trentham, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/2017TheHubSocial/",
+  "instagram": "https://www.instagram.com/thehubtrentham/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (14K followers) Winter Appeal food bank donation drive, no customer discount deals. No deals.",
+  "notes": "Scanned 2026-07-07: FB (14K followers) Winter Appeal food bank donation drive, no customer discount deals. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Social-enterprise cafe plus op shop on Fergusson Dr, Trentham. Op shop bargains and a food bank drive, no customer deal seen. Social-only venue.",
   "lat": -41.136488,
-  "lng": 175.033964
+  "lng": 175.033964,
+  "phone": "027 306 4816"
  },
  {
   "venue": "Mayfair Cafe & Restaurant",
   "suburb": "Upper Hutt",
   "address": "116 Main St, Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.mayfaircafe.nz/",
+  "facebook": "https://www.facebook.com/themayfaircafe/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1.3K followers), retro cinema-themed cafe; \"Mainly Acoustic Music Club\" live music held here monthly (2nd Tue) — monthly not weekly, not recorded as deal. No deals.",
+  "notes": "Scanned 2026-07-07: FB (1.3K followers), retro cinema-themed cafe; \"Mainly Acoustic Music Club\" live music held here monthly (2nd Tue) — monthly not weekly, not recorded as deal. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Licensed cafe and wine bar at 116 Main St. July note says Mainly Acoustic Music Club runs 2nd Tuesday monthly (monthly, so not recorded). Facebook may carry BoileRoom or music posts. Instagram not found in the one Bing s",
   "lat": -41.124642,
-  "lng": 175.070594
+  "lng": 175.070594,
+  "phone": "04 527 4116"
  },
  {
   "venue": "Jean's",
@@ -5487,12 +5552,12 @@
   "address": "Main St area, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/Jeansbakery.UpperHutt",
+  "instagram": "https://www.instagram.com/jeans_687a",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals."
+  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Batch address 'Main St area' is wrong: the cafe is at 687A Fergusson Drive, Elderslea, Upper Hutt. Same 687a address as the batch's Ancient Grains Bakery row, so check whether the two are neighbours or a duplicate. No ow"
  },
  {
   "venue": "Columbus Coffee Upper Hutt",
@@ -5512,15 +5577,16 @@
   "suburb": "Upper Hutt",
   "address": "68-70 Queen St, Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.montereyupperhutt.co.nz/zen-goodness",
+  "facebook": "https://www.facebook.com/cafezenupperhutt",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (542 followers), located in Monterey Cinema complex, cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: FB (542 followers), located in Monterey Cinema complex, cafe pattern. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Bing now lists the business as ZEN Goodness Bar (frozen yoghurt and acai, open 10am-9:30pm daily) at the same address. Cinema offers ($12 Tuesday movies) belong to Monterey Cinemas, not the cafe.",
   "lat": -41.123191,
-  "lng": 175.070909
+  "lng": 175.070909,
+  "phone": "04 528 5590"
  },
  {
   "venue": "Doozy Coffee",
@@ -5528,44 +5594,47 @@
   "address": "32 Park St, Upper Hutt",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/doozycoffeeltd",
+  "instagram": "https://www.instagram.com/doozycoffee",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1K followers), cafe pattern. No deals.",
+  "notes": "Scanned 2026-07-07: FB (1K followers), cafe pattern. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Small takeaway coffee cart/cafe serving Havana coffee. Trades on Facebook and Instagram only. Suburb on Maps is Kingsley Heights, Upper Hutt.",
   "lat": -41.124302,
-  "lng": 175.07817
+  "lng": 175.07817,
+  "phone": "027 313 6900"
  },
  {
   "venue": "MC3 Collection & Cafe Racer",
   "suburb": "Upper Hutt",
   "address": "Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
+  "website": "https://mc3.nz/",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/mc3.collection.cafe",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (641 followers), motorcycle-themed cafe. No deals.",
+  "notes": "Scanned 2026-07-07: FB (641 followers), motorcycle-themed cafe. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Motorcycle museum and cafe, 47 Montgomery Crescent, Clouston Park. Open Mon-Fri 7:30am-2pm, Sat-Sun 9am-4pm per Bing. Facebook URL not captured; Instagram handle taken from the Bing result title.",
   "lat": -41.124067,
-  "lng": 175.069959
+  "lng": 175.069959,
+  "phone": "04 526 2210"
  },
  {
   "venue": "Grounds Cafe & Eatery",
   "suburb": "Upper Hutt",
   "address": "68 Ward St, Upper Hutt",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.bluemountainscampus.co.nz/grounds",
+  "facebook": "https://www.facebook.com/groundscafeandeatery",
+  "instagram": "https://www.instagram.com/GroundsCafeandEatery/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (418 followers), weekday-only cafe. No deals.",
+  "notes": "Scanned 2026-07-07: FB (418 followers), weekday-only cafe. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Weekday-only cafe inside Blue Mountains Campus gates, 68 Ward Street, Wallaceville (Upper Hutt). Toasties come from Dough Bakery, another row in this batch.",
   "lat": -41.132252,
-  "lng": 175.05825
+  "lng": 175.05825,
+  "phone": "021 964 747"
  },
  {
   "venue": "MJ'S JURMANA",
@@ -5573,59 +5642,63 @@
   "address": "1 Redwood St, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/people/MjsJurmana/61573468517671/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (2 followers, negligible). No deals.",
+  "notes": "Scanned 2026-07-07: FB (2 followers, negligible). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Site is a dead shell. Two Facebook pages exist (/p/Mjjurmana-61573358417392/ and /p/MjsJurmana-61573468517671/), the Weekend specials post needs a read, with the actual days and prices. Maps phone differs from Bing (04 5",
   "lat": -41.12244,
-  "lng": 175.062121
+  "lng": 175.062121,
+  "phone": "04 528 8534"
  },
  {
   "venue": "Kitchen Hilltop",
   "suburb": "Upper Hutt",
   "address": "716 Fergusson Dr, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://kitchenhilltop.co.nz",
+  "facebook": "https://www.facebook.com/kitchenhillstop",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (295 followers), Indian catering/takeaway. No deals.",
+  "notes": "Scanned 2026-07-07: FB (295 followers), Indian catering/takeaway. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Address 716 Fergusson Dr is in Elderslea per its own site (batch says Upper Hutt, fine). Facebook page exists (Bing snippet 24 Dec 2025, owner announcement); not opened. No Instagram found in one Bing search or on the si",
   "lat": -41.125865,
-  "lng": 175.058098
+  "lng": 175.058098,
+  "phone": "04 528 0408"
  },
  {
   "venue": "Zara's Turkish Cafè",
   "suburb": "Upper Hutt",
   "address": "199 Main St, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
+  "website": "https://www.zarasturkishcafe.com/",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading (Maps 4.7 from 603 reviews, in The Mall, 199 Main St). The online ordering and reservations pages did not load fully, so ordering-page deals are unchecked; a quick look in a normal browser is worth it. Bing's not",
   "lat": -41.124816,
-  "lng": 175.066818
+  "lng": 175.066818,
+  "phone": "04 528 8772"
  },
  {
   "venue": "Traditional Thai Restaurant",
   "suburb": "Upper Hutt",
   "address": "237-239 Main St, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.traditionalthai.co.nz/",
+  "facebook": "https://www.facebook.com/tradthai/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1K followers), restaurant pattern. No deals.",
+  "notes": "Scanned 2026-07-07: FB (1K followers), restaurant pattern. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading since 2001, same family. The ordering page showed 'Not Accepting Orders' when read. No Instagram found. Lunch reservations are by phone.",
   "lat": -41.124816,
-  "lng": 175.066818
+  "lng": 175.066818,
+  "phone": "04 528 9878"
  },
  {
   "venue": "Imperial Takeaways",
@@ -5633,14 +5706,15 @@
   "address": "581 Fergusson Dr, Heretaunga, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/ImperialTakeaways",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (315 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (315 followers). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Bing lists address as 581 Fergusson Dr, Trentham, Upper Hutt (batch says Heretaunga, same address). Ordering page shows '5.00% OFF on all orders' online promo only (lead, not a deal). Facebook page not opened; Bing snipp",
   "lat": -41.143285,
-  "lng": 175.019631
+  "lng": 175.019631,
+  "phone": "04 528 3846"
  },
  {
   "venue": "Pizza Hut Upper Hutt",
@@ -5694,30 +5768,32 @@
   "suburb": "Upper Hutt",
   "address": "3/1 Turon Cres, Totara Park, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://spicetotara.co.nz/",
+  "facebook": "https://www.facebook.com/spicetotaraindianrestaurant/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (84 followers, tiny). No deals.",
+  "notes": "Scanned 2026-07-07: FB (84 followers, tiny). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading, hours on own site. Only deal-like item is a past Matariki code promo seen in a Facebook snippet.",
   "lat": -41.110459,
-  "lng": 175.081562
+  "lng": 175.081562,
+  "phone": "+64 4 260 1088"
  },
  {
   "venue": "Ammu South Indian Restaurant & Takeaways",
   "suburb": "Upper Hutt",
   "address": "851 Fergusson Dr, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://ammu.co.nz/",
+  "facebook": "https://www.facebook.com/Ammuupperhutt/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1.3K followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (1.3K followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading (own site, 2 branches Masterton and Upper Hutt). Ordering-page lunch menu listed as a lead.",
   "lat": -41.12545,
-  "lng": 175.067796
+  "lng": 175.067796,
+  "phone": "045274290"
  },
  {
   "venue": "Bombay House 39 Restaurant and Bar",
@@ -5725,134 +5801,143 @@
   "address": "39 Main St, Upper Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/bombayhouse39/",
+  "instagram": "https://www.instagram.com/bombayhouse39/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. Own domain is dead, Maps still lists it. Facebook (Bombayhouse 39) and Instagram (@bombayhouse39, 72 posts) exist, read both for deals. July note said no FB page found, DDG shows one.",
   "lat": -41.124816,
-  "lng": 175.066818
+  "lng": 175.066818,
+  "phone": "+64 4 939 9288"
  },
  {
   "venue": "Spice Kitchen",
   "suburb": "Upper Hutt",
   "address": "490A Fergusson Dr, Trentham, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://spicekitchenhutt.com/",
+  "facebook": "https://www.facebook.com/100092205277804/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (209 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (209 followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading. Site footer Instagram link is instagram.com/wannabe.ansh/ (the site builder's page, not recorded as the venue's Instagram). Takeaway-led Indian.",
   "lat": -41.133506,
-  "lng": 175.038801
+  "lng": 175.038801,
+  "phone": "04 529 8922"
  },
  {
   "venue": "Welly Aroma",
   "suburb": "Upper Hutt",
   "address": "7 Hood Ave, Heretaunga, Upper Hutt",
   "category_hint": "catering",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.wellyaroma.com/",
+  "facebook": "https://www.facebook.com/p/Welly-Aroma-100070778505380/",
+  "instagram": "https://www.instagram.com/foodjourneywithshama/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1.3K followers), caterer not walk-in venue. No deals.",
+  "notes": "Scanned 2026-07-07: FB (1.3K followers), caterer not walk-in venue. No deals. Checked 2026-12-15: not a walk-in food or drink venue. Caterer working from a home address. No deals, no events. Instagram on site is the owner's food page (foodjourneywithshama).",
   "lat": -41.144614,
-  "lng": 175.019066
+  "lng": 175.019066,
+  "phone": "027 206 5962"
  },
  {
   "venue": "Aroma India Silverstream",
   "suburb": "Upper Hutt",
   "address": "32 Whitemans Rd, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://aromaindiasilverstream.co.nz/",
+  "facebook": "https://www.facebook.com/aromaindiansilverstream/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (384 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (384 followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading, 32 Whitemans Rd. Facebook snippet is a Father's Day post (24/08/2026), no offer. Phone also 04 974 9376.",
   "lat": -41.148702,
-  "lng": 175.012738
+  "lng": 175.012738,
+  "phone": "04 527 0541"
  },
  {
   "venue": "Tummy Treat",
   "suburb": "Upper Hutt",
   "address": "Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://tummytreat.co.nz/",
+  "facebook": "https://www.facebook.com/Tummytreatnz/",
+  "instagram": "https://instagram.com/tummytreat_wellington",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: website read, deals recorded. Real address is 41 Glen Road, Stokes Valley, Lower Hutt 5019 (own PDF and ordering page), not Upper Hutt as the batch row has it. Needs suburb retag before it goes on the site. Instagram link taken from site footer.",
   "lat": -41.124067,
-  "lng": 175.069959
+  "lng": 175.069959,
+  "phone": "04 210 1485"
  },
  {
   "venue": "Tina's Dumplings",
   "suburb": "Upper Hutt",
   "address": "6 Russell St, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
+  "website": "https://tinasdumplings.co.nz",
+  "facebook": "https://www.facebook.com/people/Tinas-Dumplings/100067865659425/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (870 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (870 followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Handmade dumpling shop, trading per own site. Ordering Information page is a 404. Uber Eats and DoorDash listings exist (not opened). Facebook not opened.",
   "lat": -41.124632,
-  "lng": 175.072183
+  "lng": 175.072183,
+  "phone": "(04) 527 9316"
  },
  {
   "venue": "Golden Star Chinese Takeaways",
   "suburb": "Upper Hutt",
   "address": "10 Princes St, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://www.goldenstarchinese.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Site is a TuckerFox-built ordering site on the venue's own domain. No Facebook or Instagram found in DDG results or on the site (footer has none). Standard combos only (Special One $16.00 to Menu E $90.10), not deals.",
   "lat": -41.124804,
-  "lng": 175.070011
+  "lng": 175.070011,
+  "phone": "04 528 4922"
  },
  {
   "venue": "Aroy Thai Eatery - Upper Hutt",
   "suburb": "Upper Hutt",
   "address": "168 Main St, Upper Hutt",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://aroy.co.nz/",
+  "facebook": "https://www.facebook.com/aroythainz/",
+  "instagram": "https://www.instagram.com/aroythaieatery/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no dedicated Upper Hutt FB page found (only Cuba St chain page). No deals.",
+  "notes": "Scanned 2026-07-07: no dedicated Upper Hutt FB page found (only Cuba St chain page). No deals. Checked 2026-12-15: website read, deals recorded. Aroy is a 14 outlet NZ Thai group (Auckland, Wellington region, Napier, Christchurch), judged small enough to keep; loyalty deal is group-wide, not specific to this branch. Chain-wide online code is in leads.",
   "lat": -41.124286,
-  "lng": 175.073309
+  "lng": 175.073309,
+  "phone": "04 802 4178"
  },
  {
   "venue": "Keihei Chicken",
   "suburb": "Upper Hutt",
   "address": "450 Fergusson Dr, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://keihei.lazygrid.cloud/preference",
+  "facebook": "https://www.facebook.com/keiheichicken/",
+  "instagram": "https://www.instagram.com/keiheichicken",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (1.3K followers), Korean Fried Chicken. No deals.",
+  "notes": "Scanned 2026-07-07: FB (1.3K followers), Korean Fried Chicken. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook and Instagram URLs taken from the Neat Places listing, not opened. Uber Eats shows platform promos (40% off $20+, 15% off pick-up, valid to 21 Dec 2026): delivery-app promo, lead only. Bing/DDG snippet of FB: 'B",
   "lat": -41.136399,
-  "lng": 175.034421
+  "lng": 175.034421,
+  "phone": "04 280 0795"
  },
  {
   "venue": "John's Kitchen",
@@ -5860,14 +5945,15 @@
   "address": "Upper Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/cafeJkat/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no dedicated FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no dedicated FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Batch row says Upper Hutt with no address; the only matching trading venue is 43 Stokes Valley Road, Stokes Valley (Lower Hutt), needs suburb retag. Two Facebook pages came up (facebook.com/cafeJkat/ and facebook.com/joh",
   "lat": -41.124067,
-  "lng": 175.069959
+  "lng": 175.069959,
+  "phone": "+64 4 939 1118"
  },
  {
   "venue": "Hede's Kitchen",
@@ -5875,14 +5961,16 @@
   "address": "Upper Hutt",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Hedes-Kitchen-61556426181977/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: reported closed, see evidence. Sushi/Asian takeaway, 202 Stokes Valley Road (Lower Hutt, not Upper Hutt as the batch row says). No own website found.",
   "lat": -41.124067,
-  "lng": 175.069959
+  "lng": 175.069959,
+  "phone": "+64 4 210 3689",
+  "status": "closed"
  },
  {
   "venue": "Monterey Cinemas Upper Hutt",
@@ -5936,14 +6024,15 @@
   "address": "585 Fergusson Dr, Trentham, Upper Hutt",
   "category_hint": "bakery",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Upper-Hutt-Bakery-61575623474718/",
+  "instagram": "https://www.instagram.com/upperhuttbakery/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (139 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (139 followers). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Small suburban bakery in Trentham. Facebook also reachable at https://www.facebook.com/629668806899477/.",
   "lat": -41.129238,
-  "lng": 175.04588
+  "lng": 175.04588,
+  "phone": "04 527 4988"
  },
  {
   "venue": "The Bun Factory",
@@ -5951,44 +6040,47 @@
   "address": "721 Fergusson Dr, Upper Hutt",
   "category_hint": "bakery",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/The%20Bun%20Factory/360425378033018/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. The July note said no Facebook page found; Bing now shows an old-style Facebook page URL. Early-opening bakery (5am Tue-Sat, 6am Sun). Phone also +64 4 528 2775.",
   "lat": -41.125536,
-  "lng": 175.058256
+  "lng": 175.058256,
+  "phone": "04 528 2775"
  },
  {
   "venue": "Dough Bakery - Whirinaki location",
   "suburb": "Upper Hutt",
   "address": "836 Fergusson Dr, Upper Hutt",
   "category_hint": "bakery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.doughbakery.co.nz/",
+  "facebook": "https://www.facebook.com/DoughBakeryUH/",
+  "instagram": "https://www.instagram.com/dough__bakery/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (167 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (167 followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Shop at 836 Fergusson Drive (Upper Hutt Central), open daily 7:30am-3:30pm (Sat-Sun from 8am). Small family group of 6 sites (also Lambton Quay x2, Ngaio, HQ at 12/14 Railway Avenue Maidstone); the classes run at the HQ",
   "lat": -41.126004,
-  "lng": 175.067382
+  "lng": 175.067382,
+  "phone": "04 213 9200"
  },
  {
   "venue": "Silverstream Bakery",
   "suburb": "Upper Hutt",
   "address": "2 Whitemans Rd, Upper Hutt",
   "category_hint": "bakery",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://silverstreambakery.com/",
+  "facebook": "https://www.facebook.com/streambaker",
+  "instagram": "https://www.instagram.com/silverstream_bakery/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (3.1K followers), bakery pattern. No deals.",
+  "notes": "Scanned 2026-07-07: FB (3.1K followers), bakery pattern. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Family-owned bakery and cafe, 2 Whitemans Road, Silverstream. Bakery hours Mon-Fri 6am-4:30pm, Sat 7am-2:30pm, Sun 8am-2pm.",
   "lat": -41.150257,
-  "lng": 175.013898
+  "lng": 175.013898,
+  "phone": "04 528 3300"
  },
  {
   "venue": "Fresh Bun Bakery & Coffee Shop",
@@ -5996,29 +6088,31 @@
   "address": "97-101 Main St, Upper Hutt",
   "category_hint": "bakery",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Fresh-Bun-Bakery-Caf%C3%A9-Upper-Hutt-172680163650296/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. The July note said no Facebook page found; Bing now shows one (old). Open daily, Sat from 6:30am.",
   "lat": -41.124355,
-  "lng": 175.069876
+  "lng": 175.069876,
+  "phone": "04 527 8758"
  },
  {
   "venue": "The Sunken Chip",
   "suburb": "Upper Hutt",
   "address": "326 Fergusson Dr, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://www.thesunkenchip.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Trading (site live, shows opening countdown). No Facebook or Instagram found in DDG results or on the site. The wings special is a standard menu item, not a deal. Maps not opened (site and DDG listings agree on address a",
   "lat": -41.142233,
-  "lng": 175.021963
+  "lng": 175.021963,
+  "phone": "04 528 7788"
  },
  {
   "venue": "Clouston Park Fisheries Fish & Chips",
@@ -6026,14 +6120,15 @@
   "address": "60 Clouston Park Rd, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/Clouston-Park-Fisheries/196210563738691/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Maps places it in Maoribank, Upper Hutt (address 60 Clouston Park Road); batch suburb Upper Hutt is fine. Facebook page URL is the older pages/ format so may be stale; not opened. No Instagram found. Menu only on third-p",
   "lat": -41.115859,
-  "lng": 175.08339
+  "lng": 175.08339,
+  "phone": "+64 4 526 9904"
  },
  {
   "venue": "Brown Owl Fisheries",
@@ -6041,14 +6136,15 @@
   "address": "8 Akatarawa Rd, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/brownowlfisheries/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (42 followers, tiny). No deals.",
+  "notes": "Scanned 2026-07-07: FB (42 followers, tiny). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook is its only web presence (Maps website field). Uber Eats shows only platform promos (40% off $20+, 15% off, to 21 Dec 2026), lead only. No Instagram found.",
   "lat": -41.10376,
-  "lng": 175.097636
+  "lng": 175.097636,
+  "phone": "04 939 8115"
  },
  {
   "venue": "Totara Park Fish & Chip Shop",
@@ -6056,14 +6152,15 @@
   "address": "Shop2/1 Turon Cres, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Totara-Park-FishChips-61568365467228/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (20 followers, tiny). No deals.",
+  "notes": "Scanned 2026-07-07: FB (20 followers, tiny). No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Maps address is 1 Turon Crescent area (batch has Shop2/1 Turon Cres, same place). Facebook page URL taken from DDG result, not opened. No Instagram for the shop (DDG Instagram hits were other businesses). Uber Eats platf",
   "lat": -41.110683,
-  "lng": 175.081695
+  "lng": 175.081695,
+  "phone": "+64 4 526 6670"
  },
  {
   "venue": "The Oyster Palace",
@@ -6076,9 +6173,10 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Batch address is vague; Maps and directories give 579 Fergusson Drive, Trentham, Upper Hutt 5018. Facebook page URL is the old pages/ format ('Oyster Palace Fish and Chips'), possibly stale, not opened. No Instagram foun",
   "lat": -41.137032,
-  "lng": 175.031933
+  "lng": 175.031933,
+  "phone": "+64 4 528 0850"
  },
  {
   "venue": "Scoops",
@@ -6086,14 +6184,15 @@
   "address": "Trentham area, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/profile.php/?id=460790597281930",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Batch address is vague; Maps gives 44 Ward Street, Trentham, Upper Hutt 5018. Facebook page 'Scoops Fish N Chips' URL from DDG, not opened. No Instagram found.",
   "lat": -41.153395,
-  "lng": 175.04508
+  "lng": 175.04508,
+  "phone": "+64 4 939 0610"
  },
  {
   "venue": "Trentham Fish & Chip Shop",
@@ -6101,14 +6200,15 @@
   "address": "Fergusson Dr, Trentham, Upper Hutt",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Trentham-Station-Fish-and-Chips-805277569614610/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. BATCH ADDRESS WRONG: batch says Fergusson Dr, Trentham; Maps, Uber Eats and DoorDash all give 60 Ararino Street, Trentham, Upper Hutt 5018 (also listed as Trentham Station Fish and Chip Shop). Facebook page 'Trentham Sta",
   "lat": -41.136488,
-  "lng": 175.033964
+  "lng": 175.033964,
+  "phone": "+64 4 528 3998"
  },
  {
   "venue": "Fudge'n Hell Fudge & Dessert Shop",
@@ -6131,29 +6231,31 @@
   "address": "19 Wilford St, Upper Hutt",
   "category_hint": "dessert",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/DarbunahSweets",
+  "instagram": "https://www.instagram.com/grovesweets/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no FB page found. No deals. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. The July note said no Facebook page found; Bing now shows one and an Instagram account. Middle Eastern sweets shop, open daily 9am-7pm (Fri and Sat to 10pm). Facebook URL given as the page root; Bing's results were /grou",
   "lat": -41.130952,
-  "lng": 175.064456
+  "lng": 175.064456,
+  "phone": "0210 416 741"
  },
  {
   "venue": "Nora Kebab",
   "suburb": "Upper Hutt",
   "address": "69 Main St, Upper Hutt",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.norakebab.com",
+  "facebook": "https://www.facebook.com/norakebab",
+  "instagram": "https://www.instagram.com/norakebab/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (566 followers). No deals.",
+  "notes": "Scanned 2026-07-07: FB (566 followers). No deals. Checked 2026-12-15: website read, no weekly deals or events listed. Facebook and Instagram URLs come from the website's own links. Site explicitly sends people to Facebook/Instagram for specials, so a social read is worthwhile. Delivereasy, DoorDash and Uber Eats linked (not opened).",
   "lat": -41.124517,
-  "lng": 175.068403
+  "lng": 175.068403,
+  "phone": "04 909 0335"
  },
  {
   "venue": "Sushi Planet",
@@ -6166,9 +6268,10 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals.",
+  "notes": "Scanned 2026-07-07: no NZ FB page found. No deals. Checked 2026-12-15: no website, Facebook or Instagram found. Maps label is TEMPORARILY closed, not permanent, so not recorded as closed; worth a recheck later. The Mall's own tenant page (undated, (c)2025) lists Mon-Fri 10am-5pm, Sat 10am-3pm, Sun closed, no deals. A MapQuest snip",
   "lat": -41.124029,
-  "lng": 175.073371
+  "lng": 175.073371,
+  "phone": "04 528 8163"
  },
  {
   "venue": "One Sushi (Main St)",
@@ -6211,9 +6314,10 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Scanned 2026-07-07: FB (893 followers), gluten/wheat-free food manufacturer. No deals.",
+  "notes": "Scanned 2026-07-07: FB (893 followers), gluten/wheat-free food manufacturer. No deals. Checked 2026-12-15: reported closed, see evidence. Likely replaced by Jean's at 687A Fergusson Drive, Elderslea (see the Jean's row, same building). Confidence moderate: a phone check on 04 528 5100 (old listing number) would settle it. The July note recorded a Facebook",
   "lat": -41.125889,
-  "lng": 175.054745
+  "lng": 175.054745,
+  "phone": "04 528 5100"
  },
  {
   "venue": "Aroy Thai Eatery - Lower Hutt",
@@ -6313,14 +6417,15 @@
   "address": "2/7 Johnsonville Road, Johnsonville, Wellington 6037",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/The-Roast-Canteen-100093140048301/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/The+Roast+Canteen+Johnsonville",
-  "notes": "Scanned 2026-07-08: no discoverable website/FB/IG presence found. No deals or events found.",
+  "notes": "Scanned 2026-07-08: no discoverable website/FB/IG presence found. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, 7 Johnsonville Road. Menu lives on its Facebook page (page id 100093140048301, 22 likes in snippet). Roast meals are the draw, worth a read for specials.",
   "lat": -41.222202,
-  "lng": 174.807529
+  "lng": 174.807529,
+  "phone": "+64 4 478 5988"
  },
  {
   "venue": "Common Ground Cafe",
@@ -6472,9 +6577,10 @@
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Shan+Lee+Takeaways",
-  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found.",
+  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found. Checked 2026-12-15: no website, Facebook or Instagram found. edan.io page is an auto-built Google listing (hours Mon-Sun, no menu), not the venue's own site. Yellow listing reviews mention 'family combos' (standard, not a deal).",
   "lat": -41.22493,
-  "lng": 174.807116
+  "lng": 174.807116,
+  "phone": "04 939 8818"
  },
  {
   "venue": "Thai Tara Johnsonville",
@@ -6680,13 +6786,13 @@
   "suburb": "Karori",
   "address": "Upstairs/5 Parkvale Road, Karori, Wellington 6012",
   "category_hint": "bar-pub",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.bopeep.nz/",
+  "facebook": "https://www.facebook.com/p/Bo-Peep-61553235195903/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/search/Bo+Peep+Karori",
-  "notes": "Scanned 2026-07-08: small upstairs cocktail bar/function space linked to The Pickle Jar (same building, only 1 Google review). No discoverable dedicated FB/IG account, no deals found.",
+  "notes": "Scanned 2026-07-08: small upstairs cocktail bar/function space linked to The Pickle Jar (same building, only 1 Google review). No discoverable dedicated FB/IG account, no deals found. Checked 2026-12-15: website read, no weekly deals or events listed. Trading, open Fridays only, 5pm till late (December), small break at end of August in winter. Upstairs speakeasy bar above The Pickle Jar. No Instagram found in results; Facebook is the channel to read for events.",
   "lat": -41.284549,
   "lng": 174.738767,
   "geo_approx": true
@@ -6756,15 +6862,16 @@
   "suburb": "Karori",
   "address": "NZ/268 Karori Road, Karori, Wellington 6012",
   "category_hint": "restaurant",
-  "website": null,
-  "facebook": null,
+  "website": "https://onesushi.co.nz/",
+  "facebook": "https://www.facebook.com/OneSushiNZ/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/One+Sushi+Karori",
-  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found. Note: occupies the former Wing Long Takeaways site (now permanently closed).",
+  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found. Note: occupies the former Wing Long Takeaways site (now permanently closed). Checked 2026-12-15: website read, no weekly deals or events listed. Trading at 268 Karori Road. Part of a roughly 10 store Wellington sushi group, judged small enough to keep. Group Facebook is OneSushiNZ; no per-branch page found.",
   "lat": -41.284751,
-  "lng": 174.737029
+  "lng": 174.737029,
+  "phone": "+64 4 333 2665"
  },
  {
   "venue": "Gipps Street Deli",
@@ -6786,15 +6893,16 @@
   "suburb": "Karori",
   "address": "282 Karori Road, Karori, Wellington 6012",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://corfuseafoods.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Corfu+Seafoods+Karori",
-  "notes": "Scanned 2026-07-08: no deals or events found (search results were dominated by templated/spam-farm content, discounted).",
+  "notes": "Scanned 2026-07-08: no deals or events found (search results were dominated by templated/spam-farm content, discounted). Checked 2026-12-15: website read, no weekly deals or events listed. Old-style site (c) 2010; home page says Open 6 days (Mon closed) while contact page says 7 days 10.30am-8pm, Maps and home page agree on Mon closed. A phone check (04 476 6672) would settle whether the $11.50 special of",
   "lat": -41.28496,
-  "lng": 174.736022
+  "lng": 174.736022,
+  "phone": "(04) 476 6672"
  },
  {
   "venue": "Umi Sushi",
@@ -6802,14 +6910,15 @@
   "address": "16 Parkvale Road, Karori, Wellington 6012",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Umi-Sushi-Karori-100063795294456/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": "https://www.google.com/maps/search/Umi+Sushi+Karori",
-  "notes": "Scanned 2026-07-08: no deals or events found.",
+  "notes": "Scanned 2026-07-08: no deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, 16 Parkvale Road (Karori Mall). Small sushi shop, Facebook is the only channel; bento and chicken and chips mentioned by third-party review sites.",
   "lat": -41.283822,
-  "lng": 174.737293
+  "lng": 174.737293,
+  "phone": "+64 4 476 0153"
  },
  {
   "venue": "Karori Park Cafe",
@@ -6837,9 +6946,10 @@
   "is_chain": false,
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/search/Libffee+Karori",
-  "notes": "Scanned 2026-07-08: no deals or events found.",
+  "notes": "Scanned 2026-07-08: no deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Libffee has replaced the former 'Cafe on the Square' in the Karori Library building, so the old Instagram handle @karorilibrarycafe may belong to Libffee; a later social read should check which account is current. Hosts",
   "lat": -41.284889,
-  "lng": 174.737583
+  "lng": 174.737583,
+  "phone": "027 519 5987"
  },
  {
   "venue": "Te Kororia",
@@ -6877,14 +6987,15 @@
   "address": "236 Karori Road, Karori, Wellington 6012",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/rosinas-cafe-583916701660205/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Rosina%27s+Cafe+Karori",
-  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found.",
+  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. The July note said no social media found; the Facebook URL is a candidate only and must be confirmed on the page itself (address Karori Mall) at the social read. Small mall cafe.",
   "lat": -41.284084,
-  "lng": 174.737971
+  "lng": 174.737971,
+  "phone": "04 476 7531"
  },
  {
   "venue": "Gamboni's Deli",
@@ -6906,45 +7017,48 @@
   "suburb": "Karori",
   "address": "143 Karori Road, Karori, Wellington 6012",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://shellybaybaker.co.nz/",
+  "facebook": "https://www.facebook.com/shellybaybaker/",
+  "instagram": "https://www.instagram.com/shellybaybaker/",
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Shelly+Bay+Baker+Karori",
-  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found.",
+  "notes": "Scanned 2026-07-08: no discoverable social media presence. No deals found. Checked 2026-12-15: website read, no weekly deals or events listed. Karori shop 143 Karori Road open Tue-Fri 7:30am-3pm, Sat-Sun 8am-3pm, closed Monday per Bing. The same group site covers the other Shelly Bay Baker shops; the 'inside deals' newsletter may carry offers but needs a signup",
   "lat": -41.282407,
-  "lng": 174.746149
+  "lng": 174.746149,
+  "phone": "021 571 749"
  },
  {
   "venue": "Fang's Takeaway",
   "suburb": "Karori",
   "address": "150 Karori Road, Karori, Wellington 6012",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://www.fangstakeaway.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Fang%27s+Takeaway+Karori",
-  "notes": "Scanned 2026-07-08: no deals or events found.",
+  "notes": "Scanned 2026-07-08: no deals or events found. Checked 2026-12-15: website read, no weekly deals or events listed. Batch address matches (150 Karori Rd, Marsden Village). No Facebook or Instagram found in DDG results or on the site. Uber Eats platform promos only (40% off $20+, 15% off, to 21 Dec 2026), lead only; Uber One free deliv",
   "lat": -41.282306,
-  "lng": 174.745666
+  "lng": 174.745666,
+  "phone": "+64 4 476 9769"
  },
  {
   "venue": "Karori Park Huang's Takeaway",
   "suburb": "Karori",
   "address": "356 Karori Road, Karori, Wellington 6012",
   "category_hint": "takeaway",
-  "website": null,
+  "website": "https://huangstakeaway.tuckerfox.co.nz",
   "facebook": null,
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Karori+Park+Huang%27s+Takeaway",
-  "notes": "Scanned 2026-07-08: no deals or events found.",
+  "notes": "Scanned 2026-07-08: no deals or events found. Checked 2026-12-15: website read, no weekly deals or events listed. Batch address 356 Karori Road is Unit 7/356 Karori Rd (matches). The only web page is a TuckerFox-hosted ordering page, treated as the venue's website because Maps lists it. CNFood notes a recent change of owner. No Face",
   "lat": -41.286735,
-  "lng": 174.728497
+  "lng": 174.728497,
+  "phone": "+64 4 476 9089"
  },
  {
   "venue": "Hell Pizza Karori",
@@ -7288,9 +7402,10 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Newtown+Takeaway+Wellington",
-  "notes": "Scanned 2026-07-08: Chinese takeaway, no social presence found, no deal signals.",
+  "notes": "Scanned 2026-07-08: Chinese takeaway, no social presence found, no deal signals. Checked 2026-12-15: no website, Facebook or Instagram found. Chinese and fish and chips takeaway at 134 Riddiford St. Nothing to read beyond directory listings.",
   "lat": -41.312612,
-  "lng": 174.779308
+  "lng": 174.779308,
+  "phone": "+64 4 380 0241"
  },
  {
   "venue": "Morteza Kebab & Bakery",
@@ -7525,15 +7640,16 @@
   "suburb": "Newtown",
   "address": "164 Riddiford St, Newtown, Wellington 6021",
   "category_hint": "restaurant",
-  "website": null,
+  "website": "https://thebeijingrestaurant.com/",
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/beijingrestaurant_nz/",
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/The+Beijing+Restaurant+Newtown+Wellington",
-  "notes": "Scanned 2026-07-08: no deal signals found. Note: recent Reddit thread reports a possible ownership/quality change - worth a recheck on next refresh.",
+  "notes": "Scanned 2026-07-08: no deal signals found. Note: recent Reddit thread reports a possible ownership/quality change - worth a recheck on next refresh. Checked 2026-12-15: website read, deals recorded. Trading, closed Mondays, hours Tue-Sun 11am-9:30pm. July note said no deal signals; the website now has full lunch specials. Facebook page not found in results (a Facebook video from an unrelated page mentions it). Insta",
   "lat": -41.313601,
-  "lng": 174.779624
+  "lng": 174.779624,
+  "phone": "04 389 7988"
  },
  {
   "venue": "Friendly Bakery & Cafe",
@@ -7541,14 +7657,15 @@
   "address": "129/131 Riddiford St, Newtown, Wellington 6021",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Friendly-bakery-cafe-100069422130234/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Friendly+Bakery+Cafe+Newtown+Wellington",
-  "notes": "Scanned 2026-07-08: no deal signals found.",
+  "notes": "Scanned 2026-07-08: no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. The July note said no deal signals; this is the first time channels are recorded. Bing lists the shop at 131 Riddiford Street, batch says 129/131.",
   "lat": -41.307713,
-  "lng": 174.778043
+  "lng": 174.778043,
+  "phone": "04 389 6517"
  },
  {
   "venue": "Newtown Cafe & Bakery",
@@ -7587,14 +7704,15 @@
   "address": "83 Constable St, Newtown, Wellington 6021",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/leos.seafood.1/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/LEO'S+Seafood+Newtown+Wellington",
-  "notes": "Scanned 2026-07-08: fish & chips, no deal signals found.",
+  "notes": "Scanned 2026-07-08: fish & chips, no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook match is by name only, not opened, so it may not be the shop's own page (a separate personal-looking 'Leo Su' page and a 'Constable St, Newtown' page also appeared). No Instagram found. Uber Eats hits in DDG wer",
   "lat": -41.312872,
-  "lng": 174.784235
+  "lng": 174.784235,
+  "phone": "+64 4 939 6830"
  },
  {
   "venue": "Blue Nile Ethiopian Takeaway",
@@ -8118,14 +8236,15 @@
   "address": "2 Rongotai Rd, Kilbirnie, Wellington 6022",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Nicks-Coffee-House-120881588738151/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/search/Nick's+Coffee+House+Kilbirnie+Wellington",
-  "notes": "Scanned 2026-07-08: no deal signals found.",
+  "notes": "Scanned 2026-07-08: no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook page matched by name only. No Instagram found. Opening hours are not published on Maps or Bing, so a social read should confirm it still trades.",
   "lat": -41.318782,
-  "lng": 174.798379
+  "lng": 174.798379,
+  "phone": "04 387 3794"
  },
  {
   "venue": "Hey George Cafe",
@@ -8168,9 +8287,10 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/The+Corner+Bar+Cafe+Kilbirnie+Wellington",
-  "notes": "Scanned 2026-07-08: no deal signals found. A search hit on Star Group's daily-deals page appears coincidental - no confirmed Star Group affiliation.",
+  "notes": "Scanned 2026-07-08: no deal signals found. A search hit on Star Group's daily-deals page appears coincidental - no confirmed Star Group affiliation. Checked 2026-12-15: no website, Facebook or Instagram found. Trading tavern. Search hits for 'Corner Bar' facebook/instagram were other venues (a hash run page, a Howick Auckland bar thecornerbar.co.nz, unrelated Instagram accounts) and were not recorded. Worth a manual search for",
   "lat": -41.317999,
-  "lng": 174.794806
+  "lng": 174.794806,
+  "phone": "04 939 4403"
  },
  {
   "venue": "Turbo Bar",
@@ -8213,9 +8333,10 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/A1+Takeaways+Hong+Kong+Style+BBQ+Kilbirnie+Wellington",
-  "notes": "Scanned 2026-07-08: Cantonese BBQ takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: Cantonese BBQ takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Old-style Hong Kong BBQ takeaway, reviews say open almost 30 years. Maps tags it Restaurant, $20-30. Address 36 Rongotai Rd matches.",
   "lat": -41.317981,
-  "lng": 174.794716
+  "lng": 174.794716,
+  "phone": "+64 4 387 7023"
  },
  {
   "venue": "Kilbirnie Fish & Chips",
@@ -8650,14 +8771,15 @@
   "address": "11 Park Rd, Miramar, Wellington 6022",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/pages/Supreme%20Bakery/310150279046355/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Supreme+Bakery+Miramar+Wellington",
-  "notes": "Scanned 2026-07-08: bakery, no deal signals found.",
+  "notes": "Scanned 2026-07-08: bakery, no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook page matched by name and Bing listing only; confirm at the social read. Uber Eats lists the address as 9 Park Road, Bing and the batch say 11.",
   "lat": -41.316228,
-  "lng": 174.816567
+  "lng": 174.816567,
+  "phone": "04 388 8631"
  },
  {
   "venue": "Nicoletta's",
@@ -8835,9 +8957,10 @@
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Nanking+Takeaways+Brooklyn+Wellington",
-  "notes": "Scanned 2026-07-08: Chinese/Malaysian/fish&chips takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: Chinese/Malaysian/fish&chips takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Do not credit nanking.co.nz or its PDF menus to this Brooklyn shop. A Facebook group post in the DDG results only mentions the name (Dunedin review). Address 50 Cleveland St matches.",
   "lat": -41.304991,
-  "lng": 174.764212
+  "lng": 174.764212,
+  "phone": "+64 4 385 6472"
  },
  {
   "venue": "Brooklyn Fish Supply Wellington",
@@ -8997,14 +9120,15 @@
   "address": "2 Moxham Ave, Hataitai, Wellington 6021",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/media/set/?set=a.353341998018364.88377.146207542065145",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Supremo+Takeouts+Hataitai+Wellington",
-  "notes": "Scanned 2026-07-08: fish & chips/burger takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: fish & chips/burger takeaway, no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Facebook URL is a 2011-era media set link (page id 146207542065145 in the URL), not opened; the page may be dormant, so a social read is low value. grubbio.com page is a third-party generated listing. No Instagram found.",
   "lat": -41.309256,
-  "lng": 174.792121
+  "lng": 174.792121,
+  "phone": "+64 4 386 1037"
  },
  {
   "venue": "Falafel Kebab House",
@@ -9122,9 +9246,10 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Golden+Sun+Takeaway+Berhampore+Wellington",
-  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Address 456 Adelaide Rd matches (some directories file it under Owhiro Bay). A Maps review says an updated menu photo exists in reviews and the old price menu is out of date. No own site, Facebook, Instagram or ordering",
   "lat": -41.319864,
-  "lng": 174.775138
+  "lng": 174.775138,
+  "phone": "+64 4 389 3514"
  },
  {
   "venue": "Little Sprig Seatoun",
@@ -9267,14 +9392,15 @@
   "address": "10 Ganges Rd, Khandallah, Wellington 6035",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/The-Village-Patisserie-Cafe-Khandallah-166599096843183/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/The+Village+Patisserie+Cafe+Khandallah+Wellington",
-  "notes": "Scanned 2026-07-08: bakery/cafe, no deal signals found.",
+  "notes": "Scanned 2026-07-08: bakery/cafe, no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Open Tue-Fri 8am-5pm, Sat-Sun 8am-3pm per Bing. Bing's description calls it a Brooklyn cafe, which is a directory error; the address is Khandallah Village.",
   "lat": -41.246872,
-  "lng": 174.791024
+  "lng": 174.791024,
+  "phone": "04 479 9028"
  },
  {
   "venue": "Khandallah Trading Company",
@@ -9334,9 +9460,10 @@
   "is_chain": false,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/Golden+Takeaways+Khandallah+Wellington",
-  "notes": "Scanned 2026-07-08: fish&chips/Chinese takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: fish&chips/Chinese takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Uber Eats shows platform promos only (40% off $20+, 15% off, to 21 Dec 2026), lead only. Khandallah Village directory entry is a community listing, not the venue's own page.",
   "lat": -41.246621,
-  "lng": 174.791128
+  "lng": 174.791128,
+  "phone": "+64 4 479 4572"
  },
  {
   "venue": "Asian Takeaways",
@@ -9439,9 +9566,10 @@
   "is_chain": false,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/Phoenix+Takeaways+Ngaio+Wellington",
-  "notes": "Scanned 2026-07-08: fish&chips takeaway, no deal signals confidently attributable to this specific location.",
+  "notes": "Scanned 2026-07-08: fish&chips takeaway, no deal signals confidently attributable to this specific location. Checked 2026-12-15: no website, Facebook or Instagram found. Some directories list it as Phoenix Chinese Takeaways, 2 Kenya St (filed under Ngaio or Khandallah). CNFood notes A and B family packs and Monday closed (third-party, standard menu). No own site, Facebook, Instagram or o",
   "lat": -41.251947,
-  "lng": 174.773207
+  "lng": 174.773207,
+  "phone": "+64 4 479 5247"
  },
  {
   "venue": "Dough Bakery Ngaio",
@@ -9516,9 +9644,10 @@
   "is_chain": false,
   "google_rating": 3.3,
   "google_maps_url": "https://www.google.com/maps/search/Golden+City+Food+Bar+Newlands+Wellington",
-  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 36 McMillan Court. No own website or confirmed social page. Unconfirmed Facebook candidates are in leads; low value (small takeaway).",
   "lat": -41.222666,
-  "lng": 174.82243
+  "lng": 174.82243,
+  "phone": "+64 4 939 9293"
  },
  {
   "venue": "Voong's Bakery",
@@ -9526,15 +9655,16 @@
   "address": "Shop 7, 5 McMillan Court, Newlands, Wellington 6037",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/VoongsBakery/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Voong's+Bakery+Newlands+Wellington",
-  "notes": "Scanned 2026-07-08: bakery in Newlands Shopping Centre, no deal signals found.",
+  "notes": "Scanned 2026-07-08: bakery in Newlands Shopping Centre, no deal signals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Family bakery with at least two shops (Newlands and Porirua, a separate row elsewhere if that site is in the lists). The 31st birthday promotion is the most promising lead in this batch for a social read.",
   "lat": -41.22392,
   "lng": 174.822567,
-  "geo_approx": true
+  "geo_approx": true,
+  "phone": "04 478 3223"
  },
  {
   "venue": "New Dragon Takeaways",
@@ -9547,9 +9677,10 @@
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/New+Dragon+Takeaways+Newlands+Wellington",
-  "notes": "Scanned 2026-07-08: fish&chips/Chinese takeaway, no deal signals found.",
+  "notes": "Scanned 2026-07-08: fish&chips/Chinese takeaway, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 225 Newlands Road. The edan.io page is a directory shell, not an own site. No own website, Facebook or Instagram found.",
   "lat": -41.223603,
-  "lng": 174.822804
+  "lng": 174.822804,
+  "phone": "+64 4 478 6154"
  },
  {
   "venue": "Quality Take-a-ways",
@@ -9562,9 +9693,11 @@
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Quality+Take-a-ways+Wilton+Wellington",
-  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway (aka Quality Seafoods & Chinese Takeaways), no deal signals found. Wilton is almost entirely residential - this is the only venue found in the suburb.",
+  "notes": "Scanned 2026-07-08: Chinese/fish&chips takeaway (aka Quality Seafoods & Chinese Takeaways), no deal signals found. Wilton is almost entirely residential - this is the only venue found in the suburb. Checked 2026-12-15: reported closed, see evidence. Closed per Google Maps Permanently closed label. Directories list it as Quality Seafoods & Chinese Takeaways. No own website, Facebook or Instagram found (Maps lists dinein.co.nz, an ordering aggregator).",
   "lat": -41.273999,
-  "lng": 174.758411
+  "lng": 174.758411,
+  "phone": "+64 4 475 9946",
+  "status": "closed"
  },
  {
   "venue": "Creswick Foodmarket",
@@ -9577,9 +9710,10 @@
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Creswick+Foodmarket+Northland+Wellington",
-  "notes": "Scanned 2026-07-08: dairy/off-licence with a large craft beer selection, no deal signals found.",
+  "notes": "Scanned 2026-07-08: dairy/off-licence with a large craft beer selection, no deal signals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading dairy and general store with off-licence at 59 Northland Road. No own website, Facebook or Instagram found. Not a deals-style venue.",
   "lat": -41.28315,
-  "lng": 174.757377
+  "lng": 174.757377,
+  "phone": "+64 4 475 4154"
  },
  {
   "venue": "Zhou's Kitchen",
@@ -9722,14 +9856,15 @@
   "address": "3/50 Main Road, Waikanae 5036",
   "category_hint": "restaurant",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Prah-ta-Pang-100089919877623/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Prah+Ta+Pang+Restaurant+Waikanae",
-  "notes": "Scanned 2026-07-10: Cambodian/Vietnamese restaurant, no dedicated website. Facebook page found via Google search but last activity ~3 years old, exceeding 24-month window - no deals recorded.",
+  "notes": "Scanned 2026-07-10: Cambodian/Vietnamese restaurant, no dedicated website. Facebook page found via Google search but last activity ~3 years old, exceeding 24-month window - no deals recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. July note said its Facebook was about 3 years stale, a newer page (id 100089919877623) now shows in results, read it. Tripadvisor review snippet mentions BYO at $6 per bottle corkage, third party and a normal fe",
   "lat": -40.881376,
-  "lng": 175.063814
+  "lng": 175.063814,
+  "phone": "+64 4 902 8440"
  },
  {
   "venue": "Relish Cafe and Catering",
@@ -10512,14 +10647,15 @@
   "address": "7 Iver Trask Place, Paraparaumu",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Cafe-Novella-100057061512323/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.5,
   "google_maps_url": "https://www.google.com/maps/search/Cafe+Novella+Paraparaumu",
-  "notes": "Scanned 2026-07-10: No dedicated website or clearly-identifiable FB/IG. No deals or events found.",
+  "notes": "Scanned 2026-07-10: No dedicated website or clearly-identifiable FB/IG. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, no own website. Facebook page only (a Dec post says it reopens Monday 18 January after the break). Needs a Facebook read for any specials.",
   "lat": -40.91476,
-  "lng": 175.002627
+  "lng": 175.002627,
+  "phone": "04 298 7257"
  },
  {
   "venue": "Kapiti Burger Co.",
@@ -10532,7 +10668,7 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/Kapiti+Burger+Co+Paraparaumu",
-  "notes": "Scanned 2026-07-10: Delivery-only shared-use kitchen (Uber Eats only), no discoverable website/FB/IG. No deals found.",
+  "notes": "Scanned 2026-07-10: Delivery-only shared-use kitchen (Uber Eats only), no discoverable website/FB/IG. No deals found. Checked 2026-12-15: not a walk-in food or drink venue. Delivery-only virtual brand run from a shared kitchen at 25 Hinemoa Street, not a place the public can walk in to. DoorDash menu: single burgers 15 dollars, no deals.",
   "lat": -40.914759,
   "lng": 175.009693
  },
@@ -10589,15 +10725,16 @@
   "address": "Coastlands Shoppingtown, 150 Rimu Road, Paraparaumu (Food Court)",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/China-Beach-Restaurant-100063687097462/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": "https://www.google.com/maps/search/China+Express+Coastlands+Paraparaumu",
-  "notes": "Scanned 2026-07-10: No discoverable website/FB/IG. No deals found.",
+  "notes": "Scanned 2026-07-10: No discoverable website/FB/IG. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Venue is the food court outlet China Beach Express (batch name China Express). Own channel is the parent China Beach Restaurant Facebook page; the social pass should check whether any post covers the food court stall. No",
   "lat": -40.915536,
   "lng": 175.004435,
-  "geo_approx": true
+  "geo_approx": true,
+  "phone": "(04) 298 8862"
  },
  {
   "venue": "King Kebabs",
@@ -10605,15 +10742,16 @@
   "address": "Coastlands Shoppingtown, 150 Rimu Road, Paraparaumu (Food Court)",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Kebab-King-100087651514397/",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": "https://www.google.com/maps/search/King+Kebabs+Coastlands+Paraparaumu",
-  "notes": "Scanned 2026-07-10: No discoverable website/FB/IG. No deals found.",
+  "notes": "Scanned 2026-07-10: No discoverable website/FB/IG. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading in the Coastlands food court under the name Kebab King on delivery apps. Facebook page match is probable but unverified, so the social pass should confirm it is the Coastlands shop. Annabelle Kebab House (Parapar",
   "lat": -40.915536,
   "lng": 175.004435,
-  "geo_approx": true
+  "geo_approx": true,
+  "phone": "+64 21 175 6215"
  },
  {
   "venue": "Liora",
@@ -10658,7 +10796,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": "https://www.google.com/maps/search/Town+Square+cafe+Coastlands+Paraparaumu",
-  "notes": "Scanned 2026-07-10: No deal content specific to the cafe tenant found (search dominated by the mall's public plaza events).",
+  "notes": "Scanned 2026-07-10: No deal content specific to the cafe tenant found (search dominated by the mall's public plaza events). Checked 2026-12-15: no website, Facebook or Instagram found. Maps name is Town SQ at 148 Rimu Road (batch row says 150 Rimu Road, Coastlands). Unclaimed Maps listing with no website, Facebook or Instagram found; trading status unconfirmed.",
   "lat": -40.915536,
   "lng": 175.004435,
   "geo_approx": true
@@ -11191,9 +11329,10 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/place/Beach+Bakery",
-  "notes": "Scanned 2026-07-10: Discovered via map exploration. Unclaimed listing, no social links found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: Discovered via map exploration. Unclaimed listing, no social links found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, no own website, Facebook or Instagram confirmed. Possible Facebook page under the name Bens Buns (facebook.com/BensbunsNZ/) is unverified; check it for a link back to Beach Bakery.",
   "lat": -40.894441,
-  "lng": 174.982853
+  "lng": 174.982853,
+  "phone": "04 298 6744"
  },
  {
   "venue": "Groundup Cafe",
@@ -11276,14 +11415,15 @@
   "address": "67 Titahi Bay Road, Tītahi Bay, Porirua 5022",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Coffee-at-Fleurs-61553741433735/",
+  "instagram": "https://www.instagram.com/coffee_at_fleurs/",
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/search/Coffee+%40+Fleurs+67+Titahi+Bay+Rd",
-  "notes": "Scanned 2026-07-10: Small owner-operated coffee cart, no website or dedicated social found. No deals found.",
+  "notes": "Scanned 2026-07-10: Small owner-operated coffee cart, no website or dedicated social found. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Small coffee cart, trading. A second Instagram, instagram.com/coffee.fleurs/ (1,715 followers), also appeared in the results; not confirmed as this cart. Needs a social read only for any specials.",
   "lat": -41.115391,
-  "lng": 174.842232
+  "lng": 174.842232,
+  "phone": "022 081 1575"
  },
  {
   "venue": "The Beer Engine",
@@ -11327,9 +11467,10 @@
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/search/Titahi+Bay+Fish+Supply+9+Te+Pene+Ave",
-  "notes": "Scanned 2026-07-10: No website or social links found. No deals found.",
+  "notes": "Scanned 2026-07-10: No website or social links found. No deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 9 Te Pene Avenue. No own channel found.",
   "lat": -41.109431,
-  "lng": 174.837434
+  "lng": 174.837434,
+  "phone": "+64 4 236 8388"
  },
  {
   "venue": "Kams Fish & Chip Shop",
@@ -11337,14 +11478,15 @@
   "address": "23 Whitehouse Road, Tītahi Bay, Porirua 5022",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Kams-Fish-Chips-100054416533290/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/Kams+Fish+%26+Chip+Shop+23+Whitehouse+Rd",
-  "notes": "Scanned 2026-07-10: Google Business site 404'd, no confirmed actively-posting FB page. No deals found.",
+  "notes": "Scanned 2026-07-10: Google Business site 404'd, no confirmed actively-posting FB page. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading at 23 Whitehouse Road (Yellow lists 22 Whitehouse Road, likely a typo). Active-looking Facebook page; social read pending.",
   "lat": -41.108762,
-  "lng": 174.837617
+  "lng": 174.837617,
+  "phone": "+64 4 236 6048"
  },
  {
   "venue": "The Mariner Bar",
@@ -11368,14 +11510,15 @@
   "address": "38 Onepoto Road, Tītahi Bay, Porirua 5022",
   "category_hint": "bar-pub",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Titahibay.rsa",
   "instagram": null,
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/search/Shed+38+38+Onepoto+Rd+Titahi+Bay",
-  "notes": "Scanned 2026-07-10: Small social/sports club bar affiliated with Titahi Bay Club RSA, no website or dedicated social found. No deals found.",
+  "notes": "Scanned 2026-07-10: Small social/sports club bar affiliated with Titahi Bay Club RSA, no website or dedicated social found. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Small members bar run by Shed 38 Sports Club Society Inc, linked to the Titahi Bay Club RSA (facebook.com/Titahibay.rsa). Bing showed its own Facebook group URLs only in shortened form, so the exact group links are not r",
   "lat": -41.113464,
-  "lng": 174.845313
+  "lng": 174.845313,
+  "phone": "04 236 5183"
  },
  {
   "venue": "Beach Road Deli",
@@ -11578,15 +11721,16 @@
   "suburb": "Plimmerton",
   "address": "2 Steyne Avenue, Plimmerton, Porirua 5026",
   "category_hint": "cafe",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://thebigsalami.co.nz/",
+  "facebook": "https://www.facebook.com/profile.php/?id=100063521652866",
+  "instagram": "https://www.instagram.com/thebigsalami_/",
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/place/The+Big+Salami",
-  "notes": "Scanned 2026-07-10: ordering via easyeats.kiwi, no confirmed own FB/IG channel found. No deals found.",
+  "notes": "Scanned 2026-07-10: ordering via easyeats.kiwi, no confirmed own FB/IG channel found. No deals found. Checked 2026-12-15: website read, no weekly deals or events listed. Own website read, nothing qualifying. Instagram thebigsalami_ is the Plimmerton pizzeria (the.bigsalami is a different small goods business). Facebook post 24-25 Dec mentions gift vouchers only. Maps not needed, site and",
   "lat": -41.082141,
-  "lng": 174.865403
+  "lng": 174.865403,
+  "phone": "04 233 0333"
  },
  {
   "venue": "Plimmerton Fish Supply",
@@ -11714,14 +11858,15 @@
   "address": "2 Alexander Road, Raumati Beach 5032",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/GoldenKingTakeaway/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 3.9,
   "google_maps_url": "https://www.google.com/maps/search/Golden+King+Takeaway+Alexander+Rd+Raumati",
-  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading at 2 Alexander Road (Yellow lists 2A). Facebook-only presence; social read pending.",
   "lat": -40.918089,
-  "lng": 174.981556
+  "lng": 174.981556,
+  "phone": "+64 4 299 2702"
  },
  {
   "venue": "Thai Lagoon Restaurant",
@@ -11885,7 +12030,7 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/place/The+Rotary+Lounge",
-  "notes": "Scanned 2026-07-10: community hall, not a hospitality venue with drink service. No deals or events found.",
+  "notes": "Scanned 2026-07-10: community hall, not a hospitality venue with drink service. No deals or events found. Checked 2026-12-15: not a walk-in food or drink venue. Former Rotary Club meeting hall at 25 Aotaki Street, sold in late 2020; the July note also says community hall with no drink service. Directories still tag it as a bar. Treat as not a venue unless someone confirms a bar",
   "lat": -40.754378,
   "lng": 175.139573
  },
@@ -11900,9 +12045,10 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/place/Asia+Takeaways",
-  "notes": "Scanned 2026-07-10: no dedicated FB/website found; no deals found.",
+  "notes": "Scanned 2026-07-10: no dedicated FB/website found; no deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 1 Main Street (also listed as Asian Takeaways Otaki in directories). No own website, Facebook or Instagram found.",
   "lat": -40.752067,
-  "lng": 175.137314
+  "lng": 175.137314,
+  "phone": "+64 6 364 5359"
  },
  {
   "venue": "The Nest Chinese Takeaways",
@@ -11910,14 +12056,15 @@
   "address": "19 Main Street, Ōtaki",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/The-Nest-Chinese-Takeaways-100070817454644/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.2,
   "google_maps_url": "https://www.google.com/maps/place/The+Nest+Chinese+Takeaways",
-  "notes": "Scanned 2026-07-10: only a delivery-platform link, not a real site. No deals found.",
+  "notes": "Scanned 2026-07-10: only a delivery-platform link, not a real site. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading at 19 Main Street. Facebook-only presence (small page); social read pending. TuckerFox ordering page adds 11.5% to online orders.",
   "lat": -40.752226,
-  "lng": 175.137824
+  "lng": 175.137824,
+  "phone": "06 364 5547"
  },
  {
   "venue": "Curry Town",
@@ -11945,9 +12092,10 @@
   "is_chain": false,
   "google_rating": 3.9,
   "google_maps_url": "https://www.google.com/maps/place/T+%26+G+Takeaways",
-  "notes": "Scanned 2026-07-10: no dedicated FB/website found; no deals found.",
+  "notes": "Scanned 2026-07-10: no dedicated FB/website found; no deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 50 Main Street. No own website, Facebook or Instagram found.",
   "lat": -40.752418,
-  "lng": 175.139215
+  "lng": 175.139215,
+  "phone": "+64 6 364 8295"
  },
  {
   "venue": "Otaki Seafoods",
@@ -12000,14 +12148,15 @@
   "address": "39 Main Street, Ōtaki",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/Townandcountryfoodotaki/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 3.8,
   "google_maps_url": "https://www.google.com/maps/place/Town+and+Country+Food+Otaki",
-  "notes": "Scanned 2026-07-10: no dedicated FB/website surfaced; no deals found.",
+  "notes": "Scanned 2026-07-10: no dedicated FB/website surfaced; no deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, Facebook only. The free cookie promo snippet is undated and has no day or time, so not recorded. Needs a Facebook read. Other TCF branches exist (Opotiki, Hamilton) but it is a small bakery group, not a big chai",
   "lat": -40.752533,
-  "lng": 175.138684
+  "lng": 175.138684,
+  "phone": "06 364 7350"
  },
  {
   "venue": "Arigato Mum's Sushi",
@@ -12050,7 +12199,8 @@
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/place/Mainstreet+Cafe",
-  "notes": "Scanned 2026-07-10: minimal Google listing, no dedicated FB/IG channel found. No deals or events found."
+  "notes": "Scanned 2026-07-10: minimal Google listing, no dedicated FB/IG channel found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Address correction: Cylex and find-us-here give 59 Main Street, Otaki (batch row has no street number). Unclaimed, one-review Maps listing; whether it still trades is unconfirmed. Phone call is the only way to settle it.",
+  "phone": "06 364 6336"
  },
  {
   "venue": "Te church (Te Chur_Ch)",
@@ -12119,14 +12269,15 @@
   "address": "89 Aotaki Street, Ōtaki 5512",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/thedailycoffeecootaki/",
+  "instagram": "https://www.instagram.com/thedailycoffeecootaki/",
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/place/The+Daily+Coffee+Co",
-  "notes": "Scanned 2026-07-10: small coffee takeaway kiosk, no dedicated FB/IG found. No deals found.",
+  "notes": "Scanned 2026-07-10: small coffee takeaway kiosk, no dedicated FB/IG found. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Coffee trailer, trading, Facebook and Instagram only. Facebook post mentions roadworks on Aotaki Street limiting parking, not a deal. Needs a social read for specials.",
   "lat": -40.759511,
-  "lng": 175.13517
+  "lng": 175.13517,
+  "phone": "021 155 9864"
  },
  {
   "venue": "Streetwise Coffee - Otaki Industrial",
@@ -12154,9 +12305,10 @@
   "is_chain": false,
   "google_rating": 4.7,
   "google_maps_url": "https://www.google.com/maps/place/Oz%27s+Bread+Shop",
-  "notes": "Scanned 2026-07-10: small bakery, no website/FB/IG found. No deals found.",
+  "notes": "Scanned 2026-07-10: small bakery, no website/FB/IG found. No deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading bakery (also listed as Oz's Hot Bread Shop). No website, Facebook or Instagram found after two searches and Maps.",
   "lat": -40.762547,
-  "lng": 175.155492
+  "lng": 175.155492,
+  "phone": "06 364 5468"
  },
  {
   "venue": "Domino's Pizza Otaki",
@@ -12245,7 +12397,7 @@
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/place/hazza",
-  "notes": "Scanned 2026-07-10: small takeaway bakery, no discoverable social media presence. No deals or events found.",
+  "notes": "Scanned 2026-07-10: small takeaway bakery, no discoverable social media presence. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. No website, Facebook or Instagram for a bakery named hazza. Could not confirm it still exists on Maps, but no positive evidence of closure either, so not marked closed. The Instagram accounts found (hazza_bakery, ____haz",
   "lat": -41.036202,
   "lng": 174.886582
  },
@@ -12335,9 +12487,11 @@
   "is_chain": false,
   "google_rating": 4,
   "google_maps_url": "https://www.google.com/maps/search/Whitby+Seafoods+Porirua",
-  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found. Checked 2026-12-15: reported closed, see evidence. Closed per Google Maps Permanently closed label. No own website; the Whitby Seafoods Ltd Facebook hit is a different (UK) seafood company, not this shop.",
   "lat": -41.118604,
-  "lng": 174.890916
+  "lng": 174.890916,
+  "phone": "+64 4 234 8588",
+  "status": "closed"
  },
  {
   "venue": "Whitby Chinese Takeaway",
@@ -12350,10 +12504,11 @@
   "is_chain": false,
   "google_rating": 4,
   "google_maps_url": "https://www.google.com/maps/place/Whitby+Chinese+Takeaway",
-  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: no website or social page found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at Lakeside Centre. Old Google business site is dead (404). No own website, Facebook or Instagram found. Long Kings Chinese (LongKingsWhitby on Facebook) is a different Whitby shop.",
   "lat": -41.117766,
   "lng": 174.894085,
-  "geo_approx": true
+  "geo_approx": true,
+  "phone": "+64 4 234 7603"
  },
  {
   "venue": "Little Keto Bakery",
@@ -12394,11 +12549,11 @@
   "category_hint": "cafe",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/moanascoffee/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": "https://www.google.com/maps/search/15+Bosun+Terrace+Porirua",
-  "notes": "Scanned 2026-07-10: unclaimed listing/mobile cart, no identifiable name or socials. No deals found.",
+  "notes": "Scanned 2026-07-10: unclaimed listing/mobile cart, no identifiable name or socials. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Probably Moana's Coffee, a mobile cart at Browns Bay Park. The Instagram URL is built from the handle shown on a post (moanascoffee); TikTok @moanas.coffee exists (not opened). Facebook moanacoffee seen in results looks",
   "lat": -41.117766,
   "lng": 174.894085,
   "geo_approx": true
@@ -12475,7 +12630,7 @@
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/search/285+Grey+Street+Waikanae/",
-  "notes": "Scanned 2026-07-10: Google Maps' website/phone fields for this listing actually belong to a same-named cafe in Gisborne - no distinct Kāpiti Coast web presence found. No deals recorded to avoid misattribution.",
+  "notes": "Scanned 2026-07-10: Google Maps' website/phone fields for this listing actually belong to a same-named cafe in Gisborne - no distinct Kāpiti Coast web presence found. No deals recorded to avoid misattribution. Checked 2026-12-15: not a walk-in food or drink venue. Batch row is wrong: suburb Waikanae Beach and address 285 Grey Street are the Gisborne cafe's details, so this row is a mis-filed Gisborne listing, not a Waikanae Beach venue. Not checked for deals as it is outside Welli",
   "lat": -41.284874,
   "lng": 174.776803,
   "geo_approx": true
@@ -12506,9 +12661,10 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/search/40+Rangihiroa+Street+Waikanae/",
-  "notes": "Scanned 2026-07-10: well-reviewed fish & chips takeaway, no website or social page found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: well-reviewed fish & chips takeaway, no website or social page found. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading at 40 Rangihiroa Street. Dead shell website (edan.io), no deals; Facebook stub page to be read by the social pass. Phone 04 293 8332.",
   "lat": -40.865502,
-  "lng": 175.026153
+  "lng": 175.026153,
+  "phone": "+64 4 293 8332"
  },
  {
   "venue": "Waikanae Boating Club",
@@ -12621,15 +12777,16 @@
   "suburb": "Paremata",
   "address": "105 Mana Esplanade, Paremata, Porirua 5026 (located within Supply Room)",
   "category_hint": "bar-pub",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://supplyroom.co.nz/",
+  "facebook": "https://www.facebook.com/Supplyroomnz/",
+  "instagram": "https://www.instagram.com/supplyroomnz/",
   "is_chain": false,
   "google_rating": 5,
   "google_maps_url": "https://www.google.com/maps/place/D4",
-  "notes": "Scanned 2026-07-10: located within Supply Room, no separate website or social channel found. No deals or events found beyond what's recorded under Supply Room.",
+  "notes": "Scanned 2026-07-10: located within Supply Room, no separate website or social channel found. No deals or events found beyond what's recorded under Supply Room. Checked 2026-12-15: not a walk-in food or drink venue. Duplicate listing of Supply Room at the same address, so no separate deals. The website, Facebook and Instagram shown are Supply Room's. Supply Room site events page shows Friday live music from 7pm free entry, Quiz Nigh",
   "lat": -41.092729,
-  "lng": 174.868151
+  "lng": 174.868151,
+  "phone": "04 233 1120"
  },
  {
   "venue": "Natraj Authentic Indian Cuisine",
@@ -12705,9 +12862,10 @@
   "is_chain": false,
   "google_rating": 3.6,
   "google_maps_url": "https://www.google.com/maps/place/Omega+3+Seafoods",
-  "notes": "Scanned 2026-07-10: fish and chips takeaway, no website or FB page found. No deals or events found.",
+  "notes": "Scanned 2026-07-10: fish and chips takeaway, no website or FB page found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at the stored address. No own website, Facebook or Instagram found (the omegaseafoodnz Facebook page is a Blenheim business, not this shop).",
   "lat": -41.100522,
-  "lng": 174.870479
+  "lng": 174.870479,
+  "phone": "+64 4 233 8302"
  },
  {
   "venue": "Rosetta Cafe",
@@ -12761,14 +12919,15 @@
   "address": "30/34 Poplar Avenue, Raumati South 5032",
   "category_hint": "takeaway",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/southendTakeaways/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/place/Raumati+Southend+Takeaways",
-  "notes": "Scanned 2026-07-10: no active Facebook or Instagram page found. No deals or events found on any channel.",
+  "notes": "Scanned 2026-07-10: no active Facebook or Instagram page found. No deals or events found on any channel. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading at 30/34 Poplar Avenue. Facebook-only presence; Facebook read pending. Uber Eats page showed delivery-app promos only (lead). Standard menu combos not counted.",
   "lat": -40.939253,
-  "lng": 174.993066
+  "lng": 174.993066,
+  "phone": "+64 4 902 5353"
  },
  {
   "venue": "Otto Champagneria & Beer Hall",
@@ -13596,14 +13755,15 @@
   "address": "229 Queen Street, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/p/Cafe-86-61577750107731/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/Cafe+86+Masterton",
-  "notes": "Scanned 2026-07-24: no website found; not enough time to fully check FB/IG - no deal recorded.",
+  "notes": "Scanned 2026-07-24: no website found; not enough time to fully check FB/IG - no deal recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, Facebook only (trades as Cafe 86 - Ministry of Flavours, also does catering). Ordering pages hold no deals. Needs a Facebook read.",
   "lat": -40.9515,
-  "lng": 175.6588
+  "lng": 175.6588,
+  "phone": "06 222 4277"
  },
  {
   "venue": "Strada Cafe/Restaurant",
@@ -13641,14 +13801,15 @@
   "address": "230 High Street, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/The-Coffee-Ride-Cafe-61552031316907/",
+  "instagram": "https://www.instagram.com/thecoffeeridemasterton/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/search/The+Coffee+Ride+Cafe+Masterton",
-  "notes": "Scanned 2026-07-24: no website found; not enough time to fully check FB/IG - no deal recorded.",
+  "notes": "Scanned 2026-07-24: no website found; not enough time to fully check FB/IG - no deal recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading bike shop and cafe; Facebook and Instagram only. The Facebook snippet about a mobile coffee trailer (Joffy's Coffee) is catering, not a deal. Needs a social read.",
   "lat": -40.9545,
-  "lng": 175.648
+  "lng": 175.648,
+  "phone": "027 446 3570"
  },
  {
   "venue": "Streamline Espresso",
@@ -13656,14 +13817,15 @@
   "address": "Epiphany Church Carpark, 54 High Street, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Streamline-Espresso-100029619773377/",
+  "instagram": "https://www.instagram.com/streamline_espresso/",
   "is_chain": false,
   "google_rating": 4.9,
   "google_maps_url": "https://www.google.com/maps/search/Streamline+Espresso+Masterton",
-  "notes": "Scanned 2026-07-24: small coffee cart, no website/consistent social presence found for a deal - none recorded.",
+  "notes": "Scanned 2026-07-24: small coffee cart, no website/consistent social presence found for a deal - none recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading coffee caravan with a second site, Streamline In The Garden. No own live website; Facebook and Instagram only. Needs a social read.",
   "lat": -40.953,
-  "lng": 175.65
+  "lng": 175.65,
+  "phone": "027 299 9099"
  },
  {
   "venue": "Dish Cafe",
@@ -13687,14 +13849,15 @@
   "address": "4 First Street, Lansdowne, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
+  "facebook": "https://www.facebook.com/MadisonsFirstSt/",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.4,
   "google_maps_url": "https://www.google.com/maps/place/Madisons+Cafe+and+Bar/@-40.943719,175.6701891,17z",
-  "notes": "Scanned 2026-07-24: no website listed on Google Maps; not enough time to fully check FB/IG - no deal recorded.",
+  "notes": "Scanned 2026-07-24: no website listed on Google Maps; not enough time to fully check FB/IG - no deal recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Licensed cafe and bar with recurring Friday live music and occasional quiz nights, but only third-party and Facebook snippets, no own page, so no deal recorded. Priority Facebook read: check for a regular quiz night and",
   "lat": -40.943719,
-  "lng": 175.6701891
+  "lng": 175.6701891,
+  "phone": "06 929 7674"
  },
  {
   "venue": "Cafe Sugar",
@@ -13703,13 +13866,14 @@
   "category_hint": "cafe",
   "website": null,
   "facebook": null,
-  "instagram": null,
+  "instagram": "https://www.instagram.com/cafesugar22/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/place/Cafe+Sugar/@-40.938785,175.6462333,17z",
-  "notes": "Scanned 2026-07-24: small cafe (5 reviews), no website/social deal found - none recorded.",
+  "notes": "Scanned 2026-07-24: small cafe (5 reviews), no website/social deal found - none recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Address conflict: batch row says 5 Thistle Avenue, Upper Plain; Google Maps and Wanderboat now say 143 Chapel Street, Masterton, so it may have moved. Instagram URL is built from the handle on a 2022 post, so check it is",
   "lat": -40.938785,
-  "lng": 175.6462333
+  "lng": 175.6462333,
+  "phone": "022 317 1441"
  },
  {
   "venue": "Entice Cafe & Catering",
@@ -13732,14 +13896,15 @@
   "address": "214 Chapel Street, Kuripuni, Masterton 5810",
   "category_hint": "cafe",
   "website": null,
-  "facebook": null,
-  "instagram": null,
+  "facebook": "https://www.facebook.com/p/Kereru-Coffee-100089885859668/",
+  "instagram": "https://www.instagram.com/kererucoffee/",
   "is_chain": false,
   "google_rating": 4.8,
   "google_maps_url": "https://www.google.com/maps/place/Kereru+Coffee+Caravan/@-40.9573852,175.6468389,17z",
-  "notes": "Scanned 2026-07-24: mobile coffee cart, no website, no deal found - none recorded.",
+  "notes": "Scanned 2026-07-24: mobile coffee cart, no website, no deal found - none recorded. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading mobile coffee caravan that also attends weekend events (motor shows, garden tour); Facebook and Instagram only. Event attendances are the cart visiting other organisers' events, not a venue event. Needs a social",
   "lat": -40.9573852,
-  "lng": 175.6468389
+  "lng": 175.6468389,
+  "phone": "027 537 3780"
  },
  {
   "venue": "Brownbutter",
@@ -13971,15 +14136,16 @@
   "suburb": "Masterton",
   "address": "99A High Street, Masterton 5810",
   "category_hint": "takeaway",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.downlow.co.nz/downlow-burgers-masterton",
+  "facebook": "https://www.facebook.com/downlownz",
+  "instagram": "https://www.instagram.com/downlownz",
   "is_chain": false,
   "google_rating": 4.1,
   "google_maps_url": "https://www.google.com/maps/search/Downlow+Burgers+Masterton",
-  "notes": "Scanned 2026-07-24: found via restaurant search; not deal-scanned in depth due to time constraints - no deal recorded either way.",
+  "notes": "Scanned 2026-07-24: found via restaurant search; not deal-scanned in depth due to time constraints - no deal recorded either way. Checked 2026-12-15: website read, no weekly deals or events listed. Downlow is a franchised national smash burger chain (about 26 outlets), so no deals taken under the chains rule. Ordering page Daily Deals tab did not load its items. Maps shows 4.1 (64), open, same address.",
   "lat": -40.9555,
-  "lng": 175.654
+  "lng": 175.654,
+  "phone": "06 929 7163"
  },
  {
   "venue": "In The Neighbourhood Coffee House",
@@ -14927,9 +15093,10 @@
   "is_chain": false,
   "google_rating": 4.3,
   "google_maps_url": "https://www.google.com/maps/place/Centreway+Takeaways/@-41.025256,175.526949,17z",
-  "notes": "Scanned 2026-07-25: fish and chips shop. No FB presence found, no deal confirmable. Nil deal.",
+  "notes": "Scanned 2026-07-25: fish and chips shop. No FB presence found, no deal confirmable. Nil deal. Checked 2026-12-15: no website, Facebook or Instagram found. Trading. No own channel found; a Carterton Notice Board Facebook group thread asks whether it is open, which is a community group not the shop page. Phone check only.",
   "lat": -41.025256,
-  "lng": 175.526949
+  "lng": 175.526949,
+  "phone": "+64 6 379 7318"
  },
  {
   "venue": "Everest Cafe",
@@ -15002,9 +15169,10 @@
   "is_chain": false,
   "google_rating": 4.0,
   "google_maps_url": "https://www.google.com/maps/place/Town+%26+Country+Cafe+%26+Fish+%26+Chips/@-41.1179264,175.3282945,17z",
-  "notes": "Scanned 2026-07-25: cafe/fish-and-chips at the Rimutaka Hill end of town. No FB presence found, no deal confirmable. Nil deal.",
+  "notes": "Scanned 2026-07-25: cafe/fish-and-chips at the Rimutaka Hill end of town. No FB presence found, no deal confirmable. Nil deal. Checked 2026-12-15: no website, Facebook or Instagram found. Trading fish and chip takeaway with no live website, Facebook or Instagram found. Pack prices on a third-party menu are standard menu items, not a deal. Phone call only if a deal check is wanted.",
   "lat": -41.1179264,
-  "lng": 175.3282945
+  "lng": 175.3282945,
+  "phone": "06 308 8360"
  },
  {
   "venue": "Empire Hotel Featherston",
@@ -15062,9 +15230,10 @@
   "is_chain": false,
   "google_rating": 3.8,
   "google_maps_url": "https://www.google.com/maps/place/Quinwah+Takeaways/@-41.1168098,175.3236763,17z",
-  "notes": "Scanned 2026-07-25: Chinese takeaway/fish and chips. No FB presence found, no deal confirmable. Nil deal.",
+  "notes": "Scanned 2026-07-25: Chinese takeaway/fish and chips. No FB presence found, no deal confirmable. Nil deal. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at the stored address. No own website or social page found; a phone call is the only way to learn of any special. Maps menu tab shows customer photos only.",
   "lat": -41.1168098,
-  "lng": 175.3236763
+  "lng": 175.3236763,
+  "phone": "+64 6 308 6473"
  },
  {
   "venue": "The Bakehouse",
@@ -15234,15 +15403,16 @@
   "suburb": "Stokes Valley",
   "address": "184 Stokes Valley Rd, Stokes Valley, Lower Hutt 5019",
   "category_hint": "activity",
-  "website": null,
-  "facebook": null,
+  "website": "https://hubs.huttcity.govt.nz",
+  "facebook": "https://www.facebook.com/koraunuihub",
   "instagram": null,
   "is_chain": false,
   "google_rating": 4.6,
   "google_maps_url": null,
-  "notes": "Added by Google Maps discovery sweep 2026-08-02. Library and community events venue, 151 reviews. Ph 04 562 9050. EVENTS LEAD for special_events.json.",
+  "notes": "Added by Google Maps discovery sweep 2026-08-02. Library and community events venue, 151 reviews. Ph 04 562 9050. EVENTS LEAD for special_events.json. Checked 2026-12-15: website read, no weekly deals or events listed. Council library and community hub (Tue-Fri 9:30-5:30, Sat 9-5, Mon 9:30-5:30, Sun closed per Bing). Its own page redirected to a Cloudflare security check on library.huttcity.govt.nz, so I stopped using that host. The Fa",
   "lat": -41.1735327,
-  "lng": 174.9818246
+  "lng": 174.9818246,
+  "phone": "04 562 9050"
  },
  {
   "venue": "John's Kitchen (Stokes Valley)",
@@ -15366,7 +15536,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Street, not a food or drink venue. Courtenay Carnival 31 Dec 2026 is already in special_events.json. The precinct site courtenayprecinct.nz timed out, so Courtenay Precinct and Eat Drink Play pages were not read.",
   "lat": -41.293,
   "lng": 174.779,
   "status": "open"
@@ -15574,10 +15744,11 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Public square, not a food or drink venue. Hosts the weekly Thursday Hutt City Night Market (food trucks, live music, free entry; series runs until 31 Dec 2026, event partner Wellington Street Eats Hub https://www.faceboo",
   "lat": -41.2085,
   "lng": 174.9085,
-  "status": "open"
+  "status": "open",
+  "phone": "04 570 6500"
  },
  {
   "venue": "Andrews Avenue",
@@ -15590,7 +15761,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Public street and lawn used for events, not a food or drink venue. Festive Fridays 18 Dec 2026 is the only date still ahead (already in special_events.json). The council page found by Bing returned Page Not Found.",
   "lat": -41.2095,
   "lng": 174.906,
   "status": "open"
@@ -15638,7 +15809,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Empty shopfront used for Pop Up Hutt activations, not a standing food or drink venue. One dated Christmas market on 2026-12-17, already in special_events.json.",
   "lat": -41.2086,
   "lng": 174.9078,
   "status": "open"
@@ -15714,16 +15885,17 @@
   "suburb": "Featherston",
   "address": "Tauherenikau Racecourse, Featherston, Wairarapa",
   "category_hint": "racecourse",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.tauherenikau.co.nz",
+  "facebook": "https://www.facebook.com/tauherenikauracing",
+  "instagram": "https://www.instagram.com/tauherenikauracecourse/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, no weekly deals or events listed. Wairarapa Racing Club venue with licensed bars on race days. Race meets and jet sprints recorded as events. Autumn racing 25 Apr 2027 listed with 'information to come'. Jet Sprints page is stale (mentions 7 Dec 2025); th",
   "lat": -41.12305,
   "lng": 175.3733,
-  "status": "open"
+  "status": "open",
+  "phone": "06 308 9026"
  },
  {
   "venue": "Martinborough Square",
@@ -15736,7 +15908,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Public park, not a food or drink venue. Hosts the Rotary Martinborough Fair; both 2027 dates recorded as events (6 Feb is already in special_events.json).",
   "lat": -41.21853,
   "lng": 175.45953,
   "status": "open"
@@ -15875,16 +16047,17 @@
   "suburb": "Waikanae",
   "address": "Waikanae Pool, Ngaio Road, Waikanae 5036",
   "category_hint": "pool",
-  "website": null,
-  "facebook": null,
+  "website": "https://www.kapiticoastaquatics.co.nz/our-pools/waikanae-pool",
+  "facebook": "https://www.facebook.com/Waikanaepools",
   "instagram": null,
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, no weekly deals or events listed. Council outdoor pool at 52 Ngarara Road. Food Truck Saturdays each Saturday in Feb 2027 10am-4pm. SoundSplash 23 Jan 2027 already in special_events.json. Address on batch says Ngaio Road, council says Ngarara Road.",
   "lat": -40.87596,
   "lng": 175.06565,
-  "status": "open"
+  "status": "open",
+  "phone": "04 296 4789"
  },
  {
   "venue": "Kapiti Equestrian and Vaulting Centre",
@@ -15923,16 +16096,17 @@
   "suburb": "Paraparaumu Beach",
   "address": "376 Kapiti Road, Paraparaumu Beach 5032",
   "category_hint": "golf club",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.paraparaumubeachgolfclub.co.nz",
+  "facebook": "https://www.facebook.com/people/Paraparaumu-Beach-Golf-Club/100051161532171/",
+  "instagram": "https://www.instagram.com/paraparaumu_beach_golf_club/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, no weekly deals or events listed. Golf course, no bar or food deals on its site. NZ PGA Championship returns in early Feb 2027 with no confirmed date on the club site (2027-02-11 already in special_events.json).",
   "lat": -40.88963,
   "lng": 174.98954,
-  "status": "open"
+  "status": "open",
+  "phone": "(04) 902 8200"
  },
  {
   "venue": "Waikanae Park",
@@ -16180,13 +16354,13 @@
   "suburb": "Island Bay",
   "address": "Avon Street to Shorland Park, Island Bay, Wellington 6023",
   "category_hint": "festival site",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.islandbayfestival.org.nz",
+  "facebook": "https://www.facebook.com/Islandbayfestival",
+  "instagram": "https://www.instagram.com/islandbayfestival/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, no weekly deals or events listed. Annual Island Bay Festival 7 to 13 Feb 2027. Four dated events recorded. Day in the Bay 7 Feb 2027 is already in special_events.json.",
   "lat": -41.338,
   "lng": 174.773,
   "status": "open"
@@ -16234,7 +16408,7 @@
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: not a walk-in food or drink venue. Public beach, not a food or drink venue. A Lyall Bay Christmas Mini Fest on 2026-12-12 is already in special_events.json.",
   "lat": -41.3304743,
   "lng": 174.7938687,
   "status": "open"
@@ -16324,16 +16498,17 @@
   "suburb": "Karori",
   "address": "53 Waiapu Road, Karori, Wellington 6012",
   "category_hint": "sanctuary",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://www.visitzealandia.com",
+  "facebook": "https://www.facebook.com/Zealandia",
+  "instagram": "https://www.instagram.com/visit_zealandia/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, deals recorded. Open daily 9am-5pm (cafe 9am-4pm, kitchen closes 2pm). Members 10% off at Rata Cafe is a membership perk. Yoga in the Sanctuary runs 10 Jan to 28 Feb (days not stated). Daily free mini talks (times not stated).",
   "lat": -41.3030069,
   "lng": 174.7425175,
-  "status": "open"
+  "status": "open",
+  "phone": "04 920 9213"
  },
  {
   "venue": "Te Wharewaka o Poneke",
@@ -16372,16 +16547,17 @@
   "suburb": "Upper Hutt",
   "address": "Racecourse Road, Trentham, Upper Hutt 5018",
   "category_hint": "racecourse",
-  "website": null,
-  "facebook": null,
-  "instagram": null,
+  "website": "https://wellingtonracing.co.nz",
+  "facebook": "https://www.facebook.com/WellingtonRacingClub/",
+  "instagram": "https://www.instagram.com/wellingtonracingclubnz/",
   "is_chain": false,
   "google_rating": null,
   "google_maps_url": null,
-  "notes": "Added 2026-12-07 as an event venue (December events sweep).",
+  "notes": "Added 2026-12-07 as an event venue (December events sweep). Checked 2026-12-15: website read, no weekly deals or events listed. Racecourse run by Wellington Racing Club. Racecourse Road Cafe on site has its own Facebook https://www.facebook.com/RacecourseRoadCafe/ (Tue to Sun 8am-3pm, no deals on menu PDF). 4 upcoming racedays recorded as events.",
   "lat": -41.1398978,
   "lng": 175.0423249,
-  "status": "open"
+  "status": "open",
+  "phone": "04 528 9611"
  },
  {
   "venue": "Riverbank Park",
