@@ -16703,5 +16703,21 @@
   "lat": -41.2892871,
   "lng": 174.7755308,
   "geocode_source": "OSM Nominatim POI 'Fork and Brewer, 20A Bond Street'"
+ },
+ {
+  "venue": "Kajiken Wellington",
+  "suburb": "CBD (Lambton Quay)",
+  "address": "14 Woodward Street, Wellington Central, Wellington 6011",
+  "category_hint": "restaurant",
+  "website": "https://www.kajiken.co.nz/",
+  "facebook": null,
+  "instagram": null,
+  "is_chain": true,
+  "google_rating": 4.8,
+  "google_maps_url": "https://www.google.com/maps/search/Kajiken+14+Woodward+Street+Wellington",
+  "phone": "+64 4 801 6988",
+  "lat": -41.2819483,
+  "lng": 174.7752186,
+  "notes": "Abura soba ramen restaurant in Lambton Square. Branch of Kajiken, a Japanese chain founded in Nagoya in 2010 (100+ stores in 8 countries per kajiken.co.nz/about); one of 4 NZ stores (Auckland CBD, Newmarket, Rosedale, Wellington), opened 2025. Tagged is_chain (shows by default, hidden under Standalone), not big_chain, per Jacob 16 Dec 2026. 4.8 from 304 Google reviews. Hours 11am to 8:30pm daily (Maps, 16 Dec 2026). Website checked 16 Dec 2026: Soba of the Day $17.50 on the Wellington menu page. Website links no Facebook or Instagram; social channels not yet checked."
  }
 ]

@@ -16950,5 +16950,24 @@
   "source_quote": "MANAGER'S SPECIAL $10 PINT CHANGES EVERY MONTH! (Fork & Brewer footpath sign, photo submitted through the site form 19 Nov 2026, permit sticker to 30 June 2027)",
   "verified_date": "2026-12-16",
   "confidence": "high"
+ },
+ {
+  "venue": "Kajiken Wellington",
+  "suburb": "CBD (Lambton Quay)",
+  "address": "14 Woodward Street, Wellington Central, Wellington 6011",
+  "day": null,
+  "date": null,
+  "month_day": null,
+  "type": "weekly",
+  "title": "Soba of the Day $17.50",
+  "desc": "A different abura soba each day as the daily special, $17.50. All day, 11am to 8:30pm.",
+  "start": "11:00",
+  "end": "20:30",
+  "category": "food",
+  "source_url": "https://www.kajiken.co.nz/menu/wellington",
+  "source_quote": "Soba of the Day Today only Today's Daily Special ... $17.50 View weekly lineup",
+  "verified_date": "2026-12-16",
+  "confidence": "high",
+  "app_required": false
  }
 ]

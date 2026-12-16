@@ -10,8 +10,8 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 As at 2026-12-16:
 
-- **878 deals** across **238 venues**
-- **1078 venues** tracked in total
+- **879 deals** across **239 venues**
+- **1079 venues** tracked in total
 - **305 dated events** in the community calendar
 
 ### Deals by day of the week
@@ -23,11 +23,11 @@ As at 2026-12-16:
 - **Friday**: 128 deals
 - **Saturday**: 80 deals
 - **Sunday**: 80 deals
-- **Every day** (runs all week): 63 deals
+- **Every day** (runs all week): 64 deals
 
 ### Deals by category
 
-- **Food deals**: 562
+- **Food deals**: 563
 - **Entertainment, live music and gigs**: 96
 - **Drink deals**: 96
 - **Happy hours**: 80
@@ -38,7 +38,7 @@ As at 2026-12-16:
 
 - **Courtenay Place Area**: 110 deals
 - **CBD (Cuba Street Area)**: 102 deals
-- **CBD (Lambton Quay)**: 85 deals
+- **CBD (Lambton Quay)**: 86 deals
 - **Te Aro (South of Ghuznee St)**: 69 deals
 - **Waterfront**: 49 deals
 - **Petone**: 40 deals
@@ -94,13 +94,13 @@ As at 2026-12-16:
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 147 deals.
-- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 216 deals.
-- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 208 deals.
-- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 202 deals.
-- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 189 deals.
-- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 143 deals.
-- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 142 deals.
+- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 148 deals.
+- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 217 deals.
+- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 209 deals.
+- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 203 deals.
+- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 190 deals.
+- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 144 deals.
+- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 143 deals.
 - [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 80 deals.
 - [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 51 deals.
 - [All days and categories](https://welly-deals-by-day.co.nz/deals-index.html)
@@ -289,6 +289,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Jugnus Little India, Paraparaumu Beach - 1 deal](https://welly-deals-by-day.co.nz/venue/jugnus-little-india.html)
 - [Juniper Gin Bar & Restaurant, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/juniper-gin-bar-and-restaurant.html)
 - [Kaimak Johnsonville, Johnsonville - 1 deal](https://welly-deals-by-day.co.nz/venue/kaimak-johnsonville.html)
+- [Kajiken Wellington, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/kajiken-wellington.html)
 - [Kanteen, Waterfront - 1 deal](https://welly-deals-by-day.co.nz/venue/kanteen.html)
 - [Kopi Kadai, Kilbirnie - 1 deal](https://welly-deals-by-day.co.nz/venue/kopi-kadai.html)
 - [Light House Cinema Petone, Petone - 1 deal](https://welly-deals-by-day.co.nz/venue/light-house-cinema-petone.html)
