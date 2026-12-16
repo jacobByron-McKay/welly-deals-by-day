@@ -16687,5 +16687,21 @@
   "lat": -41.230473,
   "lng": 174.810996,
   "geocode_source": "Same building as Rock Salt Bar and Grill (1 Newlands Road)"
+ },
+ {
+  "venue": "Fork & Brewer",
+  "suburb": "CBD (Cuba Street Area)",
+  "address": "20A Bond Street, Te Aro, Wellington 6011",
+  "category_hint": "bar-restaurant",
+  "website": "https://forkandbrewer.co.nz/",
+  "facebook": "https://www.facebook.com/forkandbrewer/",
+  "instagram": "https://www.instagram.com/forkandbrewer/",
+  "is_chain": false,
+  "google_rating": null,
+  "google_maps_url": "https://www.google.com/maps/search/Fork+%26+Brewer+20A+Bond+Street+Wellington",
+  "notes": "Added 2026-12-16 from a submit-a-deal form entry (19 Nov 2026). Brewpub and restaurant, 42 taps, own brewery. Open Mon-Sat 11:30am-late, closed Sunday (own site). Phone 04 472 0033.",
+  "lat": -41.2892871,
+  "lng": 174.7755308,
+  "geocode_source": "OSM Nominatim POI 'Fork and Brewer, 20A Bond Street'"
  }
 ]
