@@ -992,6 +992,15 @@
         </div>
       </div>
 
+      <!-- First Table: bookable 50%-off-food tables sold through firsttable.co.nz, not the venue's own deal -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <span class="text-xs font-semibold uppercase tracking-wider shrink-0" style="color:var(--ink-muted);width:4.5rem;">First Table</span>
+        <button class="filter-chip active px-3 py-1 rounded-full text-sm border" data-firsttable="show" style="border-color:var(--border);">Show</button>
+        <button class="filter-chip        px-3 py-1 rounded-full text-sm border" data-firsttable="hide" style="border-color:var(--border);">Hide</button>
+        <button class="filter-chip        px-3 py-1 rounded-full text-sm border" data-firsttable="only" style="border-color:var(--border);">Only these</button>
+        <span class="text-xs" style="color:var(--ink-muted);">50% off food when you book the first table through First Table. Booking fee applies, tables are limited.</span>
+      </div>
+
       <!-- Full reset — distinct from the suburb-only "Clear all" chip above. One tap restores the
            exact fresh-page-load state: default region/suburbs, day All, all categories, venue
            toggles, confidence All, search cleared, and the Clubs filter back off. -->
@@ -1347,6 +1356,7 @@ let viewMode          = "all";   // "all" | "food" | "drinks" | "events" — the
 let selectedDay       = "all";   // "all" or a DAYS string
 let chainFilter       = "all";   // "all" | "standalone" | "chain"
 let confidenceFilter  = "all";   // "all" | "high"
+let firstTableFilter  = "show";  // "show" | "hide" | "only", First Table booking deals
 let showTakeaways     = false;   // (no takeaway venues in Wellington data — kept for filter-logic safety)
 let showDailyDeals    = true;    // deals that run every day of the week
 let showSports        = true;    // (no sport events in Wellington data yet — kept for filter-logic safety)
@@ -1591,8 +1601,15 @@ function eventsAllowed() { return viewMode === "all" || viewMode === "events"; }
 
 // Every place an event can surface (week view + Upcoming) runs through this, so the two can
 // never drift apart again. The guards below are this site's originals, moved not changed.
+// First Table deals are tables sold through firsttable.co.nz (50% off food for the first booking of a
+// sitting), not an offer the venue runs itself, so they get their own filter and badge.
+function isFirstTable(d) {
+  return /first\s*table/i.test(d.title || "") || /firsttable\.co\.nz/i.test(d.source_url || "");
+}
+
 function eventPassesFilters(ev) {
   if (!eventsAllowed()) return false;
+  if (firstTableFilter === "only") return false;   // "Only these" shows First Table deals and nothing else
   if (showCosyOnly) return false;      // Cosy filter is deals-only; events carry no cosy tag
   if (ev.club) return false;           // social clubs live only in the day-grouped Clubs stream
   if (ev.club_rugby) return false;     // club rugby fixtures live only in their own tab
@@ -1609,6 +1626,8 @@ function dealPassesFilters(deal) {
   if (!selectedSuburbs.has(deal.suburb)) return false;
   if (!selectedCategories.has(deal.category)) return false;
   if (confidenceFilter === "high" && deal.confidence !== "high") return false;
+  if (firstTableFilter === "hide" &&  isFirstTable(deal)) return false;
+  if (firstTableFilter === "only" && !isFirstTable(deal)) return false;
   const venueRecord = VENUES_MAP[deal.venue];
   if (venueRecord && (venueRecord.status === "closed" || venueRecord.status === "ghost")) return false;
   const isTakeaway = venueRecord && venueRecord.category_hint === "takeaway";
@@ -1770,6 +1789,7 @@ function renderCard(d) {
         <div class="flex items-start gap-2 mb-1">
           <div class="flex items-center gap-2 flex-wrap flex-1 min-w-0">
             <span class="cat-badge cat-${d.category} px-2 py-0.5 rounded">${catLabel}</span>
+            ${isFirstTable(d) ? `<span class="cat-badge px-2 py-0.5 rounded" style="background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;" title="Booked through First Table: 50% off food for the first table of the sitting, booking fee applies, limited tables">First Table</span>` : ""}
             ${d.seniors ? `<span class="cat-badge px-2 py-0.5 rounded" style="background:var(--accent-soft, #e0e7ff);color:var(--accent, #4338ca);">Seniors</span>` : ""}
             ${d.kids ? `<span class="cat-badge px-2 py-0.5 rounded" style="background:#fef3c7;color:#92400e;">Kids</span>` : ""}
             ${d.app_required ? `<span class="cat-badge px-2 py-0.5 rounded" style="background:#fee2e2;color:#991b1b;" title="${d.app_note ? d.app_note.replace(/"/g, '&quot;') : 'Requires downloading the venue/platform app to redeem'}">&#128241; App Required</span>` : ""}
@@ -3113,6 +3133,27 @@ document.querySelectorAll("[data-chain]").forEach(btn => {
   });
 });
 
+// Desktop: a pinned filter bar taller than the screen hides its own bottom rows (picking every
+// suburb opens a row per region). When that happens let it scroll away with the page instead;
+// phones keep their own 65vh cap above.
+(function () {
+  const bar = document.getElementById("filterBar");
+  if (!bar || typeof ResizeObserver === "undefined") return;
+  const fit = () => { bar.style.position = (window.innerWidth >= 640 && bar.offsetHeight > window.innerHeight * 0.85) ? "relative" : ""; };
+  new ResizeObserver(fit).observe(bar);
+  window.addEventListener("resize", fit);
+})();
+
+// First Table (radio)
+document.querySelectorAll("[data-firsttable]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    firstTableFilter = btn.dataset.firsttable;
+    document.querySelectorAll("[data-firsttable]").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    render();
+  });
+});
+
 // Every Day toggle
 document.getElementById("dailyToggle").addEventListener("click", function() {
   showDailyDeals = !showDailyDeals;
@@ -3176,6 +3217,8 @@ function resetAllFilters() {
   chainFilter = "all";
   document.querySelectorAll("[data-chain]").forEach(b => b.classList.toggle("active", b.dataset.chain === "all"));
   confidenceFilter = "all";
+  firstTableFilter = "show";
+  document.querySelectorAll("[data-firsttable]").forEach(b => b.classList.toggle("active", b.dataset.firsttable === "show"));
   document.querySelectorAll("[data-confidence]").forEach(b => b.classList.toggle("active", b.dataset.confidence === "all"));
 
   // Venue toggles → defaults (Every Day on; Kids/Cosy/Clubs off)
