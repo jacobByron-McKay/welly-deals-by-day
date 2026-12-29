@@ -297,7 +297,7 @@
   .map-popup-event { color:#c2410c; }
   .map-popup-btn { display:inline-block; margin-top:7px; font-size:12px; font-weight:600; color:#fff; background:var(--accent); border-radius:7px; padding:5px 9px; text-decoration:none; cursor:pointer; }
   .map-popup-add-one { display:block; margin:4px 0 2px; font-size:11px; font-weight:700; color:var(--accent);
-                       background:var(--accent-soft); border:1px solid #bcddf0; border-radius:6px; padding:3px 8px; cursor:pointer; }
+                       background:var(--accent-soft); border:1px solid var(--panel-edge); border-radius:6px; padding:3px 8px; cursor:pointer; }
   .map-popup-add-one.added { background:#dcfce7; border-color:#86efac; color:#15803d; }
   .map-popup-more { border-top:1px solid var(--border); margin-top:7px; padding-top:5px; }
   .map-more-toggle { display:flex; align-items:center; justify-content:space-between; gap:6px; width:100%;
@@ -344,7 +344,7 @@
     .map-popup-btn { font-size: 13px; padding: 7px 12px; }
   }
   /* Submit-a-deal: photo upload + correction autocomplete */
-  .sd-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:13px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid #bcddf0; border-radius:8px; padding:7px 11px; cursor:pointer; }
+  .sd-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:13px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid var(--panel-edge); border-radius:8px; padding:7px 11px; cursor:pointer; }
   .sd-photo-add:hover { filter:brightness(0.98); }
   .sd-photo-input { position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
   .sd-photo-preview { display:none; align-items:center; gap:10px; margin-top:8px; }
@@ -622,7 +622,7 @@
                          border:1px solid rgba(255,255,255,0.5); background:rgba(0,0,0,0.4); color:#fff;
                          font-size:22px; font-weight:700; line-height:1; cursor:pointer; }
   .woap-lightbox-close:hover { background:rgba(0,0,0,0.65); }
-  .woap-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:12.5px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid #bcddf0; border-radius:8px; padding:6px 11px; cursor:pointer; }
+  .woap-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:12.5px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid var(--panel-edge); border-radius:8px; padding:6px 11px; cursor:pointer; }
   .woap-photo-input { position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
   .woap-photo-pending { display:none; align-items:center; gap:8px; margin-top:8px; }
   .woap-photo-pending.show { display:flex; }
@@ -824,31 +824,318 @@
   .map-popup-woap-row { width:100%; text-align:left; background:none; border:0; cursor:pointer; font:inherit; }
   .map-popup-woap-row:hover .map-popup-woap-name b { text-decoration:underline; }
 </style>
+<script>(function(){try{var SEQ=[1,3,2,4],ALL=[1,2,3,4];var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Pacific/Auckland',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-');var week=Math.floor((Date.UTC(+p[0],p[1]-1,+p[2])-Date.UTC(2026,11,28))/6048e5);var look=SEQ[((week%SEQ.length)+SEQ.length)%SEQ.length];var q=/[?&]look=(\d+)/.exec(location.search);if(q&&ALL.indexOf(+q[1])>-1)look=+q[1];document.documentElement.setAttribute('data-look',look);}catch(e){}})();</script>
+
+<style id="wly-theme">
+  /* ===== Wellington looks, rotating weekly. Order is SEQ in the script above: [1, 3, 2, 4] ===== */
+  :root {
+    --ink: #1d2a38;
+    --ink-muted: #536072;
+    --paper: #fbf8f3;
+    --card: #ffffff;
+    --accent: #ab1e2a;
+    --accent-soft: #fbe8e6;
+    --border: #e8e0d5;
+    --card-edge: #cdc2b3;
+    --today: #fff4d9;
+    --today-border: #f0b429;
+    --today-ink: #3d2a00;
+    --panel: #edf4f8;
+    --panel-edge: #c0d5e0;
+    --panel2: #fff6e6;
+    --panel2-edge: #efdcae;
+    --banner-bg: #14283b;
+    --banner-ink: #f6ecda;
+    --banner-edge: #14283b;
+    --header-ink: #1d2a38;
+    --header-muted: #3d4d5d;
+    --header-edge: #3d7fa6;
+    --hbtn-bg: #ab1e2a;
+    --hbtn-ink: #ffffff;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #9c1b26;
+    --hghost-edge: #ab1e2a;
+    --chip-on: #1d2a38;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(251,248,243,0.95);
+    --card-radius: 12px;
+    --food-bg: #fdeed3;
+    --food-fg: #7a4e00;
+    --drinks-bg: #e3eff6;
+    --drinks-fg: #0f4f73;
+    --hh-bg: #fde4e1;
+    --hh-fg: #96231b;
+    --header-bg: linear-gradient(180deg,#fff9ee 0%,#d9eaf3 100%);
+    --icon-shape: inset(14% 0 14% 0 round 2px);
+  }
+  html[data-look="1"] {   /* Cable Car */
+    --ink: #1d2a38;
+    --ink-muted: #536072;
+    --paper: #fbf8f3;
+    --card: #ffffff;
+    --accent: #ab1e2a;
+    --accent-soft: #fbe8e6;
+    --border: #e8e0d5;
+    --card-edge: #cdc2b3;
+    --today: #fff4d9;
+    --today-border: #f0b429;
+    --today-ink: #3d2a00;
+    --panel: #edf4f8;
+    --panel-edge: #c0d5e0;
+    --panel2: #fff6e6;
+    --panel2-edge: #efdcae;
+    --banner-bg: #14283b;
+    --banner-ink: #f6ecda;
+    --banner-edge: #14283b;
+    --header-ink: #1d2a38;
+    --header-muted: #3d4d5d;
+    --header-edge: #3d7fa6;
+    --hbtn-bg: #ab1e2a;
+    --hbtn-ink: #ffffff;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #9c1b26;
+    --hghost-edge: #ab1e2a;
+    --chip-on: #1d2a38;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(251,248,243,0.95);
+    --card-radius: 12px;
+    --food-bg: #fdeed3;
+    --food-fg: #7a4e00;
+    --drinks-bg: #e3eff6;
+    --drinks-fg: #0f4f73;
+    --hh-bg: #fde4e1;
+    --hh-fg: #96231b;
+    --header-bg: linear-gradient(180deg,#fff9ee 0%,#d9eaf3 100%);
+    --icon-shape: inset(14% 0 14% 0 round 2px);
+  }
+  html[data-look="2"] {   /* Windy Welly */
+    --ink: #10262b;
+    --ink-muted: #4b5f63;
+    --paper: #f2f8f8;
+    --card: #ffffff;
+    --accent: #0a6770;
+    --accent-soft: #dcf0f0;
+    --border: #d5e3e3;
+    --card-edge: #b3caca;
+    --today: #fff6c9;
+    --today-border: #ffd200;
+    --today-ink: #332800;
+    --panel: #e7f4f4;
+    --panel-edge: #b5d8d8;
+    --panel2: #fffbe0;
+    --panel2-edge: #eadb8c;
+    --banner-bg: #10262b;
+    --banner-ink: #ffdd33;
+    --banner-edge: #10262b;
+    --header-ink: #10262b;
+    --header-muted: #2b4448;
+    --header-edge: #0e7a83;
+    --hbtn-bg: #ffd200;
+    --hbtn-ink: #10262b;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #0a5b63;
+    --hghost-edge: #0a6770;
+    --chip-on: #10262b;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(242,248,248,0.95);
+    --card-radius: 14px;
+    --food-bg: #fff0c7;
+    --food-fg: #6b4a00;
+    --drinks-bg: #dcf0f0;
+    --drinks-fg: #0a545c;
+    --hh-bg: #fbe3ea;
+    --hh-fg: #8f2145;
+    --header-bg: linear-gradient(180deg,#e9f6f5 0%,#aadbd9 100%);
+    --icon-shape: polygon(0 12%, 100% 50%, 0 88%);
+  }
+  html[data-look="3"] {   /* Hillside Villas */
+    --ink: #22302a;
+    --ink-muted: #53635b;
+    --paper: #f7f6f0;
+    --card: #ffffff;
+    --accent: #2a6648;
+    --accent-soft: #e2efe6;
+    --border: #e0ddd0;
+    --card-edge: #c6c2b0;
+    --today: #fdf1d6;
+    --today-border: #e9ad24;
+    --today-ink: #3f2c00;
+    --panel: #edf3ec;
+    --panel-edge: #c2d5c3;
+    --panel2: #fbf3e6;
+    --panel2-edge: #e9d8ba;
+    --banner-bg: #23402f;
+    --banner-ink: #f3efe2;
+    --banner-edge: #23402f;
+    --header-ink: #22302a;
+    --header-muted: #3f5047;
+    --header-edge: #2f6a4a;
+    --hbtn-bg: #2a6648;
+    --hbtn-ink: #ffffff;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #2a6648;
+    --hghost-edge: #2a6648;
+    --chip-on: #22302a;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(247,246,240,0.95);
+    --card-radius: 10px;
+    --food-bg: #f8ead2;
+    --food-fg: #75470f;
+    --drinks-bg: #dfeef2;
+    --drinks-fg: #1c5568;
+    --hh-bg: #f9e2da;
+    --hh-fg: #8f3317;
+    --header-bg: linear-gradient(180deg,#fcfbf3 0%,#dfeadb 100%);
+    --icon-shape: polygon(50% 0, 100% 45%, 100% 100%, 0 100%, 0 45%);
+  }
+  html[data-look="4"] {   /* Cuba Street */
+    --ink: #1f1d2b;
+    --ink-muted: #585670;
+    --paper: #faf9f6;
+    --card: #ffffff;
+    --accent: #1b55b3;
+    --accent-soft: #e4edfb;
+    --border: #e2e0da;
+    --card-edge: #c4c1b8;
+    --today: #fff4c4;
+    --today-border: #f6c21c;
+    --today-ink: #3a2c00;
+    --panel: #eef3fc;
+    --panel-edge: #c3d3ef;
+    --panel2: #fff7dc;
+    --panel2-edge: #efdb95;
+    --banner-bg: #f6c21c;
+    --banner-ink: #2b2200;
+    --banner-edge: #dba900;
+    --header-ink: #1f1d2b;
+    --header-muted: #4a4860;
+    --header-edge: #1f1d2b;
+    --hbtn-bg: #c4222a;
+    --hbtn-ink: #ffffff;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #1b55b3;
+    --hghost-edge: #1b55b3;
+    --chip-on: #1f1d2b;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(250,249,246,0.95);
+    --card-radius: 12px;
+    --food-bg: #fff0c2;
+    --food-fg: #6e4b00;
+    --drinks-bg: #e4edfb;
+    --drinks-fg: #1b4a99;
+    --hh-bg: #fde3e3;
+    --hh-fg: #9c1c22;
+    --header-bg: none;
+    --icon-shape: polygon(0 8%, 100% 8%, 80% 100%, 20% 100%);
+  }
+  html { background:var(--paper); }
+
+  .wly-banner { background:var(--banner-bg); color:var(--banner-ink); border-bottom:1px solid var(--banner-edge); }
+
+  .wly-header { position:relative; overflow:hidden; background-image:var(--header-bg); border-color:var(--header-edge); color:var(--header-ink); }
+  .wly-header .wly-inner { position:relative; z-index:1; }
+  .wly-eyebrow { font-size:11px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--header-muted); margin-bottom:2px; }
+  .wly-sub { color:var(--header-muted); }
+  .wly-btn { cursor:pointer; white-space:nowrap; }
+  .wly-btn-primary { background:var(--hbtn-bg); color:var(--hbtn-ink); border-color:var(--hbtn-bg); }
+  .wly-btn-ghost   { background:var(--hghost-bg); color:var(--hghost-ink); border-color:var(--hghost-edge); }
+  .wly-btn:hover { filter:brightness(1.06); }
+  .wly-btn:focus-visible, .filter-chip:focus-visible, .region-chip:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  #contactEmail { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; }
+
+  #filterBar { background:var(--bar-bg); }
+  #scrollNav { background:var(--bar-bg); }
+  .filter-chip { background:var(--card); color:var(--ink); }
+  .region-chip { background:var(--card); color:var(--ink); }
+  .wn-badge { background:var(--accent); }
+
+  article.deal-card { border-radius:var(--card-radius); position:relative; }
+  .cat-food      { background:var(--food-bg);   color:var(--food-fg); }
+  .cat-drinks    { background:var(--drinks-bg); color:var(--drinks-fg); }
+  .cat-happyhour { background:var(--hh-bg);     color:var(--hh-fg); }
+  /* Category stripe down the left edge of each listing card. Drawn by the card's first badge in
+     that badge's own text colour, so it needs no :has(). The tint is mixed into the colour rather
+     than set with opacity, which would make the browser composite a layer per card. */
+  .deal-card .cat-badge:first-child::before { content:""; position:absolute; inset:-1px; border-radius:var(--card-radius); pointer-events:none;
+                                              border-left:4px solid color-mix(in srgb, currentColor 50%, transparent); }
+  /* Small themed marker beside each day heading */
+  .day-section h2::before { content:""; display:inline-block; width:.62em; height:.62em; margin-right:.5em;
+                            background:var(--accent); clip-path:var(--icon-shape); }
+  .day-section.today { border-left-width:4px; border-radius:var(--card-radius); }
+  /* Only the active look's motif shows */
+  .akl-m1, .akl-m2, .akl-m3, .akl-m4 { display:none; }
+  html[data-look="1"] .akl-m1, html:not([data-look]) .akl-m1 { display:block; }
+  /* look 1: Cable Car */
+  html[data-look="1"] .wly-strip, html:not([data-look]) .wly-strip { position:absolute; right:0; bottom:0; width:max(1600px,100%); height:80px; pointer-events:none; }
+  html[data-look="1"] .wly-header .wly-inner, html:not([data-look]) .wly-header .wly-inner { padding-bottom:4.1rem; }
+  @media (max-width:639px) {
+    html[data-look="1"] .wly-strip, html:not([data-look]) .wly-strip { transform:scale(.7); transform-origin:right bottom; }
+    html[data-look="1"] .wly-header .wly-inner, html:not([data-look]) .wly-header .wly-inner { padding-bottom:3rem; }
+  }
+
+  html[data-look="1"] .wly-header, html:not([data-look]) .wly-header { background-color:#7fb9d6; }
+  html[data-look="2"] .akl-m2 { display:block; }
+  /* look 2: Windy Welly */
+  html[data-look="2"] .wly-strip { position:absolute; right:0; bottom:0; width:max(1600px,100%); height:80px; pointer-events:none; }
+  html[data-look="2"] .wly-header .wly-inner { padding-bottom:4.1rem; }
+  @media (max-width:639px) {
+    html[data-look="2"] .wly-strip { transform:scale(.7); transform-origin:right bottom; }
+    html[data-look="2"] .wly-header .wly-inner { padding-bottom:3rem; }
+  }
+
+  html[data-look="2"] .wly-header { background-color:#0e7a83; }
+  html[data-look="2"] .wly-btn-primary { border-color:#10262b; }
+  html[data-look="3"] .akl-m3 { display:block; }
+  /* look 3: Hillside Villas */
+  html[data-look="3"] .wly-strip { position:absolute; right:0; bottom:0; width:max(1600px,100%); height:80px; pointer-events:none; }
+  html[data-look="3"] .wly-header .wly-inner { padding-bottom:4.1rem; }
+  @media (max-width:639px) {
+    html[data-look="3"] .wly-strip { transform:scale(.7); transform-origin:right bottom; }
+    html[data-look="3"] .wly-header .wly-inner { padding-bottom:3rem; }
+  }
+
+  html[data-look="3"] .wly-header { background-color:#86b58f; }
+  html[data-look="4"] .akl-m4 { display:block; }
+  /* look 4: Cuba Street */
+  html[data-look="4"] .wly-header { background-color:#fffdf6; }
+  html[data-look="4"] .wly-header.border-b { border-bottom-width:0; }
+  html[data-look="4"] .wly-header::after { content:""; position:absolute; left:0; right:0; bottom:0; height:5px;
+                       background:linear-gradient(90deg,#d7282f 0 33.4%,#f6c21c 33.4% 66.7%,#1f63c6 66.7%); }
+  html[data-look="4"] .wly-buckets { position:absolute; right:22px; bottom:4px; width:62px; height:64px; pointer-events:none; }
+  html[data-look="4"] .wly-header .wly-inner { padding-bottom:4.4rem; }
+  @media (min-width:640px) { html[data-look="4"] .wly-buckets { width:70px; height:72px; right:max(16px, calc(50% - 27rem)); }
+                             html[data-look="4"] .wly-header .wly-inner { padding-bottom:3rem; } }
+  @media (min-width:1180px) { html[data-look="4"] .wly-buckets { width:108px; height:112px; right:auto; left:calc(50% + 29.5rem); } }
+</style>
 </head>
 <body>
 
 <!-- Info banner -->
-<div class="text-xs text-center py-1.5 px-4" style="background:#e6f1f8;border-bottom:1px solid #bcddf0;color:#0f3d5c;">
+<div class="wly-banner text-xs text-center py-1.5 px-4">
   874 deals across 235 venues &middot; Central Wellington, the eastern bays, Petone &amp; the Hutt Valley, Tawa, Porirua &amp; the Kāpiti Coast &middot; Updated December 2026
 </div>
 
 <!-- Header -->
-<header class="border-b" style="border-color:var(--border);background:var(--card);">
-  <div class="max-w-4xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
+<header class="wly-header border-b">
+  <svg class="wly-strip akl-m1" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><path d="M820 80 C930 62 1010 44 1090 48 C1170 52 1240 66 1320 80 Z" fill="#b9d3c4"/><path d="M0 70 q25 -4 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 V80 H0 Z" fill="#7fb9d6"/><path d="M1150 80 L1600 10 V80 Z" fill="#4f8a63"/><path d="M1150 79 L1600 9" stroke="#d9cdb8" stroke-width="5" stroke-dasharray="2 8"/><path d="M1150 79 L1600 9" stroke="#3a2f2a" stroke-width="2"/><g transform="translate(1405 40.3) skewY(-8.84)"><path d="M-27 -3 h13 v3 h-13 z M14 -3 h13 v3 h-13 z" fill="#26303a"/><rect x="-34" y="-25" width="68" height="22" rx="4" fill="#d3232f"/><rect x="-34" y="-9" width="68" height="6" fill="#a31622"/><rect x="-36" y="-28" width="72" height="4" rx="2" fill="#8a1019"/><g fill="#fff6e3"><rect x="-29" y="-21" width="9" height="9" rx="1.5"/><rect x="-17" y="-21" width="9" height="9" rx="1.5"/><rect x="-5" y="-21" width="9" height="9" rx="1.5"/><rect x="7" y="-21" width="9" height="9" rx="1.5"/><rect x="19" y="-21" width="9" height="9" rx="1.5"/></g></g></svg>
+  <svg class="wly-strip akl-m2" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><path d="M0 64 q14 -7 28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 t28 0 V80 H0 Z" fill="#6fc0c2"/><g fill="none" stroke-linecap="round" stroke-width="3"><path d="M1300 22 h150 a9 9 0 1 0 -9 -9 M1390 46 h150 a11 11 0 1 1 -11 11 M1170 56 h80 a5 5 0 1 0 -5 -5 M1480 12 h70 a6 6 0 1 0 -6 -6 M700 44 h120 a8 8 0 1 0 -8 -8 M930 30 h90 a6 6 0 1 1 -6 6" stroke="#ffffff"/><path d="M1330 34 h190 a8 8 0 1 0 -8 -8 M1270 52 h70 a5 5 0 1 1 -5 5 M820 54 h70 a5 5 0 1 0 -5 -5" stroke="#0e7a83" opacity=".55"/></g><path d="M0 72 q18 -5 36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 V80 H0 Z" fill="#0e7a83"/></svg>
+  <svg class="wly-strip akl-m3" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><path d="M960 80 C1100 78 1220 62 1300 42 C1360 27 1430 10 1500 12 C1550 14 1580 22 1600 28 V80 Z" fill="#2f6a4a"/><path d="M1010 80 L1040 79.4 L1070 77.8 L1100 75.2 L1130 71.9 L1160 68.0 L1190 63.6 L1220 59.0 L1250 54.2 L1280 49.5 L1310 44.9 L1340 40.7 L1370 36.9 L1400 33.9 L1430 31.6 L1460 30.3 L1490 30.0 L1520 30.0 L1550 30.0 L1580 30.0 L1600 30.0 V80 Z" fill="#5c9670"/><path d="M1238 56.5 v-9 h14 v9 z" fill="#fbf3e4"/><path d="M1236.5 47.5 l8.5 -5.9 l8.5 5.9 z" fill="#b5412f"/><rect x="1243" y="50.5" width="4" height="4" fill="#2f4a5a"/><path d="M1290 48.3 v-9 h14 v9 z" fill="#f2c14e"/><path d="M1288.5 39.3 l8.5 -5.9 l8.5 5.9 z" fill="#4a5a6a"/><rect x="1295" y="42.3" width="4" height="4" fill="#2f4a5a"/><path d="M1318 44.2 v-9 h14 v9 z" fill="#8ec1d6"/><path d="M1316.5 35.2 l8.5 -5.9 l8.5 5.9 z" fill="#7a4a3a"/><rect x="1323" y="38.2" width="4" height="4" fill="#2f4a5a"/><path d="M1372 37.4 v-9 h14 v9 z" fill="#e8836b"/><path d="M1370.5 28.4 l8.5 -5.9 l8.5 5.9 z" fill="#b5412f"/><rect x="1377" y="31.4" width="4" height="4" fill="#2f4a5a"/><path d="M1424 33.0 v-9 h14 v9 z" fill="#ffffff"/><path d="M1422.5 24.0 l8.5 -5.9 l8.5 5.9 z" fill="#4a5a6a"/><rect x="1429" y="27.0" width="4" height="4" fill="#2f4a5a"/><path d="M1452 31.8 v-9 h14 v9 z" fill="#c9dfb4"/><path d="M1450.5 22.8 l8.5 -5.9 l8.5 5.9 z" fill="#7a4a3a"/><rect x="1457" y="25.8" width="4" height="4" fill="#2f4a5a"/><path d="M1512 31.5 v-9 h14 v9 z" fill="#fbf3e4"/><path d="M1510.5 22.5 l8.5 -5.9 l8.5 5.9 z" fill="#b5412f"/><rect x="1517" y="25.5" width="4" height="4" fill="#2f4a5a"/><path d="M1566 31.5 v-9 h14 v9 z" fill="#f2c14e"/><path d="M1564.5 22.5 l8.5 -5.9 l8.5 5.9 z" fill="#4a5a6a"/><rect x="1571" y="25.5" width="4" height="4" fill="#2f4a5a"/><path d="M1080 80 L1110 79.6 L1140 78.3 L1170 76.5 L1200 74.1 L1230 71.3 L1260 68.2 L1290 65.0 L1320 61.8 L1350 58.7 L1380 55.9 L1410 53.5 L1440 51.7 L1470 50.4 L1500 50.0 L1530 50.0 L1560 50.0 L1590 50.0 L1600 50.0 V80 Z" fill="#86b58f"/><path d="M1196 75.0 v-12 h20 v12 z" fill="#e8836b"/><path d="M1194.5 63.0 l11.5 -8.4 l11.5 8.4 z" fill="#b5412f"/><rect x="1204" y="66.0" width="4" height="4" fill="#2f4a5a"/><path d="M1262 68.4 v-12 h20 v12 z" fill="#ffffff"/><path d="M1260.5 56.4 l11.5 -8.4 l11.5 8.4 z" fill="#4a5a6a"/><rect x="1270" y="59.4" width="4" height="4" fill="#2f4a5a"/><path d="M1330 61.2 v-12 h20 v12 z" fill="#c9dfb4"/><path d="M1328.5 49.2 l11.5 -8.4 l11.5 8.4 z" fill="#7a4a3a"/><rect x="1338" y="52.2" width="4" height="4" fill="#2f4a5a"/><path d="M1358 58.5 v-12 h20 v12 z" fill="#fbf3e4"/><path d="M1356.5 46.5 l11.5 -8.4 l11.5 8.4 z" fill="#b5412f"/><rect x="1366" y="49.5" width="4" height="4" fill="#2f4a5a"/><path d="M1436 52.9 v-12 h20 v12 z" fill="#f2c14e"/><path d="M1434.5 40.9 l11.5 -8.4 l11.5 8.4 z" fill="#4a5a6a"/><rect x="1444" y="43.9" width="4" height="4" fill="#2f4a5a"/><path d="M1494 51.5 v-12 h20 v12 z" fill="#8ec1d6"/><path d="M1492.5 39.5 l11.5 -8.4 l11.5 8.4 z" fill="#7a4a3a"/><rect x="1502" y="42.5" width="4" height="4" fill="#2f4a5a"/><path d="M1548 51.5 v-12 h20 v12 z" fill="#e8836b"/><path d="M1546.5 39.5 l11.5 -8.4 l11.5 8.4 z" fill="#b5412f"/><rect x="1556" y="42.5" width="4" height="4" fill="#2f4a5a"/></svg>
+  <svg class="wly-buckets akl-m4" viewBox="0 0 120 124" aria-hidden="true" focusable="false"><ellipse cx="60" cy="117" rx="46" ry="6" fill="#8fd0f0"/><path d="M60 6 V116 M60 22 H40 M60 40 H82 M60 60 H38 M60 78 H82 M60 96 H40" stroke="#1f1d2b" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M30 30 q-4 12 4 22 M90 48 q5 12 -4 22 M28 68 q-4 12 6 20 M90 86 q4 8 -6 16" stroke="#4aa8dd" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 5" fill="none"/><g transform="translate(38 22) rotate(-28)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#f6c21c"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(84 40) rotate(24)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#d7282f"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(36 60) rotate(-34)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#1f63c6"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(84 78) rotate(30)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#f6c21c"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(38 96) rotate(-22)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#d7282f"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><circle cx="60" cy="6" r="4" fill="#1f63c6"/></svg>
+  <div class="wly-inner max-w-4xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
     <div>
       <h1 class="text-2xl font-semibold tracking-tight">Welly Deals, by Day</h1>
-      <p class="text-sm mt-0.5" style="color:var(--ink-muted);">Central Wellington's recurring specials and events, all in one place.</p>
-      <p class="text-xs mt-1" style="color:var(--ink-muted);"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> &middot; updated weekly</p>
+      <p class="text-sm mt-0.5 wly-sub">Central Wellington's recurring specials and events, all in one place.</p>
+      <p class="text-xs mt-1 wly-sub"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> &middot; updated weekly</p>
     </div>
     <!-- These four buttons used to sit in a shrink-0 block that could not wrap, so on a phone the
          header forced the whole page ~120px wider than the screen. The page was then horizontally
          scrollable, which made the centred content look shoved left with a dead gap on the right.
          Wrapping instead of overflowing is the fix; nothing else on the page overflows. -->
     <div class="pt-1 flex flex-wrap justify-end items-start gap-2">
-      <button id="mapViewBtn" class="text-xs font-medium px-3 py-1 rounded-full border" style="color:#fff;border-color:var(--accent);background:var(--accent);cursor:pointer;">&#128506; Map</button>
+      <button id="mapViewBtn" class="text-xs font-medium px-3 py-1 rounded-full border wly-btn wly-btn-primary">&#128506; Map</button>
       <button id="woapViewBtn" class="text-xs font-medium px-3 py-1 rounded-full border" style="color:#fff;border-color:#dc2626;background:#dc2626;cursor:pointer;">&#127828; WOAP Burgers</button>
-      <button id="submitDealBtn" class="text-xs font-medium px-3 py-1 rounded-full border" style="color:var(--accent);border-color:var(--accent);background:var(--card);cursor:pointer;">＋ Submit a deal</button>
-      <button id="contactBtn" class="text-xs underline self-center" style="color:var(--accent);background:none;border:none;cursor:pointer;">Contact</button>
+      <button id="submitDealBtn" class="text-xs font-medium px-3 py-1 rounded-full border wly-btn wly-btn-ghost">＋ Submit a deal</button>
+      <button id="contactBtn" class="text-xs font-medium px-3 py-1 rounded-full border wly-btn wly-btn-ghost">Contact</button>
       <div id="contactEmail" style="display:none;" class="text-xs mt-1" style="color:var(--ink-muted);">
         <a href="mailto:local.deals.by.day@gmail.com" style="color:var(--accent);">local.deals.by.day@gmail.com</a>
       </div>
@@ -899,7 +1186,7 @@
 <div id="whatsNewBar" class="max-w-4xl mx-auto px-4 pt-4">
   <button id="whatsNewToggle" type="button" aria-expanded="false"
           class="w-full flex items-center justify-between gap-3 rounded-lg border px-4 py-2.5"
-          style="border-color:#bcddf0;background:#eef6fb;color:var(--ink);cursor:pointer;">
+          style="border-color:var(--panel-edge);background:var(--panel);color:var(--ink);cursor:pointer;">
     <span class="flex items-center gap-2 text-sm font-semibold">
       <span aria-hidden="true">&#128226;</span> What's new
       <span id="whatsNewBadge" class="wn-badge" style="display:none;">NEW</span>
@@ -923,7 +1210,7 @@
 </div>
 
 <!-- Sticky filter bar -->
-<div class="sticky top-0 z-20 border-b backdrop-blur" id="filterBar" style="border-color:var(--border);background:rgba(246,249,251,0.95);">
+<div class="sticky top-0 z-20 border-b backdrop-blur" id="filterBar" style="border-color:var(--border);">
   <div class="max-w-4xl mx-auto px-4 py-3 space-y-2">
 
     <!-- Search bar -->
@@ -936,7 +1223,7 @@
     </div>
 
     <!-- Suburb selector — primary entry point (prominent, always visible) -->
-    <div class="rounded-lg border px-3 py-2.5" style="border-color:#bcddf0;background:#eef6fb;">
+    <div class="rounded-lg border px-3 py-2.5" style="border-color:var(--panel-edge);background:var(--panel);">
       <div class="flex items-center justify-between gap-2 mb-2">
         <span class="text-sm font-bold flex items-center gap-1.5" style="color:var(--ink);">
           <span>&#128205;</span> Select your suburb/s
@@ -967,7 +1254,7 @@
          events on a day without scrolling past every food deal. Deliberately sits ABOVE
          "More filters" so it is one tap away on mobile, rather than buried in the Category row
          (which only ever filtered deals, never events). -->
-    <div class="rounded-lg border px-3 py-2.5" style="border-color:#f0cdb4;background:#fdf3ec;">
+    <div class="rounded-lg border px-3 py-2.5" style="border-color:var(--panel2-edge);background:var(--panel2);">
       <div class="flex items-center gap-2 flex-wrap">
         <span class="text-sm font-bold flex items-center gap-1.5 shrink-0" style="color:var(--ink);">
           <span>&#128065;</span> Show
@@ -1741,7 +2028,7 @@ function render() {
         <div class="flex items-baseline gap-3 px-4 pt-4 pb-2">
           <h2 class="text-lg font-semibold">${day}</h2>
           ${isToday ? `<span class="text-xs font-semibold uppercase tracking-wider px-2 py-0.5 rounded"
-                            style="background:var(--today-border);color:#6b4e00;">Today</span>` : ""}
+                            style="background:var(--today-border);color:var(--today-ink);">Today</span>` : ""}
           <span class="text-xs ml-auto" style="color:var(--ink-muted);">
             ${totalItems} ${viewMode === "events" ? "event" : "deal"}${totalItems === 1 ? "" : "s"}
           </span>
