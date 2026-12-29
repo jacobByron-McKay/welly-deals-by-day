@@ -1071,7 +1071,7 @@
   html[data-look="1"] .wly-header .wly-inner, html:not([data-look]) .wly-header .wly-inner { padding-bottom:4.1rem; }
   @media (max-width:639px) {
     html[data-look="1"] .wly-strip, html:not([data-look]) .wly-strip { transform:scale(.7); transform-origin:right bottom; }
-    html[data-look="1"] .wly-header .wly-inner, html:not([data-look]) .wly-header .wly-inner { padding-bottom:3rem; }
+    html[data-look="1"] .wly-header .wly-inner, html:not([data-look]) .wly-header .wly-inner { padding-bottom:2.5rem; }
   }
 
   html[data-look="1"] .wly-header, html:not([data-look]) .wly-header { background-color:#7fb9d6; }
@@ -1092,7 +1092,7 @@
   html[data-look="3"] .wly-header .wly-inner { padding-bottom:4.1rem; }
   @media (max-width:639px) {
     html[data-look="3"] .wly-strip { transform:scale(.7); transform-origin:right bottom; }
-    html[data-look="3"] .wly-header .wly-inner { padding-bottom:3rem; }
+    html[data-look="3"] .wly-header .wly-inner { padding-bottom:2.5rem; }
   }
 
   html[data-look="3"] .wly-header { background-color:#86b58f; }
@@ -1103,9 +1103,9 @@
   html[data-look="4"] .wly-header::after { content:""; position:absolute; left:0; right:0; bottom:0; height:5px;
                        background:linear-gradient(90deg,#d7282f 0 33.4%,#f6c21c 33.4% 66.7%,#1f63c6 66.7%); }
   html[data-look="4"] .wly-buckets { position:absolute; right:22px; bottom:4px; width:62px; height:64px; pointer-events:none; }
-  html[data-look="4"] .wly-header .wly-inner { padding-bottom:4.4rem; }
+  html[data-look="4"] .wly-header .wly-inner { padding-bottom:3.75rem; }
   @media (min-width:640px) { html[data-look="4"] .wly-buckets { width:70px; height:72px; right:max(16px, calc(50% - 27rem)); }
-                             html[data-look="4"] .wly-header .wly-inner { padding-bottom:3rem; } }
+                             html[data-look="4"] .wly-header .wly-inner { padding-bottom:2rem; } }
   @media (min-width:1180px) { html[data-look="4"] .wly-buckets { width:108px; height:112px; right:auto; left:calc(50% + 29.5rem); } }
 </style>
 </head>
@@ -1113,7 +1113,7 @@
 
 <!-- Info banner -->
 <div class="wly-banner text-xs text-center py-1.5 px-4">
-  874 deals across 235 venues &middot; Central Wellington, the eastern bays, Petone &amp; the Hutt Valley, Tawa, Porirua &amp; the Kāpiti Coast &middot; Updated December 2026
+  876 deals across 235 venues &middot; Central Wellington, the eastern bays, Petone &amp; the Hutt Valley, Tawa, Porirua &amp; the Kāpiti Coast &middot; Updated December 2026
 </div>
 
 <!-- Header -->
@@ -1124,6 +1124,7 @@
   <svg class="wly-buckets akl-m4" viewBox="0 0 120 124" aria-hidden="true" focusable="false"><ellipse cx="60" cy="117" rx="46" ry="6" fill="#8fd0f0"/><path d="M60 6 V116 M60 22 H40 M60 40 H82 M60 60 H38 M60 78 H82 M60 96 H40" stroke="#1f1d2b" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M30 30 q-4 12 4 22 M90 48 q5 12 -4 22 M28 68 q-4 12 6 20 M90 86 q4 8 -6 16" stroke="#4aa8dd" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1 5" fill="none"/><g transform="translate(38 22) rotate(-28)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#f6c21c"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(84 40) rotate(24)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#d7282f"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(36 60) rotate(-34)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#1f63c6"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(84 78) rotate(30)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#f6c21c"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(38 96) rotate(-22)"><path d="M-11 -9 h22 l-4 18 h-14 z" fill="#d7282f"/><path d="M-11 -9 h22" stroke="#1f1d2b" stroke-width="2" stroke-linecap="round"/></g><circle cx="60" cy="6" r="4" fill="#1f63c6"/></svg>
   <div class="wly-inner max-w-4xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
     <div>
+      <p class="wly-eyebrow">Kia ora, Pōneke</p>
       <h1 class="text-2xl font-semibold tracking-tight">Welly Deals, by Day</h1>
       <p class="text-sm mt-0.5 wly-sub">Central Wellington's recurring specials and events, all in one place.</p>
       <p class="text-xs mt-1 wly-sub"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> &middot; updated weekly</p>

@@ -10,7 +10,7 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 As at 2026-12-29:
 
-- **839 deals** across **230 venues**
+- **841 deals** across **230 venues**
 - **1088 venues** tracked in total
 - **342 dated events** in the community calendar
 
@@ -62,21 +62,21 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 ### Deals by day of the week
 
-- **Monday**: 81 deals
+- **Monday**: 82 deals
 - **Tuesday**: 144 deals
 - **Wednesday**: 142 deals
 - **Thursday**: 136 deals
-- **Friday**: 119 deals
+- **Friday**: 120 deals
 - **Saturday**: 77 deals
 - **Sunday**: 78 deals
 - **Every day** (runs all week): 62 deals
 
 ### Deals by category
 
-- **Food deals**: 528
+- **Food deals**: 529
 - **Entertainment, live music and gigs**: 94
 - **Drink deals**: 94
-- **Happy hours**: 80
+- **Happy hours**: 81
 - **General discounts**: 40
 - **Quiz nights and activities**: 3
 
@@ -86,7 +86,7 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 - **CBD (Cuba Street Area)**: 97 deals
 - **Te Aro (South of Ghuznee St)**: 69 deals
 - **CBD (Lambton Quay)**: 58 deals
-- **Waterfront**: 50 deals
+- **Waterfront**: 52 deals
 - **Petone**: 45 deals
 - **Johnsonville**: 38 deals
 - **Newtown**: 36 deals
@@ -140,14 +140,14 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 142 deals.
+- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 143 deals.
 - [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 205 deals.
 - [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 202 deals.
 - [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 196 deals.
-- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 179 deals.
+- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 180 deals.
 - [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 139 deals.
 - [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 139 deals.
-- [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 80 deals.
+- [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 81 deals.
 - [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 46 deals.
 - [All days and categories](https://welly-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://welly-deals-by-day.co.nz/sitemap-hubs.xml)
@@ -250,6 +250,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [El Barrio Latino Bar, CBD (Cuba Street Area) - 3 deals](https://welly-deals-by-day.co.nz/venue/el-barrio-latino-bar.html)
 - [Heyday Brewery & Bar, Te Aro (South of Ghuznee St) - 3 deals](https://welly-deals-by-day.co.nz/venue/heyday-brewery-and-bar.html)
 - [Hyderabadi House Kilbirnie, Kilbirnie - 3 deals](https://welly-deals-by-day.co.nz/venue/hyderabadi-house-kilbirnie.html)
+- [Kanteen, Waterfront - 3 deals](https://welly-deals-by-day.co.nz/venue/kanteen.html)
 - [Karori Taphouse, Karori - 3 deals](https://welly-deals-by-day.co.nz/venue/karori-taphouse.html)
 - [KFC Kilbirnie, Kilbirnie - 3 deals](https://welly-deals-by-day.co.nz/venue/kfc-kilbirnie.html)
 - [Metro Sports Bar Porirua, Porirua CBD - 3 deals](https://welly-deals-by-day.co.nz/venue/metro-sports-bar-porirua.html)
@@ -331,7 +332,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Juniper Gin Bar & Restaurant, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/juniper-gin-bar-and-restaurant.html)
 - [Kaimak Johnsonville, Johnsonville - 1 deal](https://welly-deals-by-day.co.nz/venue/kaimak-johnsonville.html)
 - [Kajiken Wellington, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/kajiken-wellington.html)
-- [Kanteen, Waterfront - 1 deal](https://welly-deals-by-day.co.nz/venue/kanteen.html)
 - [Kopi Kadai, Kilbirnie - 1 deal](https://welly-deals-by-day.co.nz/venue/kopi-kadai.html)
 - [Little Sprig Seatoun, Seatoun - 1 deal](https://welly-deals-by-day.co.nz/venue/little-sprig-seatoun.html)
 - [Marsden Village Cafe, Karori - 1 deal](https://welly-deals-by-day.co.nz/venue/marsden-village-cafe.html)
@@ -383,6 +383,14 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Waikanae Chartered Club, Waikanae - 1 deal](https://welly-deals-by-day.co.nz/venue/waikanae-chartered-club.html)
 - [Waitoa Social Club, Hataitai - 1 deal](https://welly-deals-by-day.co.nz/venue/waitoa-social-club.html)
 - [York Bistro, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/york-bistro.html)
+- [Bethel Woods, CBD (Lambton Quay)](https://welly-deals-by-day.co.nz/venue/bethel-woods.html)
+- [Caffe L'affare, Courtenay Place Area](https://welly-deals-by-day.co.nz/venue/caffe-l-affare.html)
+- [Dillingers Brasserie & Bar, CBD (Lambton Quay)](https://welly-deals-by-day.co.nz/venue/dillingers-brasserie-and-bar.html)
+- [Duke of Wellington, Waterfront](https://welly-deals-by-day.co.nz/venue/duke-of-wellington.html)
+- [Leroy's Dive Bar, CBD (Lambton Quay)](https://welly-deals-by-day.co.nz/venue/leroy-s-dive-bar.html)
+- [QT Wellington (Gallery Lounge), Waterfront](https://welly-deals-by-day.co.nz/venue/qt-wellington-gallery-lounge.html)
+- [Tartines Cafe, Eastbourne](https://welly-deals-by-day.co.nz/venue/tartines-cafe.html)
+- [The Green Man Pub, Courtenay Place Area](https://welly-deals-by-day.co.nz/venue/the-green-man-pub.html)
 
 ## Burger Wellington 2026
 Every burger in the Burger Wellington competition (part of Visa Wellington On a Plate, 3-23 August 2026), ranked by public rating rather than critic pick. 244 burgers, 244 venues, 49 suburbs. Largest: Te Aro (76), Wellington CBD (56), Petone (10), Porirua Central (10), Hutt Central (6), Paraparaumu Beach (6). Median price $27 (range $8.88-$45).
