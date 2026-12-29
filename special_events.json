@@ -4286,7 +4286,8 @@
   "days": [
    "Tuesday"
   ],
-  "recurrence": "weekly"
+  "recurrence": "weekly",
+  "runs_from": "2027-01-04"
  },
  {
   "venue": "Double Vision Brewing - DUB HUB Island Bay",
@@ -4314,7 +4315,7 @@
   "address": "29 Waterloo Quay, Pipitea, Wellington",
   "date": null,
   "title": "Quiz Night",
-  "desc": "Weekly pub quiz, Wednesdays from 18:00. Listed on Find a Quiz, so check the venue for any Christmas break.",
+  "desc": "Quiz night every second Wednesday from 6pm. Next dates: 27 January, 10 and 24 February, 10 and 24 March. Bookings recommended.",
   "start": "18:00",
   "end": null,
   "category": "entertainment",
@@ -4326,7 +4327,8 @@
   "days": [
    "Wednesday"
   ],
-  "recurrence": "weekly"
+  "recurrence": "weekly",
+  "runs_from": "2027-01-27"
  },
  {
   "venue": "Hotel Bristol",
@@ -4414,7 +4416,7 @@
   "address": "2 Plimmer Steps, Wellington CBD",
   "date": null,
   "title": "Quiz Night",
-  "desc": "Weekly pub quiz, Wednesdays from 18:30. Listed on Find a Quiz, so check the venue for any Christmas break.",
+  "desc": "Free pub quiz every Wednesday from 6:30pm, with prizes. Back from Wednesday 6 January.",
   "start": "18:30",
   "end": null,
   "category": "entertainment",
@@ -4426,7 +4428,8 @@
   "days": [
    "Wednesday"
   ],
-  "recurrence": "weekly"
+  "recurrence": "weekly",
+  "runs_from": "2027-01-06"
  },
  {
   "venue": "Parrotdog Brewery & Bar",
@@ -6064,5 +6067,77 @@
   "confidence": "medium",
   "verified_date": "2026-12-29",
   "annual": false
+ },
+ {
+  "venue": "Hippo Bar & Restaurant",
+  "suburb": "Waterfront",
+  "address": "90 Cable St, Te Aro, Wellington",
+  "date": "2027-01-30",
+  "title": "The French Connection: Summer Lunch Series",
+  "desc": "Three-course lunch and a welcome drink for $89 per person, with a different New Zealand vineyard on the wine list each time. Wine matches are $45 extra.",
+  "start": "12:30",
+  "end": "15:30",
+  "category": "food",
+  "annual": false,
+  "source_url": "https://www.hippowellington.co.nz/whats-on/the-french-connection/",
+  "source_quote": "12.30pm-3.30pm | $89 per person. 30 January, 27 February, 20 March",
+  "verified_date": "2026-12-29",
+  "confidence": "high"
+ },
+ {
+  "venue": "Hippo Bar & Restaurant",
+  "suburb": "Waterfront",
+  "address": "90 Cable St, Te Aro, Wellington",
+  "date": "2027-02-27",
+  "title": "The French Connection: Summer Lunch Series",
+  "desc": "Three-course lunch and a welcome drink for $89 per person, with a different New Zealand vineyard on the wine list each time. Wine matches are $45 extra.",
+  "start": "12:30",
+  "end": "15:30",
+  "category": "food",
+  "annual": false,
+  "source_url": "https://www.hippowellington.co.nz/whats-on/the-french-connection/",
+  "source_quote": "12.30pm-3.30pm | $89 per person. 30 January, 27 February, 20 March",
+  "verified_date": "2026-12-29",
+  "confidence": "high"
+ },
+ {
+  "venue": "Hippo Bar & Restaurant",
+  "suburb": "Waterfront",
+  "address": "90 Cable St, Te Aro, Wellington",
+  "date": "2027-03-20",
+  "title": "The French Connection: Summer Lunch Series",
+  "desc": "Three-course lunch and a welcome drink for $89 per person, with a different New Zealand vineyard on the wine list each time. Wine matches are $45 extra.",
+  "start": "12:30",
+  "end": "15:30",
+  "category": "food",
+  "annual": false,
+  "source_url": "https://www.hippowellington.co.nz/whats-on/the-french-connection/",
+  "source_quote": "12.30pm-3.30pm | $89 per person. 30 January, 27 February, 20 March",
+  "verified_date": "2026-12-29",
+  "confidence": "high"
+ },
+ {
+  "venue": "Master Kong",
+  "suburb": "CBD (Lambton Quay)",
+  "address": "33 Customhouse Quay, Wellington Central, Wellington",
+  "date": null,
+  "title": "Bottomless Dumplings",
+  "desc": "90 minutes of bottomless dumplings for $45 per person, on the third Thursday of the month from January. Add drinks for $20. You need to book.",
+  "start": "18:30",
+  "end": "20:00",
+  "category": "food",
+  "annual": false,
+  "source_url": "https://stargroup.nz/events/mkw-bottomless-dumplings",
+  "source_quote": "Bottomless Dumplings From $45pp | Third Thursday of the Month 6:30pm - 8pm",
+  "verified_date": "2026-12-29",
+  "confidence": "medium",
+  "days": [
+   "Thursday"
+  ],
+  "recurrence": "monthly",
+  "nth": [
+   3
+  ],
+  "runs_from": "2027-01-01"
  }
 ]

@@ -10,9 +10,9 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 As at 2026-12-29:
 
-- **879 deals** across **239 venues**
+- **839 deals** across **230 venues**
 - **1088 venues** tracked in total
-- **338 dated events** in the community calendar
+- **342 dated events** in the community calendar
 
 ### New Year's Eve 2026 and New Year's Day 2027
 
@@ -62,57 +62,57 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 ### Deals by day of the week
 
-- **Monday**: 85 deals
-- **Tuesday**: 154 deals
-- **Wednesday**: 147 deals
-- **Thursday**: 141 deals
-- **Friday**: 128 deals
-- **Saturday**: 80 deals
-- **Sunday**: 80 deals
-- **Every day** (runs all week): 64 deals
+- **Monday**: 81 deals
+- **Tuesday**: 144 deals
+- **Wednesday**: 142 deals
+- **Thursday**: 136 deals
+- **Friday**: 119 deals
+- **Saturday**: 77 deals
+- **Sunday**: 78 deals
+- **Every day** (runs all week): 62 deals
 
 ### Deals by category
 
-- **Food deals**: 563
-- **Entertainment, live music and gigs**: 96
-- **Drink deals**: 96
+- **Food deals**: 528
+- **Entertainment, live music and gigs**: 94
+- **Drink deals**: 94
 - **Happy hours**: 80
-- **General discounts**: 41
+- **General discounts**: 40
 - **Quiz nights and activities**: 3
 
 ### Deals by suburb
 
-- **Courtenay Place Area**: 110 deals
-- **CBD (Cuba Street Area)**: 102 deals
-- **CBD (Lambton Quay)**: 86 deals
+- **Courtenay Place Area**: 109 deals
+- **CBD (Cuba Street Area)**: 97 deals
 - **Te Aro (South of Ghuznee St)**: 69 deals
-- **Waterfront**: 49 deals
-- **Petone**: 40 deals
+- **CBD (Lambton Quay)**: 58 deals
+- **Waterfront**: 50 deals
+- **Petone**: 45 deals
 - **Johnsonville**: 38 deals
 - **Newtown**: 36 deals
 - **Thorndon**: 33 deals
 - **Upper Hutt**: 33 deals
 - **Hataitai**: 19 deals
-- **Lower Hutt**: 17 deals
+- **Kilbirnie**: 18 deals
 - **Island Bay**: 17 deals
-- **Kilbirnie**: 16 deals
 - **Paremata**: 16 deals
 - **Mt Victoria**: 15 deals
-- **Tawa**: 15 deals
+- **Lower Hutt**: 14 deals
 - **Porirua CBD**: 14 deals
 - **Seatoun**: 13 deals
 - **Masterton**: 13 deals
 - **Brooklyn**: 12 deals
 - **Karori**: 10 deals
 - **Lyall Bay**: 10 deals
-- **Eastbourne**: 10 deals
 - **Miramar**: 8 deals
+- **Tawa**: 8 deals
+- **Eastbourne**: 8 deals
 - **Northland**: 7 deals
 - **Paraparaumu**: 7 deals
-- **Martinborough**: 7 deals
 - **Carterton**: 7 deals
-- **Pauatahanui**: 6 deals
+- **Martinborough**: 6 deals
 - **Paraparaumu Beach**: 5 deals
+- **Pauatahanui**: 5 deals
 - **Plimmerton**: 5 deals
 - **Kelburn**: 4 deals
 - **Stokes Valley**: 4 deals
@@ -140,15 +140,15 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 148 deals.
-- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 217 deals.
-- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 209 deals.
-- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 203 deals.
-- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 190 deals.
-- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 144 deals.
-- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 143 deals.
+- [What's on in Wellington on a Monday](https://welly-deals-by-day.co.nz/monday-deals/): 142 deals.
+- [What's on in Wellington on a Tuesday](https://welly-deals-by-day.co.nz/tuesday-deals/): 205 deals.
+- [What's on in Wellington on a Wednesday](https://welly-deals-by-day.co.nz/wednesday-deals/): 202 deals.
+- [What's on in Wellington on a Thursday](https://welly-deals-by-day.co.nz/thursday-deals/): 196 deals.
+- [What's on in Wellington on a Friday](https://welly-deals-by-day.co.nz/friday-deals/): 179 deals.
+- [What's on in Wellington on a Saturday](https://welly-deals-by-day.co.nz/saturday-deals/): 139 deals.
+- [What's on in Wellington on a Sunday](https://welly-deals-by-day.co.nz/sunday-deals/): 139 deals.
 - [Happy hours in Wellington](https://welly-deals-by-day.co.nz/happy-hours/): 80 deals.
-- [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 51 deals.
+- [Quiz nights in Wellington](https://welly-deals-by-day.co.nz/quiz-nights/): 46 deals.
 - [All days and categories](https://welly-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://welly-deals-by-day.co.nz/sitemap-hubs.xml)
 
@@ -157,7 +157,7 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 Each venue with deals has its own static HTML page listing that venue's deals with days, times, prices and the source they were verified from, plus its address, phone, Google rating and links. These pages are plain server-rendered HTML and carry schema.org structured data, so they are readable without JavaScript.
 
 - [The Tote, Upper Hutt - 22 deals](https://welly-deals-by-day.co.nz/venue/the-tote.html)
-- [The Arborist Rooftop Bar, CBD (Lambton Quay) - 16 deals](https://welly-deals-by-day.co.nz/venue/the-arborist-rooftop-bar.html)
+- [Lulu Bar & Restaurant, Courtenay Place Area - 15 deals](https://welly-deals-by-day.co.nz/venue/lulu-bar-and-restaurant.html)
 - [Sweet Mother's Kitchen, Courtenay Place Area - 15 deals](https://welly-deals-by-day.co.nz/venue/sweet-mother-s-kitchen.html)
 - [Dirty Little Secret, Courtenay Place Area - 14 deals](https://welly-deals-by-day.co.nz/venue/dirty-little-secret.html)
 - [The Realm Hataitai, Hataitai - 14 deals](https://welly-deals-by-day.co.nz/venue/the-realm-hataitai.html)
@@ -171,27 +171,25 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [1841 Bar and Restaurant, Johnsonville - 10 deals](https://welly-deals-by-day.co.nz/venue/1841-bar-and-restaurant.html)
 - [1852 Pub & Kitchen, Brooklyn - 10 deals](https://welly-deals-by-day.co.nz/venue/1852-pub-and-kitchen.html)
 - [Ernesto's Restaurant & Bar, CBD (Lambton Quay) - 10 deals](https://welly-deals-by-day.co.nz/venue/ernesto-s-restaurant-and-bar.html)
-- [Lulu Bar & Restaurant, Courtenay Place Area - 10 deals](https://welly-deals-by-day.co.nz/venue/lulu-bar-and-restaurant.html)
-- [The Borough, Tawa - 10 deals](https://welly-deals-by-day.co.nz/venue/the-borough.html)
 - [The Bridge Bar & Restaurant, Mt Victoria - 10 deals](https://welly-deals-by-day.co.nz/venue/the-bridge-bar-and-restaurant.html)
 - [Arcimboldi, Seatoun - 9 deals](https://welly-deals-by-day.co.nz/venue/arcimboldi.html)
 - [HIDEOUT, Courtenay Place Area - 9 deals](https://welly-deals-by-day.co.nz/venue/hideout.html)
-- [Leroy's Dive Bar, CBD (Lambton Quay) - 9 deals](https://welly-deals-by-day.co.nz/venue/leroy-s-dive-bar.html)
 - [The Old Bailey, CBD (Lambton Quay) - 9 deals](https://welly-deals-by-day.co.nz/venue/the-old-bailey.html)
 - [Waitoa Victoria St, Te Aro (South of Ghuznee St) - 9 deals](https://welly-deals-by-day.co.nz/venue/waitoa-victoria-st.html)
 - [Bambina Pizzeria Waterfront, Waterfront - 8 deals](https://welly-deals-by-day.co.nz/venue/bambina-pizzeria-waterfront.html)
 - [Burger Liquor, CBD (Lambton Quay) - 8 deals](https://welly-deals-by-day.co.nz/venue/burger-liquor.html)
 - [Double Vision Brewing - DUB HUB Island Bay, Island Bay - 8 deals](https://welly-deals-by-day.co.nz/venue/double-vision-brewing-dub-hub-island-bay.html)
+- [Gear Street Union, Petone - 8 deals](https://welly-deals-by-day.co.nz/venue/gear-street-union.html)
 - [Little Beer Quarter, Courtenay Place Area - 8 deals](https://welly-deals-by-day.co.nz/venue/little-beer-quarter.html)
 - [Sandbar Pub, Paremata - 8 deals](https://welly-deals-by-day.co.nz/venue/sandbar-pub.html)
 - [Southern Cross Garden Bar Restaurant, Te Aro (South of Ghuznee St) - 8 deals](https://welly-deals-by-day.co.nz/venue/southern-cross-garden-bar-restaurant.html)
 - [St Johns Bar and Restaurant, Waterfront - 8 deals](https://welly-deals-by-day.co.nz/venue/st-johns-bar-and-restaurant.html)
 - [The Rogue & Vagabond, Te Aro (South of Ghuznee St) - 8 deals](https://welly-deals-by-day.co.nz/venue/the-rogue-and-vagabond.html)
-- [The Speight's Ale House Petone, Petone - 8 deals](https://welly-deals-by-day.co.nz/venue/the-speight-s-ale-house-petone.html)
 - [1154 Pastaria, CBD (Cuba Street Area) - 7 deals](https://welly-deals-by-day.co.nz/venue/1154-pastaria.html)
 - [Chow, Courtenay Place Area - 7 deals](https://welly-deals-by-day.co.nz/venue/chow.html)
 - [Days Bay Pavilion, Eastbourne - 7 deals](https://welly-deals-by-day.co.nz/venue/days-bay-pavilion.html)
 - [Eva Pub, CBD (Cuba Street Area) - 7 deals](https://welly-deals-by-day.co.nz/venue/eva-pub.html)
+- [Flamingo Joe's Bar & Eatery, Waterfront - 7 deals](https://welly-deals-by-day.co.nz/venue/flamingo-joe-s-bar-and-eatery.html)
 - [Frankie's Bar + Eatery, Thorndon - 7 deals](https://welly-deals-by-day.co.nz/venue/frankie-s-bar-eatery.html)
 - [Lola Rouge Restaurant & Bar, CBD (Cuba Street Area) - 7 deals](https://welly-deals-by-day.co.nz/venue/lola-rouge-restaurant-and-bar.html)
 - [Mr Go's, CBD (Cuba Street Area) - 7 deals](https://welly-deals-by-day.co.nz/venue/mr-go-s.html)
@@ -199,31 +197,28 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Ombra, Te Aro (South of Ghuznee St) - 7 deals](https://welly-deals-by-day.co.nz/venue/ombra.html)
 - [Puku Pies & Kai (CBD), CBD (Lambton Quay) - 7 deals](https://welly-deals-by-day.co.nz/venue/puku-pies-and-kai-cbd.html)
 - [Respawn Esports Centre, CBD (Cuba Street Area) - 7 deals](https://welly-deals-by-day.co.nz/venue/respawn-esports-centre.html)
-- [The Crab Shack, Waterfront - 7 deals](https://welly-deals-by-day.co.nz/venue/the-crab-shack.html)
 - [Amor, CBD (Lambton Quay) - 6 deals](https://welly-deals-by-day.co.nz/venue/amor.html)
 - [Bebemos, Newtown - 6 deals](https://welly-deals-by-day.co.nz/venue/bebemos.html)
 - [BIN44 Restaurant & Bar, Waterfront - 6 deals](https://welly-deals-by-day.co.nz/venue/bin44-restaurant-and-bar.html)
 - [Fork & Brewer, CBD (Cuba Street Area) - 6 deals](https://welly-deals-by-day.co.nz/venue/fork-and-brewer.html)
-- [Hotel Bristol, CBD (Cuba Street Area) - 6 deals](https://welly-deals-by-day.co.nz/venue/hotel-bristol.html)
-- [Light House Cinema, Pauatahanui, Pauatahanui - 6 deals](https://welly-deals-by-day.co.nz/venue/light-house-cinema-pauatahanui.html)
 - [Little Astoria, Thorndon - 6 deals](https://welly-deals-by-day.co.nz/venue/little-astoria.html)
 - [Salut Pies, Te Aro (South of Ghuznee St) - 6 deals](https://welly-deals-by-day.co.nz/venue/salut-pies.html)
 - [Superfina, CBD (Cuba Street Area) - 6 deals](https://welly-deals-by-day.co.nz/venue/superfina.html)
 - [The Inn Keeper of Johnsonville, Johnsonville - 6 deals](https://welly-deals-by-day.co.nz/venue/the-inn-keeper-of-johnsonville.html)
+- [The Speight's Ale House Petone, Petone - 6 deals](https://welly-deals-by-day.co.nz/venue/the-speight-s-ale-house-petone.html)
 - [Best Ugly Bagels (Swan Lane), CBD (Cuba Street Area) - 5 deals](https://welly-deals-by-day.co.nz/venue/best-ugly-bagels-swan-lane.html)
-- [Brew'd Boulcott, Lower Hutt - 5 deals](https://welly-deals-by-day.co.nz/venue/brew-d-boulcott.html)
 - [Brewtown Upper Hutt, Upper Hutt - 5 deals](https://welly-deals-by-day.co.nz/venue/brewtown-upper-hutt.html)
 - [Burger Wisconsin, Island Bay - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin.html)
 - [Burger Wisconsin Mana, Paremata - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin-mana.html)
 - [Burger Wisconsin Northland, Northland - 5 deals](https://welly-deals-by-day.co.nz/venue/burger-wisconsin-northland.html)
 - [Creamy & Crunchy, Te Aro (South of Ghuznee St) - 5 deals](https://welly-deals-by-day.co.nz/venue/creamy-and-crunchy.html)
 - [Cuba St Tavern, CBD (Cuba Street Area) - 5 deals](https://welly-deals-by-day.co.nz/venue/cuba-st-tavern.html)
-- [Dillingers Brasserie & Bar, CBD (Lambton Quay) - 5 deals](https://welly-deals-by-day.co.nz/venue/dillingers-brasserie-and-bar.html)
 - [El Matador, Te Aro (South of Ghuznee St) - 5 deals](https://welly-deals-by-day.co.nz/venue/el-matador.html)
-- [Gear Street Union, Petone - 5 deals](https://welly-deals-by-day.co.nz/venue/gear-street-union.html)
 - [INTO Bar & Eatery, Masterton - 5 deals](https://welly-deals-by-day.co.nz/venue/into-bar-and-eatery.html)
 - [J J Murphy & Co., CBD (Cuba Street Area) - 5 deals](https://welly-deals-by-day.co.nz/venue/j-j-murphy-and-co.html)
 - [Kisa, Te Aro (South of Ghuznee St) - 5 deals](https://welly-deals-by-day.co.nz/venue/kisa.html)
+- [Light House Cinema Petone, Petone - 5 deals](https://welly-deals-by-day.co.nz/venue/light-house-cinema-petone.html)
+- [Light House Cinema, Pauatahanui, Pauatahanui - 5 deals](https://welly-deals-by-day.co.nz/venue/light-house-cinema-pauatahanui.html)
 - [Martha's Pantry, Te Aro (South of Ghuznee St) - 5 deals](https://welly-deals-by-day.co.nz/venue/martha-s-pantry.html)
 - [Mishmosh, Courtenay Place Area - 5 deals](https://welly-deals-by-day.co.nz/venue/mishmosh.html)
 - [Pizza Hut Kilbirnie, Kilbirnie - 5 deals](https://welly-deals-by-day.co.nz/venue/pizza-hut-kilbirnie.html)
@@ -231,7 +226,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Sal's Authentic New York Pizza - Johnsonville, Johnsonville - 5 deals](https://welly-deals-by-day.co.nz/venue/sal-s-authentic-new-york-pizza-johnsonville.html)
 - [Sprig + Fern Thorndon, Thorndon - 5 deals](https://welly-deals-by-day.co.nz/venue/sprig-fern-thorndon.html)
 - [Teddy's Tacos, CBD (Cuba Street Area) - 5 deals](https://welly-deals-by-day.co.nz/venue/teddy-s-tacos.html)
-- [The Green Man Pub, Courtenay Place Area - 5 deals](https://welly-deals-by-day.co.nz/venue/the-green-man-pub.html)
+- [The Crab Shack, Waterfront - 5 deals](https://welly-deals-by-day.co.nz/venue/the-crab-shack.html)
 - [The Jetty, Plimmerton - 5 deals](https://welly-deals-by-day.co.nz/venue/the-jetty.html)
 - [Club Wairarapa, Masterton - 4 deals](https://welly-deals-by-day.co.nz/venue/club-wairarapa.html)
 - [Comes & Goes, Petone - 4 deals](https://welly-deals-by-day.co.nz/venue/comes-and-goes.html)
@@ -250,9 +245,9 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Crooked Elm, Lower Hutt - 4 deals](https://welly-deals-by-day.co.nz/venue/the-crooked-elm.html)
 - [The Pickle Jar, Karori - 4 deals](https://welly-deals-by-day.co.nz/venue/the-pickle-jar.html)
 - [Bedrocks Bar, Lower Hutt - 3 deals](https://welly-deals-by-day.co.nz/venue/bedrocks-bar.html)
+- [Brew'd Boulcott, Lower Hutt - 3 deals](https://welly-deals-by-day.co.nz/venue/brew-d-boulcott.html)
 - [Coolsville Cafe, Hataitai - 3 deals](https://welly-deals-by-day.co.nz/venue/coolsville-cafe.html)
 - [El Barrio Latino Bar, CBD (Cuba Street Area) - 3 deals](https://welly-deals-by-day.co.nz/venue/el-barrio-latino-bar.html)
-- [Event Cinemas Queensgate, Lower Hutt - 3 deals](https://welly-deals-by-day.co.nz/venue/event-cinemas-queensgate.html)
 - [Heyday Brewery & Bar, Te Aro (South of Ghuznee St) - 3 deals](https://welly-deals-by-day.co.nz/venue/heyday-brewery-and-bar.html)
 - [Hyderabadi House Kilbirnie, Kilbirnie - 3 deals](https://welly-deals-by-day.co.nz/venue/hyderabadi-house-kilbirnie.html)
 - [Karori Taphouse, Karori - 3 deals](https://welly-deals-by-day.co.nz/venue/karori-taphouse.html)
@@ -262,18 +257,21 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Preservatorium Cafe, Te Aro (South of Ghuznee St) - 3 deals](https://welly-deals-by-day.co.nz/venue/preservatorium-cafe.html)
 - [Sal's Authentic NY Pizza Newtown, Newtown - 3 deals](https://welly-deals-by-day.co.nz/venue/sal-s-authentic-ny-pizza-newtown.html)
 - [Seashore Cabaret, Petone - 3 deals](https://welly-deals-by-day.co.nz/venue/seashore-cabaret.html)
+- [The Arborist Rooftop Bar, CBD (Lambton Quay) - 3 deals](https://welly-deals-by-day.co.nz/venue/the-arborist-rooftop-bar.html)
+- [The Borough, Tawa - 3 deals](https://welly-deals-by-day.co.nz/venue/the-borough.html)
 - [The Lucky Cat, Petone - 3 deals](https://welly-deals-by-day.co.nz/venue/the-lucky-cat.html)
 - [The Old Quarter, Courtenay Place Area - 3 deals](https://welly-deals-by-day.co.nz/venue/the-old-quarter.html)
 - [The Shepherds Arms Hotel, Thorndon - 3 deals](https://welly-deals-by-day.co.nz/venue/the-shepherds-arms-hotel.html)
 - [The Welsh Dragon Bar, Mt Victoria - 3 deals](https://welly-deals-by-day.co.nz/venue/the-welsh-dragon-bar.html)
+- [Turbo Bar, Kilbirnie - 3 deals](https://welly-deals-by-day.co.nz/venue/turbo-bar.html)
 - [7 Bar & Restaurant, Upper Hutt - 2 deals](https://welly-deals-by-day.co.nz/venue/7-bar-and-restaurant.html)
 - [Baobab Café, Newtown - 2 deals](https://welly-deals-by-day.co.nz/venue/baobab-caf.html)
 - [Barrel Brothers at Newtown, Newtown - 2 deals](https://welly-deals-by-day.co.nz/venue/barrel-brothers-at-newtown.html)
 - [Club Vista, Paraparaumu Beach - 2 deals](https://welly-deals-by-day.co.nz/venue/club-vista.html)
 - [Curry Pot Indian Restaurant, Newtown - 2 deals](https://welly-deals-by-day.co.nz/venue/curry-pot-indian-restaurant.html)
 - [Delhi7 Indian Restaurant and Bar, Northland - 2 deals](https://welly-deals-by-day.co.nz/venue/delhi7-indian-restaurant-and-bar.html)
-- [Duke of Wellington, Waterfront - 2 deals](https://welly-deals-by-day.co.nz/venue/duke-of-wellington.html)
 - [Duncan's Brewing Co., Paraparaumu - 2 deals](https://welly-deals-by-day.co.nz/venue/duncan-s-brewing-co.html)
+- [Event Cinemas Queensgate, Lower Hutt - 2 deals](https://welly-deals-by-day.co.nz/venue/event-cinemas-queensgate.html)
 - [Faithful Flavours Cafe, Bakery, & Restaurant, Courtenay Place Area - 2 deals](https://welly-deals-by-day.co.nz/venue/faithful-flavours-cafe-bakery-and-restaurant.html)
 - [Fratelli, Courtenay Place Area - 2 deals](https://welly-deals-by-day.co.nz/venue/fratelli.html)
 - [Hei Restaurant, CBD (Cuba Street Area) - 2 deals](https://welly-deals-by-day.co.nz/venue/hei-restaurant.html)
@@ -293,7 +291,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Subway, Johnsonville - 2 deals](https://welly-deals-by-day.co.nz/venue/subway.html)
 - [Sunday Cantina, Raumati South - 2 deals](https://welly-deals-by-day.co.nz/venue/sunday-cantina.html)
 - [Supply Room, Paremata - 2 deals](https://welly-deals-by-day.co.nz/venue/supply-room.html)
-- [Tartines Cafe, Eastbourne - 2 deals](https://welly-deals-by-day.co.nz/venue/tartines-cafe.html)
 - [Te Kororia, Karori - 2 deals](https://welly-deals-by-day.co.nz/venue/te-kororia.html)
 - [The Botanist, Lyall Bay - 2 deals](https://welly-deals-by-day.co.nz/venue/the-botanist.html)
 - [The Residence, Courtenay Place Area - 2 deals](https://welly-deals-by-day.co.nz/venue/the-residence.html)
@@ -302,14 +299,12 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Amuse Snack Bar, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/amuse-snack-bar.html)
 - [Astoria Espresso & Wine Bar, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/astoria-espresso-and-wine-bar.html)
 - [Baylands Brewery Ltd, Petone - 1 deal](https://welly-deals-by-day.co.nz/venue/baylands-brewery-ltd.html)
-- [Bethel Woods, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/bethel-woods.html)
 - [Blend Bar & Bistro, Upper Hutt - 1 deal](https://welly-deals-by-day.co.nz/venue/blend-bar-and-bistro.html)
 - [Blend N Brew Bar Porirua, Porirua CBD - 1 deal](https://welly-deals-by-day.co.nz/venue/blend-n-brew-bar-porirua.html)
 - [Bogarts Pizzeria, Brooklyn - 1 deal](https://welly-deals-by-day.co.nz/venue/bogarts-pizzeria.html)
 - [Boundary Tap & Kitchen, Raumati Beach - 1 deal](https://welly-deals-by-day.co.nz/venue/boundary-tap-and-kitchen.html)
 - [Cafe Polo, Miramar - 1 deal](https://welly-deals-by-day.co.nz/venue/cafe-polo.html)
 - [Cafe Sixty Six, Ōtaki - 1 deal](https://welly-deals-by-day.co.nz/venue/cafe-sixty-six.html)
-- [Caffe L'affare, Courtenay Place Area - 1 deal](https://welly-deals-by-day.co.nz/venue/caffe-l-affare.html)
 - [Chillax Espresso, Crofton Downs - 1 deal](https://welly-deals-by-day.co.nz/venue/chillax-espresso.html)
 - [Chimichurri Argentinian Restaurant & Café, Brooklyn - 1 deal](https://welly-deals-by-day.co.nz/venue/chimichurri-argentinian-restaurant-and-caf.html)
 - [Colombo Martinborough, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/colombo-martinborough.html)
@@ -320,13 +315,13 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Double Vision Brewing (Miramar), Miramar - 1 deal](https://welly-deals-by-day.co.nz/venue/double-vision-brewing-miramar.html)
 - [English Dhaba, Tawa - 1 deal](https://welly-deals-by-day.co.nz/venue/english-dhaba.html)
 - [Finn's Paekakariki, Paekākāriki - 1 deal](https://welly-deals-by-day.co.nz/venue/finn-s-paekakariki.html)
-- [Flamingo Joe's Bar & Eatery, Waterfront - 1 deal](https://welly-deals-by-day.co.nz/venue/flamingo-joe-s-bar-and-eatery.html)
 - [Get Fixed Bicycle Cafe (Kai Tahi), Porirua CBD - 1 deal](https://welly-deals-by-day.co.nz/venue/get-fixed-bicycle-cafe-kai-tahi.html)
 - [Havana Bar, CBD (Cuba Street Area) - 1 deal](https://welly-deals-by-day.co.nz/venue/havana-bar.html)
 - [HELL Pizza Hataitai, Hataitai - 1 deal](https://welly-deals-by-day.co.nz/venue/hell-pizza-hataitai.html)
 - [HELL Pizza Island Bay, Island Bay - 1 deal](https://welly-deals-by-day.co.nz/venue/hell-pizza-island-bay.html)
 - [HELL Pizza Khandallah, Khandallah - 1 deal](https://welly-deals-by-day.co.nz/venue/hell-pizza-khandallah.html)
 - [Hell Pizza Porirua, Porirua CBD - 1 deal](https://welly-deals-by-day.co.nz/venue/hell-pizza-porirua.html)
+- [Hotel Bristol, CBD (Cuba Street Area) - 1 deal](https://welly-deals-by-day.co.nz/venue/hotel-bristol.html)
 - [Hotel Catalina, Lyall Bay - 1 deal](https://welly-deals-by-day.co.nz/venue/hotel-catalina.html)
 - [Huckle & Co, Seatoun - 1 deal](https://welly-deals-by-day.co.nz/venue/huckle-and-co.html)
 - [Hummingbird Restaurant & Lounge, Courtenay Place Area - 1 deal](https://welly-deals-by-day.co.nz/venue/hummingbird-restaurant-and-lounge.html)
@@ -338,9 +333,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Kajiken Wellington, CBD (Lambton Quay) - 1 deal](https://welly-deals-by-day.co.nz/venue/kajiken-wellington.html)
 - [Kanteen, Waterfront - 1 deal](https://welly-deals-by-day.co.nz/venue/kanteen.html)
 - [Kopi Kadai, Kilbirnie - 1 deal](https://welly-deals-by-day.co.nz/venue/kopi-kadai.html)
-- [Light House Cinema Petone, Petone - 1 deal](https://welly-deals-by-day.co.nz/venue/light-house-cinema-petone.html)
 - [Little Sprig Seatoun, Seatoun - 1 deal](https://welly-deals-by-day.co.nz/venue/little-sprig-seatoun.html)
-- [Margrain Vineyard, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/margrain-vineyard.html)
 - [Marsden Village Cafe, Karori - 1 deal](https://welly-deals-by-day.co.nz/venue/marsden-village-cafe.html)
 - [Martini on Jackson, Petone - 1 deal](https://welly-deals-by-day.co.nz/venue/martini-on-jackson.html)
 - [Mediterranean Foods Trattoria & Deli, Newtown - 1 deal](https://welly-deals-by-day.co.nz/venue/mediterranean-foods-trattoria-and-deli.html)
@@ -356,7 +349,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Palliser Estate Cellar Door & Kitchen, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/palliser-estate-cellar-door-and-kitchen.html)
 - [Pho Viet Street Food Newtown, Newtown - 1 deal](https://welly-deals-by-day.co.nz/venue/pho-viet-street-food-newtown.html)
 - [Pukemanu Bar & Function Centre, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/pukemanu-bar-and-function-centre.html)
-- [QT Wellington (Gallery Lounge), Waterfront - 1 deal](https://welly-deals-by-day.co.nz/venue/qt-wellington-gallery-lounge.html)
 - [Railway Hotel Otaki, Ōtaki - 1 deal](https://welly-deals-by-day.co.nz/venue/railway-hotel-otaki.html)
 - [RE Burger Petone, Petone - 1 deal](https://welly-deals-by-day.co.nz/venue/re-burger-petone.html)
 - [RE Burger Porirua, Porirua CBD - 1 deal](https://welly-deals-by-day.co.nz/venue/re-burger-porirua.html)
@@ -386,7 +378,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Union Masterton, Masterton - 1 deal](https://welly-deals-by-day.co.nz/venue/the-union-masterton.html)
 - [Tripoli Bistro, Masterton - 1 deal](https://welly-deals-by-day.co.nz/venue/tripoli-bistro.html)
 - [Tuatara Tap Room, Upper Hutt - 1 deal](https://welly-deals-by-day.co.nz/venue/tuatara-tap-room.html)
-- [Turbo Bar, Kilbirnie - 1 deal](https://welly-deals-by-day.co.nz/venue/turbo-bar.html)
 - [Tōhi Gin Room & Eatery, Martinborough - 1 deal](https://welly-deals-by-day.co.nz/venue/t-hi-gin-room-and-eatery.html)
 - [Vintage Village Cafe, Raumati Beach - 1 deal](https://welly-deals-by-day.co.nz/venue/vintage-village-cafe.html)
 - [Waikanae Chartered Club, Waikanae - 1 deal](https://welly-deals-by-day.co.nz/venue/waikanae-chartered-club.html)
