@@ -2324,7 +2324,7 @@ window.WDX = window.WDX || (function(){
 // stays hidden until that day.
 function isActiveNow(record) {
   if (!record.active_from) return true;
-  const t = new Date();
+  const t = nzDate();
   const today = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`;
   return record.active_from <= today;
 }
@@ -2557,8 +2557,21 @@ let DAILY_DEAL_KEYS   = new Set(); // populated after data load
 
 // ---------- CURRENT WEEK ----------
 // Compute Mon–Sun dates for the current week once on load.
+// NZ's date and time right now, whatever time zone the visitor's phone is on. For anyone in
+// New Zealand this is the same as new Date().
+let nzParts;
+function nzDate() {
+  const now = new Date();
+  try {
+    const p = {};
+    nzParts = nzParts || new Intl.DateTimeFormat("en-CA", { timeZone: "Pacific/Auckland", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+    nzParts.formatToParts(now).forEach(x => { p[x.type] = +x.value; });
+    if (p.year && p.month && p.day) return new Date(p.year, p.month - 1, p.day, p.hour % 24, p.minute);
+  } catch (e) {}
+  return now;
+}
 function computeWeekDates() {
-  const today = new Date();
+  const today = nzDate();
   const dow = today.getDay(); // 0=Sun
   const daysSinceMonday = dow === 0 ? 6 : dow - 1;
   return Array.from({ length: 7 }, (_, i) => {
@@ -2579,7 +2592,7 @@ const WEEK_ISO_SET = new Set(WEEK_DATES.map(w => w.iso));
 const WEEK_START   = WEEK_DATES[0].iso;
 
 function todayName() {
-  return new Date().toLocaleDateString("en-NZ", { weekday: "long" });
+  return nzDate().toLocaleDateString("en-NZ", { weekday: "long" });
 }
 
 // ---------- DATA LOAD ----------
@@ -5545,7 +5558,7 @@ loadData().then(() => {
   // gigs coming up. This lists the rest, paged, without leaving the map.
   var MORE_PAGE_SIZE = 3;
   function todayISOStr(){
-    var n = new Date();
+    var n = nzDate();
     // New Year's Eve parties run into the morning, so they stay listed until noon on 1 January.
     if (n.getMonth() === 0 && n.getDate() === 1 && n.getHours() < 12) n = new Date(n.getFullYear() - 1, 11, 31);
     return n.getFullYear() + '-' + String(n.getMonth()+1).padStart(2,'0') + '-' + String(n.getDate()).padStart(2,'0');
