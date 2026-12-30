@@ -6139,5 +6139,40 @@
    3
   ],
   "runs_from": "2027-01-01"
+ },
+ {
+  "venue": "Mishmosh",
+  "suburb": "Courtenay Place Area",
+  "address": "36 Courtenay Place, Te Aro, Wellington",
+  "title": "New Year's Eve beach party at Mishmosh",
+  "date": "2026-12-31",
+  "start": "15:00",
+  "end": null,
+  "desc": "Beach party on Courtenay Place from 3pm till late. Free entry before midnight.",
+  "category": "entertainment",
+  "source_url": "https://www.instagram.com/mishmosh_36/",
+  "source_quote": "MISHMOSH 3PM - LATE, FREE ENTRY BEFORE 12AM",
+  "confidence": "medium",
+  "verified_date": "2026-12-31",
+  "price": "free before midnight",
+  "nye_type": "party",
+  "annual": false
+ },
+ {
+  "venue": "Roadhouse Bar and Grill",
+  "suburb": "Lower Hutt",
+  "address": "18 Laings Rd, Lower Hutt",
+  "title": "New Year's Throwback Party",
+  "date": "2026-12-31",
+  "start": null,
+  "end": null,
+  "desc": "90s and 00s hits at The Workshop Lower Hutt, which used to be the Roadhouse. Check their Instagram for the start time.",
+  "category": "entertainment",
+  "source_url": "https://www.instagram.com/the_workshop_lowerhutt/",
+  "source_quote": "NEW YEAR'S THROWBACK PARTY 90s & 00s HITS DECEMBER 31",
+  "confidence": "medium",
+  "verified_date": "2026-12-31",
+  "nye_type": "party",
+  "annual": false
  }
 ]

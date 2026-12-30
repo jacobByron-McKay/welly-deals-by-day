@@ -8,11 +8,11 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-30:
+As at 2026-12-31:
 
 - **841 deals** across **230 venues**
 - **1088 venues** tracked in total
-- **342 dated events** in the community calendar
+- **344 dated events** in the community calendar
 
 ### New Year's Eve 2026 and New Year's Day 2027
 
@@ -20,6 +20,7 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 
 - **New Year's Eve at The Welsh Dragon**, The Welsh Dragon Bar, Mt Victoria (Thu 31 Dec from 12:00)
 - **Courtenay Carnival**, Courtenay Place, Courtenay Place Area (Thu 31 Dec from 15:00; free)
+- **New Year's Eve beach party at Mishmosh**, Mishmosh, Courtenay Place Area (Thu 31 Dec from 15:00; free before midnight)
 - **New Year's Eve dinner at Lola Rouge**, Lola Rouge Restaurant & Bar, CBD (Cuba Street Area) (Thu 31 Dec from 15:00; $115)
 - **Brew Year's Eve '26**, Brewtown Upper Hutt, Upper Hutt (Thu 31 Dec from 16:00; $49)
 - **NYE on the Roof: Goodbye 2026**, Dirty Little Secret, Courtenay Place Area (Thu 31 Dec from 16:00; free entry)
@@ -55,6 +56,7 @@ Full list with times, prices, venues and sources: [New Year's Eve 2026](https://
 - **New Year's Eve Karaoke**, Petone Sports Bar, Petone (Thu 31 Dec)
 - **New Year's Eve four course menu at Shed 5**, Shed 5, Waterfront (Thu 31 Dec)
 - **New Year's Eve set menu at Dockside**, Dockside Restaurant & Bar, Waterfront (Thu 31 Dec; $124)
+- **New Year's Throwback Party**, Roadhouse Bar and Grill, Lower Hutt (Thu 31 Dec)
 - **Waterfront Bar and Kitchen New Years Eve Party 2026**, Waterfront Bar & Kitchen, Raumati Beach (Thu 31 Dec from 20:00; $10; sold out)
 - **New Year's Day parkrun in Greytown**, Greytown Woodside Trail parkrun, Greytown (Fri 1 Jan from 08:00; free)
 - **New Year's Day Dive & BBQ**, Dive HQ Wellington, Petone (Fri 1 Jan from 10:00)
